@@ -1,0 +1,31 @@
+{
+  "peak_revenue_month": "2026-07-01",
+  "peak_revenue_month_value": 60780253.79,
+  "top_category_by_revenue": "Electronics",
+  "top_category_by_profit": "Electronics",
+  "strongest_region": "South",
+  "weakest_region": "North-East",
+  "average_order_value": 16795.58,
+  "median_order_value": 6290.47,
+  "highest_return_rate_category": "Footwear",
+  "highest_return_rate_pct": 21.77,
+  "overall_return_rate_pct": 13.18,
+  "discount_band_margins_pct": {
+    "0%": 26.78,
+    "1-10%": 22.41,
+    "11-20%": 13.46,
+    "21-30%": 1.65,
+    "31%+": -24.03
+  },
+  "total_customers_with_orders": 13157,
+  "repeat_customers": 10338,
+  "repeat_customer_rate_pct": 78.57,
+  "total_revenue": 863511265.64,
+  "total_profit": 96331010.0,
+  "overall_profit_margin_pct": 11.16,
+  "total_orders_valid": 51413,
+  "total_orders_all_statuses": 56436,
+  "total_customers": 16000,
+  "total_products": 1200,
+  "cancellation_rate_pct": 8.9
+}

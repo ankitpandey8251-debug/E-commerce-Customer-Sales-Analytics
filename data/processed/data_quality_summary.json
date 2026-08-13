@@ -1,0 +1,79 @@
+{
+  "dataset_size": {
+    "customers": 16000,
+    "products": 1200,
+    "orders": 56436,
+    "order_items": 120791,
+    "returns": 16422
+  },
+  "total_records": 210849,
+  "missing_values": {
+    "customers": {},
+    "products": {},
+    "orders": {
+      "shipping_date": 8928,
+      "delivery_date": 12874
+    },
+    "order_items": {},
+    "returns": {}
+  },
+  "missing_values_note": "orders.shipping_date and orders.delivery_date contain NULLs by design for orders not yet shipped/delivered (status = Processing, Pending, Cancelled, or Shipped-but-not-yet-delivered).",
+  "duplicate_primary_keys": {
+    "customers": 0,
+    "products": 0,
+    "orders": 0,
+    "order_items": 0,
+    "returns": 0
+  },
+  "referential_integrity_issues": {
+    "orders_with_unknown_customer": 0,
+    "order_items_with_unknown_order": 0,
+    "order_items_with_unknown_product": 0,
+    "returns_with_unknown_order": 0,
+    "returns_with_unknown_product": 0,
+    "returns_with_unknown_customer": 0
+  },
+  "date_logic_issues": {
+    "shipping_before_order": 0,
+    "delivery_before_shipping": 0,
+    "return_before_order": 0,
+    "signup_in_future": 0
+  },
+  "negative_value_issues": {
+    "products_negative_cost_price": 0,
+    "products_negative_selling_price": 0,
+    "order_items_negative_revenue": 0,
+    "order_items_negative_cost": 0,
+    "order_items_negative_quantity": 0,
+    "returns_negative_refund": 0
+  },
+  "outliers": {
+    "order_items.revenue": {
+      "column": "revenue",
+      "lower_bound": -7221.11,
+      "upper_bound": 13966.57,
+      "outlier_count": 14321,
+      "outlier_pct": 11.86
+    },
+    "order_items.profit": {
+      "column": "profit",
+      "lower_bound": -1355.51,
+      "upper_bound": 2411.13,
+      "outlier_count": 16614,
+      "outlier_pct": 13.75
+    },
+    "customers.age": {
+      "column": "age",
+      "lower_bound": -8.0,
+      "upper_bound": 96.0,
+      "outlier_count": 0,
+      "outlier_pct": 0.0
+    }
+  },
+  "category_consistency_issues": {
+    "invalid_categories": [],
+    "invalid_order_statuses": [],
+    "invalid_genders": []
+  },
+  "total_critical_issues_found": 0
+}

@@ -1,0 +1,1201 @@
+product_id,product_name,category,subcategory,brand,total_revenue,total_profit,units_sold,orders,avg_margin,units_returned,refund_amount,return_rate_pct,avg_margin_pct,product_classification,revenue_rank,profit_rank
+PROD10295,Pixio Phone Case 770,Mobiles & Accessories,Phone Cases,Pixio,13712406.06,1244213.3,212,116,0.07,25,1499698.67,11.79,6.61,High Revenue / Low Margin,1,4
+PROD10037,Nimbus Laptop 549,Electronics,Laptops,Nimbus,12989731.2,198262.95,165,100,-0.02,21,1701688.82,12.73,-1.86,High Revenue / Low Margin,2,108
+PROD10578,Voltech Accessorie 729,Electronics,Accessories,Voltech,11809912.02,1374658.46,148,86,0.09,33,2629975.58,22.3,8.61,High Revenue / Low Margin,3,3
+PROD10009,Zenbyte Audio 533,Electronics,Audio,Zenbyte,10919628.81,866719.38,141,88,0.04,15,1164627.85,10.64,3.76,High Revenue / Low Margin,4,10
+PROD10606,Zenbyte Audio 455,Electronics,Audio,Zenbyte,10450302.8,25756.1,155,94,-0.02,19,1350371.57,12.26,-2.16,High Revenue / Low Margin,5,670
+PROD10055,Sonik Laptop 455,Electronics,Laptops,Sonik,10221339.05,1013901.0,163,96,0.07,18,1079268.79,11.04,7.1,High Revenue / Low Margin,6,7
+PROD10862,Quantex Tablet 914,Electronics,Tablets,Quantex,10051909.66,595268.9,151,97,0.04,28,1844853.9,18.54,4.01,High Revenue / Low Margin,7,22
+PROD10298,Nimbus Tablet 810,Electronics,Tablets,Nimbus,9784432.08,1513773.58,130,74,0.14,8,629253.56,6.15,14.06,High Revenue / Low Margin,8,1
+PROD10325,Sonik Audio 588,Electronics,Audio,Sonik,9769484.84,1133719.45,167,100,0.08,32,1858174.59,19.16,8.44,High Revenue / Low Margin,9,5
+PROD10146,Quantex Laptop 556,Electronics,Laptops,Quantex,9584355.1,164372.1,137,96,0.0,24,1699028.39,17.52,0.02,High Revenue / Low Margin,10,163
+PROD10373,Nimbus Camera 707,Electronics,Cameras,Nimbus,9382461.25,946480.45,144,89,0.08,21,1405128.4,14.58,8.42,High Revenue / Low Margin,11,8
+PROD10640,Nimbus Audio 434,Electronics,Audio,Nimbus,9184189.18,605343.01,153,89,0.03,22,1303628.81,14.38,3.46,High Revenue / Low Margin,12,20
+PROD10936,Nimbus Tablet 317,Electronics,Tablets,Nimbus,9064299.1,1403089.94,164,102,0.14,27,1441770.46,16.46,13.8,High Revenue / Low Margin,13,2
+PROD10327,Sonik Tablet 232,Electronics,Tablets,Sonik,8821630.32,-178702.1,166,108,-0.04,27,1332698.89,16.27,-4.49,High Revenue / Low Margin,14,1199
+PROD10176,Voltech Charger 679,Mobiles & Accessories,Chargers,Voltech,8744037.04,774267.61,151,86,0.07,29,1616202.84,19.21,6.93,High Revenue / Low Margin,15,13
+PROD10228,Voltech Tablet 262,Electronics,Tablets,Voltech,8676754.97,219142.77,145,91,0.01,30,1782975.76,20.69,0.84,High Revenue / Low Margin,16,89
+PROD11111,Nexafone Power Bank 238,Mobiles & Accessories,Power Banks,Nexafone,8669552.59,139905.39,190,113,-0.01,26,1216701.02,13.68,-0.61,High Revenue / Low Margin,17,194
+PROD10358,Quantex Accessorie 411,Electronics,Accessories,Quantex,8440553.67,225820.27,124,79,0.02,13,912254.78,10.48,2.08,High Revenue / Low Margin,18,81
+PROD10140,Nexafone Charger 936,Mobiles & Accessories,Chargers,Nexafone,7959014.04,485578.84,160,98,0.03,21,1007959.38,13.12,3.45,High Revenue / Low Margin,19,26
+PROD10899,Nimbus Tablet 751,Electronics,Tablets,Nimbus,7792791.76,770241.57,163,100,0.09,22,994417.13,13.5,8.74,High Revenue / Low Margin,20,14
+PROD10238,Nimbus Accessorie 538,Electronics,Accessories,Nimbus,7559567.56,450298.12,182,109,0.04,23,965106.02,12.64,3.68,High Revenue / Low Margin,21,29
+PROD10118,Sonik Tablet 155,Electronics,Tablets,Sonik,6907857.46,1032254.46,145,84,0.12,21,1051648.56,14.48,11.79,High Revenue / Low Margin,22,6
+PROD11003,Chargix Power Bank 483,Mobiles & Accessories,Power Banks,Chargix,6842612.47,-42186.11,159,96,-0.04,33,1352066.67,20.75,-3.86,High Revenue / Low Margin,23,1196
+PROD10752,Nimbus Tablet 922,Electronics,Tablets,Nimbus,6640561.13,668812.27,134,83,0.08,23,1113622.41,17.16,8.38,High Revenue / Low Margin,24,18
+PROD10011,Nexafone Power Bank 692,Mobiles & Accessories,Power Banks,Nexafone,6638429.15,208443.35,140,85,0.01,20,973415.2,14.29,0.83,High Revenue / Low Margin,25,98
+PROD10208,Chargix Charger 642,Mobiles & Accessories,Chargers,Chargix,6557235.82,118147.84,142,90,-0.0,23,1146889.44,16.2,-0.41,High Revenue / Low Margin,26,235
+PROD10853,Nimbus Tablet 981,Electronics,Tablets,Nimbus,6470353.94,234620.24,126,82,0.02,6,297469.55,4.76,1.65,High Revenue / Low Margin,27,78
+PROD10313,Everline Bedroom 566,Furniture,Bedroom,Everline,6409203.9,557378.3,184,104,0.07,22,785797.31,11.96,7.16,High Revenue / Low Margin,28,24
+PROD10163,Nexafone Smartphone 968,Mobiles & Accessories,Smartphones,Nexafone,6044735.41,-157382.67,178,104,-0.05,23,772751.86,12.92,-4.55,High Revenue / Low Margin,29,1198
+PROD10892,Nexafone Power Bank 710,Mobiles & Accessories,Power Banks,Nexafone,5968843.3,93097.05,125,79,-0.03,16,766720.6,12.8,-2.7,High Revenue / Low Margin,30,313
+PROD10014,Chargix Power Bank 456,Mobiles & Accessories,Power Banks,Chargix,5922362.14,232118.26,142,86,0.03,17,731617.85,11.97,2.56,High Revenue / Low Margin,31,79
+PROD10962,Voltech Tablet 939,Electronics,Tablets,Voltech,5862468.37,478505.89,183,108,0.07,32,1069822.16,17.49,6.73,High Revenue / Low Margin,32,27
+PROD10033,Nimbus Laptop 981,Electronics,Laptops,Nimbus,5819253.7,95990.44,143,82,-0.0,27,1078724.93,18.88,-0.22,High Revenue / Low Margin,33,303
+PROD11128,Zenbyte Laptop 803,Electronics,Laptops,Zenbyte,5640594.97,848101.11,154,90,0.13,16,608896.94,10.39,13.01,High Revenue / Low Margin,34,11
+PROD10732,Chargix Smartphone 852,Mobiles & Accessories,Smartphones,Chargix,5280874.81,-205804.97,142,83,-0.07,12,440188.43,8.45,-7.21,High Revenue / Low Margin,35,1200
+PROD10437,Nimbus Laptop 730,Electronics,Laptops,Nimbus,5227696.79,347512.4,171,100,0.05,16,481774.38,9.36,4.74,High Revenue / Low Margin,36,39
+PROD10911,HomeCraft Bedroom 486,Furniture,Bedroom,HomeCraft,5092533.95,874144.51,172,98,0.14,22,697846.03,12.79,14.02,High Revenue / Low Margin,37,9
+PROD11169,Voltech Tablet 373,Electronics,Tablets,Voltech,5089740.79,-13076.93,143,89,-0.03,25,887926.22,17.48,-2.7,High Revenue / Low Margin,38,1192
+PROD10480,Pixio Smartphone 723,Mobiles & Accessories,Smartphones,Pixio,4971572.28,129631.47,133,78,0.0,25,880003.46,18.8,0.14,High Revenue / Low Margin,39,215
+PROD10109,Everline Storage Unit 693,Furniture,Storage Units,Everline,4697042.83,691154.23,129,78,0.11,19,652333.92,14.73,11.24,High Revenue / Low Margin,40,16
+PROD10736,Zenbyte Laptop 477,Electronics,Laptops,Zenbyte,4689449.07,45802.38,163,92,-0.02,11,323027.02,6.75,-1.79,High Revenue / Low Margin,41,507
+PROD10488,Nimbus Audio 209,Electronics,Audio,Nimbus,4673425.61,132112.41,184,104,0.0,18,481142.97,9.78,0.08,High Revenue / Low Margin,42,209
+PROD10484,HomeCraft Storage Unit 259,Furniture,Storage Units,HomeCraft,4587878.13,597851.25,168,97,0.11,21,559093.18,12.5,11.45,High Revenue / Low Margin,43,21
+PROD10129,Zenbyte Accessorie 979,Electronics,Accessories,Zenbyte,4405112.66,669965.21,137,88,0.13,15,485933.39,10.95,13.08,High Revenue / Low Margin,44,17
+PROD10124,Everline Bedroom 530,Furniture,Bedroom,Everline,4298483.86,301379.68,159,96,0.04,24,634449.71,15.09,3.62,High Revenue / Low Margin,45,51
+PROD10412,Quantex Tablet 917,Electronics,Tablets,Quantex,4288019.4,452305.65,125,78,0.09,13,474261.0,10.4,8.58,High Revenue / Low Margin,46,28
+PROD10680,Quantex Accessorie 639,Electronics,Accessories,Quantex,4180912.52,419614.88,138,81,0.09,19,567668.16,13.77,8.9,High Revenue / Low Margin,47,32
+PROD10164,Everline Storage Unit 211,Furniture,Storage Units,Everline,4178933.64,743530.34,133,83,0.15,20,610092.36,15.04,14.97,High Revenue / Low Margin,48,15
+PROD10031,Quantex Camera 620,Electronics,Cameras,Quantex,4150552.65,275299.67,157,97,0.05,19,521051.21,12.1,4.82,High Revenue / Low Margin,49,60
+PROD10010,Everline Storage Unit 710,Furniture,Storage Units,Everline,4138787.14,782422.18,164,98,0.18,23,585648.47,14.02,17.86,Star,50,12
+PROD10332,Nimbus Audio 902,Electronics,Audio,Nimbus,4080103.31,280913.71,148,84,0.05,28,721690.37,18.92,4.9,High Revenue / Low Margin,51,58
+PROD10520,Sonik Accessorie 550,Electronics,Accessories,Sonik,4075589.49,289096.65,156,94,0.07,22,612518.74,14.1,6.75,High Revenue / Low Margin,52,53
+PROD10029,HomeCraft Storage Unit 207,Furniture,Storage Units,HomeCraft,4056592.25,235545.93,182,99,0.03,25,569540.84,13.74,3.19,High Revenue / Low Margin,53,77
+PROD10639,Zenbyte Tablet 410,Electronics,Tablets,Zenbyte,4045170.41,392524.7,147,88,0.08,23,585219.92,15.65,7.53,High Revenue / Low Margin,54,34
+PROD10759,Chargix Smartphone 972,Mobiles & Accessories,Smartphones,Chargix,4008495.86,340307.28,161,92,0.06,21,533003.35,13.04,6.45,High Revenue / Low Margin,55,41
+PROD11133,Sonik Camera 617,Electronics,Cameras,Sonik,3924469.19,347683.59,160,95,0.07,20,498406.0,12.5,6.66,High Revenue / Low Margin,56,38
+PROD11067,Sonik Camera 921,Electronics,Cameras,Sonik,3899099.78,321415.78,176,103,0.05,15,339942.42,8.52,4.8,High Revenue / Low Margin,57,45
+PROD10430,Quantex Accessorie 909,Electronics,Accessories,Quantex,3831566.53,534.73,183,107,-0.02,23,487161.93,12.57,-2.45,High Revenue / Low Margin,58,1150
+PROD11037,Zenbyte Laptop 455,Electronics,Laptops,Zenbyte,3796249.4,51757.88,132,84,-0.01,23,663677.28,17.42,-1.38,High Revenue / Low Margin,59,472
+PROD10329,Voltech Tablet 342,Electronics,Tablets,Voltech,3564474.52,504121.72,171,104,0.12,22,456060.56,12.87,12.1,High Revenue / Low Margin,60,25
+PROD11162,Voltech Charger 125,Mobiles & Accessories,Chargers,Voltech,3524831.3,211171.07,153,91,0.03,14,344555.49,9.15,3.26,High Revenue / Low Margin,61,95
+PROD10745,Voltech Power Bank 315,Mobiles & Accessories,Power Banks,Voltech,3503010.12,57026.96,148,85,0.0,23,570591.43,15.54,0.38,High Revenue / Low Margin,62,455
+PROD11117,HomeCraft Bedroom 763,Furniture,Bedroom,HomeCraft,3444920.07,236614.11,174,109,0.04,22,440487.74,12.64,4.13,High Revenue / Low Margin,63,76
+PROD10751,WoodCraft Studio Living Room 663,Furniture,Living Room,WoodCraft Studio,3389531.5,186502.0,165,104,0.02,24,490073.23,14.55,2.16,High Revenue / Low Margin,64,123
+PROD10773,Voltech Camera 104,Electronics,Cameras,Voltech,3387315.77,195359.21,138,82,0.05,12,279218.7,8.7,5.39,High Revenue / Low Margin,65,111
+PROD10872,Voltech Phone Case 584,Mobiles & Accessories,Phone Cases,Voltech,3230739.15,411003.5,173,107,0.1,27,509135.17,15.61,9.72,High Revenue / Low Margin,66,33
+PROD10505,Everline Storage Unit 280,Furniture,Storage Units,Everline,3194048.59,635836.24,141,88,0.18,16,388256.58,11.35,18.44,Star,67,19
+PROD10127,WoodCraft Studio Office 108,Furniture,Office,WoodCraft Studio,3103793.44,587343.7,131,80,0.17,26,644679.07,19.85,17.38,Star,68,23
+PROD10317,Pixio Charger 615,Mobiles & Accessories,Chargers,Pixio,3059452.64,255015.68,156,95,0.06,13,242560.02,8.33,5.8,High Revenue / Low Margin,69,70
+PROD10220,Quantex Laptop 559,Electronics,Laptops,Quantex,3032225.58,200880.59,181,110,0.04,25,412265.3,13.81,3.75,High Revenue / Low Margin,70,105
+PROD10348,Pixio Charger 902,Mobiles & Accessories,Chargers,Pixio,3009849.84,10454.87,143,90,-0.04,26,541897.0,18.18,-3.54,High Revenue / Low Margin,71,919
+PROD10958,Sonik Camera 499,Electronics,Cameras,Sonik,2972786.66,325037.27,143,92,0.1,24,509808.81,16.78,9.96,High Revenue / Low Margin,72,44
+PROD10568,Everline Office 697,Furniture,Office,Everline,2930112.49,220702.57,196,114,0.05,20,295428.56,10.2,5.1,High Revenue / Low Margin,73,85
+PROD10836,Nimbus Audio 384,Electronics,Audio,Nimbus,2845117.83,320452.83,143,82,0.08,17,339318.74,11.89,7.83,High Revenue / Low Margin,74,47
+PROD10131,Pixio Power Bank 180,Mobiles & Accessories,Power Banks,Pixio,2803548.08,198724.58,150,84,0.04,20,380322.74,13.33,3.61,High Revenue / Low Margin,75,107
+PROD10044,Chargix Power Bank 600,Mobiles & Accessories,Power Banks,Chargix,2764842.95,98410.88,171,92,0.01,29,469929.68,16.96,0.98,High Revenue / Low Margin,76,291
+PROD10157,Voltech Power Bank 247,Mobiles & Accessories,Power Banks,Voltech,2725218.46,61669.88,161,93,0.01,10,167055.26,6.21,0.93,High Revenue / Low Margin,77,429
+PROD10296,Sonik Tablet 494,Electronics,Tablets,Sonik,2719591.43,109766.63,152,96,0.02,25,449600.41,16.45,1.8,High Revenue / Low Margin,78,254
+PROD10657,Pixio Phone Case 991,Mobiles & Accessories,Phone Cases,Pixio,2541485.79,72859.81,142,89,0.01,23,408100.94,16.2,0.82,High Revenue / Low Margin,79,380
+PROD11142,Quantex Tablet 474,Electronics,Tablets,Quantex,2510797.6,353854.36,173,98,0.12,17,245495.02,9.83,12.21,High Revenue / Low Margin,80,37
+PROD10866,Nimbus Tablet 542,Electronics,Tablets,Nimbus,2495069.2,165917.38,134,83,0.04,12,228532.8,8.96,3.65,High Revenue / Low Margin,81,156
+PROD10270,Quantex Camera 125,Electronics,Cameras,Quantex,2464612.16,126053.87,131,81,0.04,17,320793.36,12.98,4.3,High Revenue / Low Margin,82,224
+PROD10308,Zenbyte Audio 846,Electronics,Audio,Zenbyte,2436497.1,320639.1,177,106,0.11,25,344943.96,14.12,11.18,High Revenue / Low Margin,83,46
+PROD11188,Everline Bedroom 748,Furniture,Bedroom,Everline,2423304.87,102989.55,158,98,0.02,22,306167.82,13.92,1.56,High Revenue / Low Margin,84,278
+PROD10742,Nexafone Smartphone 767,Mobiles & Accessories,Smartphones,Nexafone,2392595.38,-60190.22,183,104,-0.06,33,419668.92,18.03,-6.33,High Revenue / Low Margin,85,1197
+PROD10020,Pixio Smartphone 216,Mobiles & Accessories,Smartphones,Pixio,2335486.92,99957.64,157,90,0.03,23,351518.92,14.65,2.74,High Revenue / Low Margin,86,287
+PROD11071,Quantex Laptop 557,Electronics,Laptops,Quantex,2325923.74,313349.5,153,89,0.11,19,284930.33,12.42,10.87,High Revenue / Low Margin,87,49
+PROD10988,HomeCraft Storage Unit 939,Furniture,Storage Units,HomeCraft,2313421.86,223169.08,142,85,0.08,38,636738.7,26.76,7.51,High Revenue / Low Margin,88,84
+PROD10665,Quantex Audio 130,Electronics,Audio,Quantex,2311397.4,4987.8,176,102,-0.02,24,337317.27,13.64,-1.73,High Revenue / Low Margin,89,1047
+PROD10756,Everline Office 389,Furniture,Office,Everline,2236152.56,218319.76,194,109,0.08,26,297710.84,13.4,8.06,High Revenue / Low Margin,90,90
+PROD10394,Quantex Audio 854,Electronics,Audio,Quantex,2233068.86,165128.93,173,100,0.05,24,309906.1,13.87,5.46,High Revenue / Low Margin,91,160
+PROD10619,PeakForm Gym Equipment 419,Sports & Fitness,Gym Equipment,PeakForm,2125604.55,239021.85,159,103,0.09,18,244205.96,11.32,8.98,High Revenue / Low Margin,92,75
+PROD11038,Voltech Tablet 419,Electronics,Tablets,Voltech,2078198.91,209623.75,146,84,0.09,13,187762.41,8.9,8.72,High Revenue / Low Margin,93,96
+PROD10510,HomeCraft Living Room 922,Furniture,Living Room,HomeCraft,2058024.79,193809.01,138,82,0.08,17,255943.0,12.32,7.61,High Revenue / Low Margin,94,113
+PROD10994,Voltech Phone Case 790,Mobiles & Accessories,Phone Cases,Voltech,2033000.89,146889.61,174,103,0.05,20,242304.47,11.49,5.36,High Revenue / Low Margin,95,185
+PROD10061,PeakForm Gym Equipment 175,Sports & Fitness,Gym Equipment,PeakForm,1936344.68,442179.35,147,91,0.22,21,258590.99,14.29,21.97,Star,96,30
+PROD10102,PeakForm Outdoor 226,Sports & Fitness,Outdoor,PeakForm,1894276.87,177705.16,189,113,0.07,22,230884.1,11.64,7.45,High Revenue / Low Margin,97,137
+PROD10440,Quantex Accessorie 755,Electronics,Accessories,Quantex,1891376.25,42889.65,186,112,-0.02,30,310973.72,16.13,-1.52,High Revenue / Low Margin,98,536
+PROD10923,Nimbus Camera 579,Electronics,Cameras,Nimbus,1851947.8,288210.77,127,76,0.15,18,234824.87,14.17,14.74,High Revenue / Low Margin,99,54
+PROD11189,WoodCraft Studio Bedroom 416,Furniture,Bedroom,WoodCraft Studio,1849838.7,189802.38,144,82,0.08,23,291575.32,15.97,8.2,High Revenue / Low Margin,100,116
+PROD10265,Everline Bedroom 226,Furniture,Bedroom,Everline,1823485.85,284231.82,167,97,0.14,18,200196.29,10.78,14.38,High Revenue / Low Margin,101,57
+PROD11186,HomeCraft Storage Unit 504,Furniture,Storage Units,HomeCraft,1796300.47,249321.73,186,105,0.12,28,285517.78,15.05,11.82,High Revenue / Low Margin,102,72
+PROD10173,Nexafone Phone Case 494,Mobiles & Accessories,Phone Cases,Nexafone,1784173.54,48348.02,143,84,-0.0,26,323479.42,18.18,-0.0,High Revenue / Low Margin,103,489
+PROD10427,Sonik Accessorie 726,Electronics,Accessories,Sonik,1769544.95,155489.63,158,91,0.07,31,356761.02,19.62,6.66,High Revenue / Low Margin,104,174
+PROD10902,WoodCraft Studio Bedroom 756,Furniture,Bedroom,WoodCraft Studio,1745183.5,344259.36,154,94,0.18,21,240914.07,13.64,18.37,Star,105,40
+PROD10450,Pixio Smartphone 368,Mobiles & Accessories,Smartphones,Pixio,1723315.84,-16854.89,157,96,-0.05,26,261847.2,16.56,-4.61,High Revenue / Low Margin,106,1193
+PROD11144,Sprintix Yoga 298,Sports & Fitness,Yoga,Sprintix,1711857.55,182333.2,159,99,0.08,18,198279.42,11.32,7.8,High Revenue / Low Margin,107,129
+PROD11168,Sonik Laptop 656,Electronics,Laptops,Sonik,1694902.69,144707.69,145,87,0.06,8,95262.72,5.52,6.25,High Revenue / Low Margin,108,189
+PROD10474,Nimbus Tablet 656,Electronics,Tablets,Nimbus,1689938.96,23344.13,177,103,-0.01,25,240261.73,14.12,-1.37,High Revenue / Low Margin,109,711
+PROD11095,WoodCraft Studio Storage Unit 462,Furniture,Storage Units,WoodCraft Studio,1685967.09,301383.51,171,104,0.16,31,294971.7,18.13,16.0,Star,110,50
+PROD10857,PeakForm Outdoor 908,Sports & Fitness,Outdoor,PeakForm,1675247.61,439129.17,177,104,0.25,25,243261.55,14.12,24.55,Star,111,31
+PROD10292,Voltech Accessorie 501,Electronics,Accessories,Voltech,1673281.67,271079.87,135,80,0.15,29,345787.1,21.48,15.15,High Revenue / Low Margin,112,64
+PROD11061,Chargix Phone Case 737,Mobiles & Accessories,Phone Cases,Chargix,1669158.25,15239.57,164,100,-0.02,19,199733.26,11.59,-1.88,High Revenue / Low Margin,113,833
+PROD10621,Quantex Laptop 348,Electronics,Laptops,Quantex,1646778.46,225372.99,167,99,0.11,21,215592.42,12.57,10.94,High Revenue / Low Margin,114,82
+PROD10342,Everline Cookware 955,Home & Kitchen,Cookware,Everline,1644958.13,327302.63,175,102,0.18,16,147040.85,9.14,18.04,Star,115,43
+PROD10821,HomeCraft Living Room 874,Furniture,Living Room,HomeCraft,1621422.3,225317.24,161,86,0.12,30,301983.84,18.63,11.62,High Revenue / Low Margin,116,83
+PROD10046,Pixio Smartphone 257,Mobiles & Accessories,Smartphones,Pixio,1598335.15,167697.77,157,91,0.08,30,321320.75,19.11,7.92,High Revenue / Low Margin,117,153
+PROD10114,Everline Bedroom 347,Furniture,Bedroom,Everline,1595227.72,129764.72,155,94,0.06,30,305966.86,19.35,5.66,High Revenue / Low Margin,118,214
+PROD11150,Everline Storage Unit 427,Furniture,Storage Units,Everline,1573534.39,81058.36,171,99,0.03,16,149229.43,9.36,3.1,High Revenue / Low Margin,119,351
+PROD10738,PeakForm Activewear 138,Sports & Fitness,Activewear,PeakForm,1555426.75,196239.31,156,95,0.11,20,217010.68,12.82,10.8,High Revenue / Low Margin,120,109
+PROD10364,HomeCraft Storage Unit 363,Furniture,Storage Units,HomeCraft,1548455.76,72403.56,126,82,0.03,19,225042.11,15.08,2.67,High Revenue / Low Margin,121,384
+PROD10282,Voltech Audio 398,Electronics,Audio,Voltech,1536415.4,206346.95,179,101,0.12,20,173700.5,11.17,11.52,High Revenue / Low Margin,122,99
+PROD10310,HomeCraft Bedroom 889,Furniture,Bedroom,HomeCraft,1532240.41,286297.15,123,79,0.16,22,255321.95,17.89,16.08,Star,123,55
+PROD10876,Everline Storage Unit 571,Furniture,Storage Units,Everline,1531094.26,172227.06,160,90,0.09,30,290999.36,18.75,8.52,High Revenue / Low Margin,124,149
+PROD10840,PeakForm Yoga 447,Sports & Fitness,Yoga,PeakForm,1525744.79,317623.13,153,98,0.19,21,213660.7,13.73,19.07,Star,125,48
+PROD11073,Voltech Camera 617,Electronics,Cameras,Voltech,1503631.03,206207.81,139,82,0.12,18,179506.36,12.95,11.96,High Revenue / Low Margin,126,100
+PROD10120,Nimbus Storage 895,Home & Kitchen,Storage,Nimbus,1493863.97,370332.92,145,91,0.23,12,126392.79,8.28,23.03,Star,127,36
+PROD10498,PeakForm Activewear 177,Sports & Fitness,Activewear,PeakForm,1491111.0,155972.14,187,107,0.07,17,139380.09,9.09,6.73,High Revenue / Low Margin,128,173
+PROD10145,KitchenPro Cookware 426,Home & Kitchen,Cookware,KitchenPro,1473182.4,158983.02,174,106,0.08,33,288691.91,18.97,8.21,High Revenue / Low Margin,129,171
+PROD10201,Voltech Charger 200,Mobiles & Accessories,Chargers,Voltech,1466917.11,19580.97,129,79,-0.01,14,152020.86,10.85,-0.71,High Revenue / Low Margin,130,756
+PROD10992,Nexafone Charger 113,Mobiles & Accessories,Chargers,Nexafone,1443102.99,114236.15,157,99,0.05,22,196007.3,14.01,5.11,High Revenue / Low Margin,131,246
+PROD10483,HomeCraft Storage Unit 497,Furniture,Storage Units,HomeCraft,1437593.3,129493.99,167,93,0.06,23,209440.44,13.77,5.81,High Revenue / Low Margin,132,216
+PROD10101,Voltech Smartphone 858,Mobiles & Accessories,Smartphones,Voltech,1425421.07,172356.25,158,98,0.1,22,195357.88,13.92,10.37,High Revenue / Low Margin,133,148
+PROD10186,PeakForm Outdoor 872,Sports & Fitness,Outdoor,PeakForm,1423465.28,189083.6,168,97,0.12,21,181654.28,12.5,11.88,High Revenue / Low Margin,134,118
+PROD11046,HomeCraft Storage Unit 111,Furniture,Storage Units,HomeCraft,1417160.52,195404.42,151,84,0.12,20,193738.27,13.25,11.72,High Revenue / Low Margin,135,110
+PROD11053,Voltech Phone Case 629,Mobiles & Accessories,Phone Cases,Voltech,1408553.25,95464.47,159,96,0.04,16,141108.27,10.06,4.46,High Revenue / Low Margin,136,305
+PROD10884,Sprintix Outdoor 843,Sports & Fitness,Outdoor,Sprintix,1385950.98,378902.49,147,86,0.26,26,246337.51,17.69,25.61,Star,137,35
+PROD10679,Chargix Smartphone 173,Mobiles & Accessories,Smartphones,Chargix,1379212.96,-40829.09,147,89,-0.05,31,298001.18,21.09,-5.45,High Revenue / Low Margin,138,1195
+PROD10030,Rugged Co Gym Equipment 688,Sports & Fitness,Gym Equipment,Rugged Co,1366047.42,190425.21,147,81,0.12,28,268388.22,19.05,11.67,High Revenue / Low Margin,139,115
+PROD11199,Chargix Power Bank 682,Mobiles & Accessories,Power Banks,Chargix,1351973.13,75722.91,138,83,0.05,18,170419.02,13.04,4.63,High Revenue / Low Margin,140,372
+PROD10202,Everline Storage Unit 770,Furniture,Storage Units,Everline,1342228.21,183917.41,135,82,0.11,20,188795.27,14.81,11.46,High Revenue / Low Margin,141,125
+PROD11019,Sonik Audio 246,Electronics,Audio,Sonik,1314961.62,124592.82,145,90,0.08,19,162181.52,13.1,7.69,High Revenue / Low Margin,142,229
+PROD10092,Voltech Power Bank 324,Mobiles & Accessories,Power Banks,Voltech,1301008.46,26296.02,173,100,-0.01,23,174188.32,13.29,-0.53,High Revenue / Low Margin,143,664
+PROD10128,PeakForm Activewear 671,Sports & Fitness,Activewear,PeakForm,1277373.73,205814.13,164,94,0.14,28,221073.29,17.07,14.02,High Revenue / Low Margin,144,102
+PROD10543,Zenbyte Accessorie 426,Electronics,Accessories,Zenbyte,1267419.59,187802.99,162,97,0.13,28,221811.71,17.28,12.73,High Revenue / Low Margin,145,120
+PROD11097,HomeCraft Small Appliance 557,Home & Kitchen,Small Appliances,HomeCraft,1254240.01,333432.85,129,81,0.24,7,73137.76,5.43,24.0,Star,146,42
+PROD10182,WoodCraft Studio Bedroom 911,Furniture,Bedroom,WoodCraft Studio,1253046.24,258927.04,136,88,0.18,20,185668.78,14.71,18.28,Star,147,69
+PROD10195,KitchenPro Decor 374,Home & Kitchen,Decor,KitchenPro,1242466.78,274456.12,138,82,0.2,30,279152.06,21.74,20.46,Star,148,61
+PROD11121,HomeCraft Office 478,Furniture,Office,HomeCraft,1241328.47,216691.03,128,73,0.15,17,160762.12,13.28,15.4,Star,149,91
+PROD11190,Rugged Co Car Care 731,Automotive Accessories,Car Care,Rugged Co,1231406.25,268739.6,187,105,0.2,33,224026.12,17.65,20.49,Star,150,66
+PROD11033,WoodCraft Studio Office 480,Furniture,Office,WoodCraft Studio,1209202.18,230847.22,158,95,0.17,21,160026.49,13.29,17.12,Star,151,80
+PROD10607,HomeCraft Storage 339,Home & Kitchen,Storage,HomeCraft,1206225.69,280674.74,145,87,0.22,9,72952.92,6.21,21.57,Star,152,59
+PROD10502,KitchenPro Cookware 123,Home & Kitchen,Cookware,KitchenPro,1202986.64,254237.44,140,85,0.2,12,107566.62,8.57,19.58,Star,153,71
+PROD10584,PeakForm Gym Equipment 460,Sports & Fitness,Gym Equipment,PeakForm,1180461.0,284787.44,158,92,0.23,29,218426.16,18.35,22.51,Star,154,56
+PROD10854,Sprintix Gym Equipment 287,Sports & Fitness,Gym Equipment,Sprintix,1154489.42,266974.22,130,79,0.21,30,268740.41,23.08,20.89,Star,155,67
+PROD10531,Everline Decor 788,Home & Kitchen,Decor,Everline,1146206.97,182612.01,142,88,0.14,24,188968.45,16.9,14.4,High Revenue / Low Margin,156,128
+PROD10253,TinyTots Baby Gear 246,Toys & Baby Products,Baby Gear,TinyTots,1138188.6,205480.18,161,91,0.17,12,81476.31,7.45,17.14,Star,157,103
+PROD11145,Nimbus Camera 640,Electronics,Cameras,Nimbus,1135716.18,159011.06,188,110,0.13,35,207889.73,18.62,12.62,High Revenue / Low Margin,158,170
+PROD10285,Chargix Smartphone 589,Mobiles & Accessories,Smartphones,Chargix,1133059.43,38473.21,131,73,0.01,18,167263.28,13.74,1.17,High Revenue / Low Margin,159,573
+PROD10616,Nexafone Charger 365,Mobiles & Accessories,Chargers,Nexafone,1130564.55,86718.48,129,78,0.05,14,130881.97,10.85,4.93,High Revenue / Low Margin,160,336
+PROD10447,Voltech Car Electronic 866,Automotive Accessories,Car Electronics,Voltech,1116808.6,176416.29,143,88,0.14,23,187761.7,16.08,13.75,High Revenue / Low Margin,161,142
+PROD10084,Quantex Accessorie 224,Electronics,Accessories,Quantex,1112520.88,132949.36,144,89,0.1,19,157035.0,13.19,9.5,High Revenue / Low Margin,162,206
+PROD10696,Voltech Car Electronic 278,Automotive Accessories,Car Electronics,Voltech,1097718.71,204820.37,181,110,0.16,23,141311.61,12.71,16.34,Star,163,104
+PROD11096,AutoGear Car Electronic 286,Automotive Accessories,Car Electronics,AutoGear,1071635.73,94867.76,167,97,0.06,14,94059.5,8.38,6.41,High Revenue / Low Margin,164,306
+PROD10175,Pixio Smartphone 933,Mobiles & Accessories,Smartphones,Pixio,1066913.45,142714.86,163,101,0.11,20,134977.12,12.27,11.47,High Revenue / Low Margin,165,192
+PROD10961,Voltech Car Care 849,Automotive Accessories,Car Care,Voltech,1062757.48,165170.58,166,100,0.13,29,193714.15,17.47,13.01,High Revenue / Low Margin,166,159
+PROD10812,Nimbus Accessorie 647,Electronics,Accessories,Nimbus,1059963.77,180755.39,153,94,0.14,14,100514.4,9.15,13.87,High Revenue / Low Margin,167,130
+PROD11164,AutoGear Car Electronic 975,Automotive Accessories,Car Electronics,AutoGear,1038475.93,179075.61,136,81,0.14,18,121617.36,13.24,13.94,High Revenue / Low Margin,168,135
+PROD11025,Rugged Co Bike Accessorie 852,Automotive Accessories,Bike Accessories,Rugged Co,1034745.9,175624.38,137,89,0.14,10,86195.01,7.3,14.28,High Revenue / Low Margin,169,143
+PROD10979,Nimbus Baby Gear 620,Toys & Baby Products,Baby Gear,Nimbus,1032037.14,160086.6,174,100,0.13,27,161359.19,15.52,13.41,High Revenue / Low Margin,170,169
+PROD10855,Sprintix Yoga 191,Sports & Fitness,Yoga,Sprintix,1030746.78,274322.85,151,87,0.25,16,102635.65,10.6,24.92,Star,171,62
+PROD11115,TinyTots Baby Care 996,Toys & Baby Products,Baby Care,TinyTots,1029932.23,266250.03,146,90,0.24,15,109072.47,10.27,23.74,Star,172,68
+PROD10686,LittleJoy Baby Care 235,Toys & Baby Products,Baby Care,LittleJoy,1027580.53,160996.61,152,91,0.15,14,99632.45,9.21,14.71,High Revenue / Low Margin,173,167
+PROD10886,Pixio Phone Case 928,Mobiles & Accessories,Phone Cases,Pixio,1019793.96,46538.46,135,84,0.03,16,126937.22,11.85,3.01,High Revenue / Low Margin,174,503
+PROD10605,Rugged Co Car Electronic 711,Automotive Accessories,Car Electronics,Rugged Co,1013163.87,180127.47,140,84,0.16,19,128330.85,13.57,15.68,Star,175,131
+PROD10758,HomeCraft Office 666,Furniture,Office,HomeCraft,999527.84,130248.74,141,84,0.11,17,115833.03,12.06,11.0,High Revenue / Low Margin,176,212
+PROD10841,HomeCraft Office 110,Furniture,Office,HomeCraft,987580.61,145677.37,134,87,0.13,21,158446.66,15.67,13.35,High Revenue / Low Margin,177,188
+PROD10514,Rugged Co Activewear 368,Sports & Fitness,Activewear,Rugged Co,958974.82,116493.02,163,104,0.1,14,84689.53,8.59,10.31,High Revenue / Low Margin,178,238
+PROD10289,Voltech Car Care 854,Automotive Accessories,Car Care,Voltech,949298.81,164424.65,147,91,0.15,23,153946.28,15.65,15.16,Star,179,162
+PROD10792,Everline Office 673,Furniture,Office,Everline,946483.65,112058.1,189,108,0.1,32,155256.24,16.93,9.88,High Revenue / Low Margin,180,251
+PROD11132,Nimbus Decor 628,Home & Kitchen,Decor,Nimbus,935579.3,115028.14,167,100,0.09,20,112054.07,11.98,9.49,High Revenue / Low Margin,181,243
+PROD10974,PureLeaf Personal Care Device 213,Health & Wellness,Personal Care Devices,PureLeaf,934422.34,177028.64,185,112,0.16,26,125312.97,14.05,15.86,Star,182,139
+PROD10671,PeakForm Supplement 402,Health & Wellness,Supplements,PeakForm,931824.19,166121.0,173,101,0.15,19,93331.79,10.98,14.92,High Revenue / Low Margin,183,155
+PROD11042,HomeCraft Office 958,Furniture,Office,HomeCraft,931239.02,152786.54,138,85,0.15,21,146137.57,15.22,15.19,Star,184,178
+PROD10749,Chargix Phone Case 503,Mobiles & Accessories,Phone Cases,Chargix,927777.44,10046.93,159,92,-0.01,14,81637.65,8.81,-0.83,High Revenue / Low Margin,185,924
+PROD10784,Nimbus Baby Gear 758,Toys & Baby Products,Baby Gear,Nimbus,908020.72,211181.68,144,89,0.21,30,187280.02,20.83,21.4,Star,186,94
+PROD10683,Rugged Co Car Electronic 677,Automotive Accessories,Car Electronics,Rugged Co,905410.95,163431.51,162,91,0.16,22,121640.1,13.58,16.32,Star,187,164
+PROD10016,AutoGear Car Electronic 661,Automotive Accessories,Car Electronics,AutoGear,898435.89,127706.99,122,73,0.12,12,82555.87,9.84,12.08,High Revenue / Low Margin,188,220
+PROD10896,Rugged Co Bike Accessorie 462,Automotive Accessories,Bike Accessories,Rugged Co,897743.67,213222.95,148,92,0.21,23,135882.27,15.54,21.49,Star,189,93
+PROD11056,AutoGear Car Electronic 358,Automotive Accessories,Car Electronics,AutoGear,896425.02,186421.27,125,74,0.19,27,190523.5,21.6,18.55,Star,190,124
+PROD10346,PeakForm Supplement 845,Health & Wellness,Supplements,PeakForm,886726.18,219253.3,184,104,0.23,37,184901.24,20.11,22.79,Star,191,88
+PROD10272,Voltech Power Bank 255,Mobiles & Accessories,Power Banks,Voltech,880566.16,54634.66,150,88,0.03,22,131481.85,14.67,3.41,High Revenue / Low Margin,192,463
+PROD10833,Nexafone Phone Case 346,Mobiles & Accessories,Phone Cases,Nexafone,877785.05,92142.81,128,86,0.09,7,50592.33,5.47,8.97,High Revenue / Low Margin,193,316
+PROD10807,Everline Office 919,Furniture,Office,Everline,875985.43,82590.76,183,110,0.06,29,131816.48,15.85,5.97,High Revenue / Low Margin,194,345
+PROD10190,KitchenPro Small Appliance 658,Home & Kitchen,Small Appliances,KitchenPro,871399.09,198919.89,136,83,0.21,12,78718.22,8.82,20.53,Star,195,106
+PROD10882,Chargix Phone Case 651,Mobiles & Accessories,Phone Cases,Chargix,868716.65,80630.65,136,81,0.07,12,79499.9,8.82,6.72,High Revenue / Low Margin,196,353
+PROD10151,Zenbyte Accessorie 648,Electronics,Accessories,Zenbyte,867892.02,70507.02,150,93,0.05,11,60132.06,7.33,5.22,High Revenue / Low Margin,197,394
+PROD10537,AutoGear Bike Accessorie 987,Automotive Accessories,Bike Accessories,AutoGear,862268.41,107788.39,158,85,0.1,30,168739.71,18.99,10.45,High Revenue / Low Margin,198,262
+PROD10007,PureLeaf Personal Care Device 301,Health & Wellness,Personal Care Devices,PureLeaf,856579.38,270772.98,170,95,0.3,30,151054.32,17.65,30.32,Star,199,65
+PROD10399,Voltech Tablet 112,Electronics,Tablets,Voltech,849840.75,95548.59,181,109,0.09,27,126889.74,14.92,8.64,High Revenue / Low Margin,200,304
+PROD10226,Sprintix Yoga 996,Sports & Fitness,Yoga,Sprintix,846718.22,146226.74,156,94,0.14,22,115686.54,14.1,13.76,High Revenue / Low Margin,201,187
+PROD10414,AutoGear Car Care 744,Automotive Accessories,Car Care,AutoGear,843262.8,158306.0,176,104,0.17,22,105798.47,12.5,17.26,Star,202,172
+PROD10375,TinyTots Baby Care 519,Toys & Baby Products,Baby Care,TinyTots,838201.83,165075.32,157,98,0.18,25,133545.15,15.92,18.03,Star,203,161
+PROD10863,Nexafone Phone Case 665,Mobiles & Accessories,Phone Cases,Nexafone,825660.52,1631.02,150,91,-0.04,21,117013.07,14.0,-3.98,High Revenue / Low Margin,204,1114
+PROD11014,HomeCraft Office 654,Furniture,Office,HomeCraft,821925.51,101260.13,163,95,0.1,19,92383.41,11.66,9.51,High Revenue / Low Margin,205,283
+PROD11179,TinyTots Baby Care 760,Toys & Baby Products,Baby Care,TinyTots,818996.23,153213.62,131,73,0.16,22,136468.84,16.79,16.14,Star,206,177
+PROD11034,Voltech Smartphone 358,Mobiles & Accessories,Smartphones,Voltech,818019.76,6359.26,162,99,-0.02,25,120465.91,15.43,-2.43,High Revenue / Low Margin,207,1016
+PROD10921,Everline Office 407,Furniture,Office,Everline,817297.32,104998.34,142,82,0.11,28,157803.81,19.72,10.99,High Revenue / Low Margin,208,271
+PROD10432,LittleJoy Toy 423,Toys & Baby Products,Toys,LittleJoy,817119.29,146759.12,157,91,0.17,24,125878.38,15.29,16.6,Star,209,186
+PROD10851,HomeCraft Storage 831,Home & Kitchen,Storage,HomeCraft,810911.98,86602.9,132,79,0.09,12,70797.81,9.09,8.87,High Revenue / Low Margin,210,337
+PROD11136,LittleJoy Toy 172,Toys & Baby Products,Toys,LittleJoy,808492.08,246857.64,124,75,0.28,14,91650.34,11.29,27.9,Star,211,73
+PROD10132,Everline Office 265,Furniture,Office,Everline,804316.26,166165.5,153,89,0.19,24,126613.89,15.69,19.31,Star,212,154
+PROD10512,HomeCraft Storage Unit 566,Furniture,Storage Units,HomeCraft,803351.49,69698.46,159,97,0.06,17,86337.79,10.69,5.88,High Revenue / Low Margin,213,398
+PROD10610,Voltech Bike Accessorie 800,Automotive Accessories,Bike Accessories,Voltech,801137.1,127499.52,119,68,0.14,18,125586.47,15.13,14.47,High Revenue / Low Margin,214,221
+PROD10952,WoodCraft Studio Storage Unit 514,Furniture,Storage Units,WoodCraft Studio,796008.9,114462.3,180,100,0.12,28,122327.05,15.56,12.28,High Revenue / Low Margin,215,245
+PROD10650,Quantex Laptop 776,Electronics,Laptops,Quantex,790951.48,25258.68,148,87,0.01,18,104479.13,12.16,0.52,High Revenue / Low Margin,216,676
+PROD10197,WoodCraft Studio Office 874,Furniture,Office,WoodCraft Studio,787807.13,108356.49,152,98,0.12,22,111980.12,14.47,11.6,High Revenue / Low Margin,217,260
+PROD10156,HomeCraft Living Room 887,Furniture,Living Room,HomeCraft,787661.34,134312.18,134,83,0.16,9,52829.71,6.72,15.57,Star,218,202
+PROD10034,GlowLab Supplement 581,Health & Wellness,Supplements,GlowLab,786979.52,162964.48,176,107,0.19,22,98955.28,12.5,19.34,Star,219,166
+PROD10787,Aarohi Dresse 151,Fashion - Women,Dresses,Aarohi,784719.66,176524.68,162,102,0.21,19,97341.14,11.73,21.41,Star,220,141
+PROD10139,KitchenPro Cookware 901,Home & Kitchen,Cookware,KitchenPro,783154.44,117802.62,138,83,0.13,17,101043.81,12.32,12.88,High Revenue / Low Margin,221,236
+PROD10705,Sonik Audio 592,Electronics,Audio,Sonik,780939.93,94732.65,132,83,0.11,23,126229.15,17.42,10.6,High Revenue / Low Margin,222,308
+PROD10004,PeakForm Personal Care Device 667,Health & Wellness,Personal Care Devices,PeakForm,777598.24,125837.9,154,92,0.14,19,94612.98,12.34,13.86,High Revenue / Low Margin,223,227
+PROD10579,Zenbyte Accessorie 622,Electronics,Accessories,Zenbyte,765180.05,8509.87,137,82,-0.02,13,71008.35,9.49,-2.46,High Revenue / Low Margin,224,964
+PROD11018,Nimbus Decor 182,Home & Kitchen,Decor,Nimbus,763501.79,94763.16,133,81,0.1,15,85111.74,11.28,9.52,High Revenue / Low Margin,225,307
+PROD10515,StrideOn Sports Shoe 370,Footwear,Sports Shoes,StrideOn,758793.28,176685.26,151,94,0.22,30,154071.82,19.87,21.89,Star,226,140
+PROD10180,PeakForm Activewear 889,Sports & Fitness,Activewear,PeakForm,758575.28,101660.84,156,95,0.1,24,107257.5,15.38,10.37,High Revenue / Low Margin,227,281
+PROD10082,WoodCraft Studio Bedroom 265,Furniture,Bedroom,WoodCraft Studio,758465.99,136232.63,147,92,0.16,24,128533.19,16.33,15.62,Star,228,197
+PROD11112,Nexafone Power Bank 143,Mobiles & Accessories,Power Banks,Nexafone,755096.71,49963.5,127,74,0.06,23,137628.82,18.11,5.56,High Revenue / Low Margin,229,481
+PROD10350,TinyTots Baby Gear 676,Toys & Baby Products,Baby Gear,TinyTots,753518.19,115663.43,124,73,0.14,20,131540.7,16.13,13.99,High Revenue / Low Margin,230,242
+PROD11079,Rugged Co Sports Shoe 493,Footwear,Sports Shoes,Rugged Co,752311.36,179132.24,193,116,0.23,41,159347.36,21.24,22.62,Star,231,134
+PROD10651,Voltech Audio 849,Electronics,Audio,Voltech,749682.32,-38013.68,160,89,-0.08,26,126447.6,16.25,-8.06,High Revenue / Low Margin,232,1194
+PROD10634,Comfeet Sandal 222,Footwear,Sandals,Comfeet,749200.91,209446.17,178,104,0.26,35,148356.85,19.66,26.0,Star,233,97
+PROD10374,TinyTots Baby Care 173,Toys & Baby Products,Baby Care,TinyTots,747609.76,91436.64,172,100,0.1,22,92979.93,12.79,10.16,High Revenue / Low Margin,234,320
+PROD10842,WoodCraft Studio Office 843,Furniture,Office,WoodCraft Studio,740746.39,65888.05,171,98,0.06,14,59909.64,8.19,6.45,High Revenue / Low Margin,235,416
+PROD10542,StrideOn Formal Shoe 114,Footwear,Formal Shoes,StrideOn,738011.75,110358.71,141,80,0.13,42,219896.68,29.79,12.5,High Revenue / Low Margin,236,252
+PROD10048,Sonik Tablet 835,Electronics,Tablets,Sonik,735210.95,-9971.95,154,91,-0.04,9,42096.31,5.84,-3.82,High Revenue / Low Margin,237,1191
+PROD10268,Quantex Laptop 652,Electronics,Laptops,Quantex,734346.81,114511.02,147,89,0.13,9,41914.92,6.12,12.76,High Revenue / Low Margin,238,244
+PROD10491,WoodCraft Studio Office 512,Furniture,Office,WoodCraft Studio,729302.19,67340.19,150,92,0.09,24,110746.47,16.0,8.6,High Revenue / Low Margin,239,405
+PROD10730,Comfeet Sandal 441,Footwear,Sandals,Comfeet,724950.41,165798.15,146,85,0.2,31,157267.68,21.23,20.32,Star,240,157
+PROD11108,HomeCraft Living Room 162,Furniture,Living Room,HomeCraft,724667.04,150705.9,153,90,0.18,22,104542.89,14.38,17.82,Star,241,182
+PROD10177,StyleForge Ethnic Wear 325,Fashion - Women,Ethnic Wear,StyleForge,724602.19,240058.49,190,110,0.31,22,84660.14,11.58,31.41,Star,242,74
+PROD10068,KitchenPro Cookware 968,Home & Kitchen,Cookware,KitchenPro,722710.87,65888.83,138,87,0.08,22,110686.86,15.94,7.58,High Revenue / Low Margin,243,415
+PROD10222,AutoGear Car Electronic 440,Automotive Accessories,Car Electronics,AutoGear,717299.38,107223.36,142,81,0.13,19,102123.26,13.38,12.53,High Revenue / Low Margin,244,265
+PROD10575,WoodCraft Studio Bedroom 186,Furniture,Bedroom,WoodCraft Studio,716940.17,108133.85,138,84,0.13,21,106464.74,15.22,13.22,High Revenue / Low Margin,245,261
+PROD10704,PeakForm Yoga 802,Sports & Fitness,Yoga,PeakForm,711952.3,67124.05,165,97,0.07,17,75935.69,10.3,6.77,High Revenue / Low Margin,246,408
+PROD10392,Chargix Charger 268,Mobiles & Accessories,Chargers,Chargix,710894.16,14466.76,155,96,-0.0,22,99552.84,14.19,-0.45,High Revenue / Low Margin,247,850
+PROD11157,Rugged Co Outdoor 251,Sports & Fitness,Outdoor,Rugged Co,710022.32,133674.55,173,98,0.18,38,152230.64,21.97,17.5,Star,248,204
+PROD10630,Aarohi Dresse 293,Fashion - Women,Dresses,Aarohi,709381.98,300269.81,157,95,0.41,33,149824.05,21.02,41.37,Star,249,52
+PROD11074,HomeCraft Storage Unit 735,Furniture,Storage Units,HomeCraft,708682.04,44407.72,148,89,0.04,25,119394.83,16.89,3.84,High Revenue / Low Margin,250,524
+PROD11083,Rugged Co Activewear 469,Sports & Fitness,Activewear,Rugged Co,705345.4,177588.2,142,90,0.22,14,72624.91,9.86,22.02,Star,251,138
+PROD11185,KitchenPro Cookware 388,Home & Kitchen,Cookware,KitchenPro,703191.88,180050.2,136,72,0.24,19,96143.52,13.97,23.8,Star,252,132
+PROD10236,Voltech Tablet 529,Electronics,Tablets,Voltech,700135.33,106851.01,174,97,0.13,15,60198.73,8.62,13.11,High Revenue / Low Margin,253,266
+PROD11092,StrideOn Sandal 986,Footwear,Sandals,StrideOn,698292.77,219877.52,171,94,0.3,47,190568.31,27.49,30.33,Star,254,87
+PROD10995,WoodCraft Studio Storage Unit 725,Furniture,Storage Units,WoodCraft Studio,692219.34,135722.6,137,81,0.17,20,94908.85,14.6,17.33,Star,255,198
+PROD10357,HomeCraft Storage Unit 517,Furniture,Storage Units,HomeCraft,691964.01,144011.31,123,81,0.19,13,75907.02,10.57,19.15,Star,256,190
+PROD10964,Quantex Camera 392,Electronics,Cameras,Quantex,691069.16,49699.32,148,88,0.05,18,85361.76,12.16,5.29,High Revenue / Low Margin,257,482
+PROD11102,PureLeaf Personal Care Device 745,Health & Wellness,Personal Care Devices,PureLeaf,691021.42,88684.54,138,86,0.1,29,140358.78,21.01,10.41,High Revenue / Low Margin,258,326
+PROD11123,Nexafone Charger 686,Mobiles & Accessories,Chargers,Nexafone,685391.55,58535.71,166,94,0.07,25,105233.11,15.06,7.14,High Revenue / Low Margin,259,444
+PROD11172,Everline Living Room 946,Furniture,Living Room,Everline,685199.39,97900.94,137,80,0.11,2,11170.06,1.46,11.03,High Revenue / Low Margin,260,293
+PROD11146,PureLeaf Fitness Health 485,Health & Wellness,Fitness Health,PureLeaf,684308.84,180049.84,140,83,0.24,25,122619.16,17.86,23.93,Star,261,133
+PROD11124,Sprintix Yoga 112,Sports & Fitness,Yoga,Sprintix,681993.68,85922.58,155,94,0.1,12,47005.36,7.74,10.2,High Revenue / Low Margin,262,338
+PROD10261,Rugged Co Activewear 995,Sports & Fitness,Activewear,Rugged Co,681810.21,126783.79,169,96,0.17,21,84302.7,12.43,16.88,Star,263,223
+PROD10106,HomeCraft Office 905,Furniture,Office,HomeCraft,678676.28,63045.36,166,95,0.07,19,80872.93,11.45,7.07,High Revenue / Low Margin,264,423
+PROD10154,WoodCraft Studio Storage Unit 801,Furniture,Storage Units,WoodCraft Studio,676221.14,82467.98,156,95,0.1,27,117187.86,17.31,9.77,High Revenue / Low Margin,265,346
+PROD11001,Pixio Charger 943,Mobiles & Accessories,Chargers,Pixio,675545.3,13308.14,156,96,-0.01,24,100431.14,15.38,-1.02,High Revenue / Low Margin,266,865
+PROD10641,PeakForm Activewear 711,Sports & Fitness,Activewear,PeakForm,668311.9,78490.96,162,104,0.1,22,97616.83,13.58,9.7,High Revenue / Low Margin,267,361
+PROD10744,Everline Bedroom 538,Furniture,Bedroom,Everline,661957.09,91488.13,148,95,0.13,30,140645.17,20.27,12.5,High Revenue / Low Margin,268,319
+PROD10216,PeakForm Supplement 693,Health & Wellness,Supplements,PeakForm,661641.71,107308.05,163,100,0.14,24,92031.56,14.72,14.44,High Revenue / Low Margin,269,264
+PROD10913,Everline Living Room 479,Furniture,Living Room,Everline,659450.18,78561.88,170,98,0.1,27,105647.28,15.88,10.37,High Revenue / Low Margin,270,359
+PROD11116,Sprintix Gym Equipment 329,Sports & Fitness,Gym Equipment,Sprintix,655140.33,163408.17,152,93,0.23,23,100319.68,15.13,23.22,Star,271,165
+PROD10731,Nimbus Baby Care 733,Toys & Baby Products,Baby Care,Nimbus,650991.79,99491.47,151,98,0.12,28,116321.93,18.54,12.42,High Revenue / Low Margin,272,288
+PROD10849,Everline Living Room 213,Furniture,Living Room,Everline,649546.36,112849.21,165,102,0.15,22,80119.32,13.33,15.46,Star,273,249
+PROD10473,Sprintix Outdoor 617,Sports & Fitness,Outdoor,Sprintix,647405.82,170161.52,130,79,0.25,12,56437.45,9.23,24.96,Star,274,152
+PROD10372,Quantex Tablet 906,Electronics,Tablets,Quantex,647329.71,27559.27,151,94,0.02,26,109245.91,17.22,2.36,High Revenue / Low Margin,275,657
+PROD11166,StrideOn Sandal 994,Footwear,Sandals,StrideOn,643021.12,178607.35,171,92,0.26,28,106893.66,16.37,26.18,Star,276,136
+PROD11131,Nimbus Baby Care 273,Toys & Baby Products,Baby Care,Nimbus,638684.54,98414.02,181,106,0.13,29,106753.68,16.02,13.08,High Revenue / Low Margin,277,290
+PROD10074,Rugged Co Outdoor 667,Sports & Fitness,Outdoor,Rugged Co,638408.61,174964.02,127,76,0.26,14,75645.98,11.02,26.33,Star,278,144
+PROD11032,StrideOn Sports Shoe 281,Footwear,Sports Shoes,StrideOn,638279.58,106380.94,182,111,0.15,38,134646.72,20.88,14.69,High Revenue / Low Margin,279,268
+PROD10528,Sprintix Casual Shoe 188,Footwear,Casual Shoes,Sprintix,632097.54,66457.58,142,92,0.08,40,176196.49,28.17,8.16,High Revenue / Low Margin,280,411
+PROD10587,KitchenPro Cookware 222,Home & Kitchen,Cookware,KitchenPro,628824.33,67776.68,173,103,0.09,32,119395.06,18.5,9.28,High Revenue / Low Margin,281,402
+PROD10227,HomeCraft Storage Unit 174,Furniture,Storage Units,HomeCraft,626508.07,60849.85,134,86,0.07,26,122172.56,19.4,7.2,High Revenue / Low Margin,282,432
+PROD10559,StyleForge Shirt 866,Fashion - Men,Shirts,StyleForge,622339.92,272409.64,161,98,0.42,24,86822.3,14.91,41.98,Star,283,63
+PROD10018,StyleForge Dresse 755,Fashion - Women,Dresses,StyleForge,613531.57,129198.01,171,104,0.18,25,88351.3,14.62,18.25,Star,284,217
+PROD10662,Sprintix Activewear 861,Sports & Fitness,Activewear,Sprintix,611551.01,62787.73,148,91,0.07,14,56669.95,9.46,7.43,High Revenue / Low Margin,285,425
+PROD10126,Meadow Lane Ethnic Wear 160,Fashion - Women,Ethnic Wear,Meadow Lane,611174.75,174890.75,144,80,0.27,22,99973.46,15.28,26.86,Star,286,145
+PROD10870,StrideOn Sports Shoe 580,Footwear,Sports Shoes,StrideOn,610870.66,194988.16,165,97,0.3,27,99319.5,16.36,29.91,Star,287,112
+PROD10443,Zenbyte Audio 413,Electronics,Audio,Zenbyte,609794.09,10905.64,139,77,-0.01,20,88425.1,14.39,-0.79,High Revenue / Low Margin,288,912
+PROD11153,HomeCraft Small Appliance 383,Home & Kitchen,Small Appliances,HomeCraft,608194.65,58623.69,129,82,0.07,15,70453.63,11.63,7.42,High Revenue / Low Margin,289,442
+PROD10693,Urban Thread Winter Wear 307,Fashion - Men,Winter Wear,Urban Thread,607540.09,154241.04,155,93,0.24,24,95130.5,15.48,23.83,Star,290,176
+PROD10026,PeakForm Outdoor 801,Sports & Fitness,Outdoor,PeakForm,606164.87,85761.85,142,88,0.13,18,74162.48,12.68,12.55,High Revenue / Low Margin,291,340
+PROD10439,Voltech Car Electronic 490,Automotive Accessories,Car Electronics,Voltech,605829.61,70540.52,133,84,0.1,22,101171.15,16.54,9.6,High Revenue / Low Margin,292,393
+PROD10121,Rugged Co Sandal 728,Footwear,Sandals,Rugged Co,605697.61,170584.67,157,96,0.25,40,154107.11,25.48,25.47,Star,293,150
+PROD10928,HomeCraft Storage Unit 667,Furniture,Storage Units,HomeCraft,596525.61,68381.97,151,94,0.09,23,94651.3,15.23,9.28,High Revenue / Low Margin,294,400
+PROD10750,Everline Living Room 943,Furniture,Living Room,Everline,594741.21,125918.49,114,77,0.2,7,36188.53,6.14,19.51,Star,295,226
+PROD10959,WoodCraft Studio Bedroom 693,Furniture,Bedroom,WoodCraft Studio,589147.45,108486.91,141,83,0.16,13,53518.99,9.22,15.69,Star,296,259
+PROD10529,PeakForm Fitness Health 802,Health & Wellness,Fitness Health,PeakForm,586540.87,109934.95,168,110,0.16,21,74485.54,12.5,16.33,Star,297,253
+PROD10791,Rugged Co Car Care 384,Automotive Accessories,Car Care,Rugged Co,585835.98,101059.9,136,84,0.16,22,90609.96,16.18,15.93,Star,298,285
+PROD10690,Quantex Accessorie 559,Electronics,Accessories,Quantex,585556.61,68408.14,163,97,0.1,27,95601.0,16.56,9.58,High Revenue / Low Margin,299,399
+PROD10256,GlowLab Personal Care Device 470,Health & Wellness,Personal Care Devices,GlowLab,583324.63,63808.22,161,99,0.09,21,75734.35,13.04,8.63,High Revenue / Low Margin,300,421
+PROD11137,Aarohi Top 156,Fashion - Women,Tops,Aarohi,582270.83,220198.5,151,90,0.36,27,98279.07,17.88,36.3,Star,301,86
+PROD10642,WoodCraft Studio Office 856,Furniture,Office,WoodCraft Studio,582225.34,50935.14,140,89,0.07,25,99180.66,17.86,6.87,High Revenue / Low Margin,302,475
+PROD10100,Sprintix Activewear 396,Sports & Fitness,Activewear,Sprintix,581296.16,129862.16,150,91,0.22,25,97650.93,16.67,21.56,Star,303,213
+PROD10409,Nimbus Tablet 574,Electronics,Tablets,Nimbus,580825.81,67514.85,149,90,0.1,18,71787.94,12.08,9.74,High Revenue / Low Margin,304,404
+PROD11005,Rugged Co Car Electronic 867,Automotive Accessories,Car Electronics,Rugged Co,579931.42,75346.3,156,94,0.11,22,84834.06,14.1,10.7,High Revenue / Low Margin,305,374
+PROD11024,PureLeaf Personal Care Device 380,Health & Wellness,Personal Care Devices,PureLeaf,576562.56,112593.42,129,81,0.17,20,86635.87,15.5,17.38,Star,306,250
+PROD10214,Everline Decor 319,Home & Kitchen,Decor,Everline,576328.25,136589.9,159,93,0.22,29,108078.54,18.24,21.54,Star,307,196
+PROD10279,Sprintix Formal Shoe 597,Footwear,Formal Shoes,Sprintix,575518.93,112905.91,122,75,0.18,30,137694.92,24.59,17.62,Star,308,248
+PROD11050,Rugged Co Car Electronic 115,Automotive Accessories,Car Electronics,Rugged Co,573703.46,116165.24,162,94,0.17,34,120617.61,20.99,17.44,Star,309,239
+PROD11094,StyleForge Dresse 451,Fashion - Women,Dresses,StyleForge,568517.47,183461.43,151,91,0.31,37,140848.66,24.5,31.35,Star,310,126
+PROD10925,LittleJoy Toy 852,Toys & Baby Products,Toys,LittleJoy,565779.07,83416.0,159,94,0.13,22,80330.24,13.84,12.95,High Revenue / Low Margin,311,343
+PROD10297,HomeCraft Bedroom 713,Furniture,Bedroom,HomeCraft,564620.03,106798.48,145,90,0.16,10,37947.89,6.9,16.25,Star,312,267
+PROD10707,Aarohi Ethnic Wear 103,Fashion - Women,Ethnic Wear,Aarohi,563099.89,124189.89,125,75,0.2,17,74938.68,13.6,19.77,Star,313,231
+PROD10847,Rugged Co Formal Shoe 987,Footwear,Formal Shoes,Rugged Co,562110.19,135660.27,149,93,0.22,41,150006.9,27.52,22.2,Star,314,199
+PROD10815,StrideOn Formal Shoe 340,Footwear,Formal Shoes,StrideOn,559616.28,125965.83,173,102,0.21,45,143665.3,26.01,20.5,Star,315,225
+PROD10312,Sonik Accessorie 965,Electronics,Accessories,Sonik,558979.04,79289.99,141,78,0.11,19,79514.67,13.48,11.0,High Revenue / Low Margin,316,358
+PROD10777,Sprintix Activewear 673,Sports & Fitness,Activewear,Sprintix,558199.14,88177.28,154,88,0.14,21,70589.5,13.64,14.02,High Revenue / Low Margin,317,331
+PROD10161,Urban Thread Ethnic Wear 366,Fashion - Men,Ethnic Wear,Urban Thread,555549.29,216610.09,160,95,0.38,26,88130.88,16.25,37.52,Star,318,92
+PROD10079,Chargix Power Bank 744,Mobiles & Accessories,Power Banks,Chargix,554903.3,59126.66,149,94,0.09,21,75664.58,14.09,8.52,High Revenue / Low Margin,319,440
+PROD10067,Pixio Charger 867,Mobiles & Accessories,Chargers,Pixio,553770.0,33686.7,165,97,0.04,25,83639.2,15.15,4.33,High Revenue / Low Margin,320,599
+PROD10050,Urban Thread Winter Wear 276,Fashion - Women,Winter Wear,Urban Thread,550408.98,206009.38,170,96,0.35,24,79576.34,14.12,35.12,Star,321,101
+PROD11059,HomeCraft Bedroom 197,Furniture,Bedroom,HomeCraft,549389.51,39681.67,194,115,0.05,36,104546.69,18.56,4.96,High Revenue / Low Margin,322,560
+PROD10710,Nimbus Small Appliance 159,Home & Kitchen,Small Appliances,Nimbus,548203.28,82165.85,141,83,0.13,15,62117.5,10.64,12.55,High Revenue / Low Margin,323,348
+PROD10934,TinyTots Toy 505,Toys & Baby Products,Toys,TinyTots,540675.34,123867.34,150,93,0.21,27,95376.73,18.0,20.66,Star,324,232
+PROD10075,Rugged Co Sandal 416,Footwear,Sandals,Rugged Co,540431.28,160453.5,182,114,0.27,40,116831.02,21.98,27.15,Star,325,168
+PROD10347,Urban Thread Trouser 214,Fashion - Men,Trousers,Urban Thread,538762.49,142077.52,187,114,0.24,20,60772.4,10.7,24.09,Star,326,193
+PROD10981,KitchenPro Storage 692,Home & Kitchen,Storage,KitchenPro,535410.71,88494.11,180,113,0.15,20,58307.85,11.11,14.99,High Revenue / Low Margin,327,327
+PROD10912,Voltech Charger 709,Mobiles & Accessories,Chargers,Voltech,533243.13,48063.52,151,94,0.07,24,81696.94,15.89,6.87,High Revenue / Low Margin,328,493
+PROD10168,Nimbus Toy 589,Toys & Baby Products,Toys,Nimbus,533143.02,79941.17,145,95,0.14,24,88153.77,16.55,13.97,High Revenue / Low Margin,329,356
+PROD10274,HomeCraft Office 171,Furniture,Office,HomeCraft,532783.17,53302.03,157,92,0.08,27,94863.99,17.2,7.68,High Revenue / Low Margin,330,467
+PROD10694,Rugged Co Car Care 308,Automotive Accessories,Car Care,Rugged Co,528736.08,97135.56,138,83,0.16,23,83451.08,16.67,15.53,Star,331,297
+PROD10095,Rugged Co Activewear 160,Sports & Fitness,Activewear,Rugged Co,526602.83,133490.53,157,90,0.24,22,72838.66,14.01,23.85,Star,332,205
+PROD10333,Rugged Co Sandal 207,Footwear,Sandals,Rugged Co,522702.3,155262.09,183,112,0.29,50,141584.41,27.32,28.63,Star,333,175
+PROD10852,Rugged Co Sandal 733,Footwear,Sandals,Rugged Co,522686.5,75319.72,133,86,0.1,30,115066.65,22.56,10.1,High Revenue / Low Margin,334,375
+PROD10213,Quantex Audio 988,Electronics,Audio,Quantex,522416.74,78408.76,162,102,0.13,26,82829.54,16.05,13.17,High Revenue / Low Margin,335,362
+PROD10689,Quantex Camera 642,Electronics,Cameras,Quantex,521997.46,18039.08,158,96,0.01,33,110780.25,20.89,1.2,High Revenue / Low Margin,336,778
+PROD10960,Urban Thread Top 440,Fashion - Women,Tops,Urban Thread,521804.55,189420.42,123,77,0.35,17,70997.56,13.82,34.68,Star,337,117
+PROD10179,Nimbus Baby Gear 985,Toys & Baby Products,Baby Gear,Nimbus,518480.64,88121.7,159,90,0.15,31,101619.91,19.5,15.46,Star,338,332
+PROD10951,PeakForm Supplement 913,Health & Wellness,Supplements,PeakForm,517597.14,152054.64,183,114,0.28,23,66603.47,12.57,28.49,Star,339,179
+PROD10938,Nimbus Camera 869,Electronics,Cameras,Nimbus,517584.3,43782.06,191,108,0.06,30,82324.98,15.71,6.42,High Revenue / Low Margin,340,529
+PROD10919,Rugged Co Bike Accessorie 163,Automotive Accessories,Bike Accessories,Rugged Co,517427.48,44515.04,143,92,0.05,19,64873.86,13.29,5.1,High Revenue / Low Margin,341,521
+PROD10747,Nimbus Audio 139,Electronics,Audio,Nimbus,516788.83,10002.0,187,114,-0.0,27,76264.88,14.44,-0.25,High Revenue / Low Margin,342,925
+PROD10717,Sprintix Outdoor 263,Sports & Fitness,Outdoor,Sprintix,515361.27,89706.27,162,97,0.15,18,58785.4,11.11,15.11,High Revenue / Low Margin,343,324
+PROD10926,HomeCraft Storage Unit 886,Furniture,Storage Units,HomeCraft,514569.64,61264.48,158,96,0.11,20,65245.45,12.66,10.78,High Revenue / Low Margin,344,431
+PROD10290,PeakForm Supplement 344,Health & Wellness,Supplements,PeakForm,514174.28,93628.71,151,88,0.16,23,78633.76,15.23,16.14,Star,345,312
+PROD10740,HomeCraft Storage 875,Home & Kitchen,Storage,HomeCraft,512752.49,52545.05,154,95,0.07,25,83422.94,16.23,7.24,High Revenue / Low Margin,346,469
+PROD10002,Voltech Bike Accessorie 599,Automotive Accessories,Bike Accessories,Voltech,511505.12,57903.64,139,85,0.1,28,97313.43,20.14,9.68,High Revenue / Low Margin,347,448
+PROD10850,Nexafone Power Bank 850,Mobiles & Accessories,Power Banks,Nexafone,505669.22,-1070.73,155,91,-0.03,40,129255.6,25.81,-3.46,High Revenue / Low Margin,348,1174
+PROD11197,Voltech Laptop 696,Electronics,Laptops,Voltech,505578.4,47386.6,146,90,0.06,18,61442.5,12.33,5.61,High Revenue / Low Margin,349,498
+PROD10666,LittleJoy Toy 808,Toys & Baby Products,Toys,LittleJoy,503904.72,126863.14,131,73,0.25,20,74657.42,15.27,24.84,Star,350,222
+PROD10770,LittleJoy Baby Care 586,Toys & Baby Products,Baby Care,LittleJoy,502204.4,118235.5,161,99,0.22,25,76658.91,15.53,21.85,Star,351,233
+PROD10501,Nimbus Audio 441,Electronics,Audio,Nimbus,501845.89,85223.53,154,93,0.15,30,98679.9,19.48,14.7,High Revenue / Low Margin,352,342
+PROD10257,WoodCraft Studio Storage Unit 276,Furniture,Storage Units,WoodCraft Studio,500930.32,83078.23,141,87,0.15,20,68760.87,14.18,14.64,High Revenue / Low Margin,353,344
+PROD10405,Voltech Smartphone 889,Mobiles & Accessories,Smartphones,Voltech,500926.93,14990.33,167,97,0.0,19,58010.15,11.38,0.09,High Revenue / Low Margin,354,839
+PROD10428,Sprintix Outdoor 792,Sports & Fitness,Outdoor,Sprintix,500488.76,94166.36,132,88,0.16,22,85131.36,16.67,16.42,Star,355,310
+PROD10165,Sonik Laptop 548,Electronics,Laptops,Sonik,499089.44,26892.81,179,99,0.04,31,82478.08,17.32,3.65,High Revenue / Low Margin,356,660
+PROD11118,GlowLab Personal Care Device 962,Health & Wellness,Personal Care Devices,GlowLab,498739.1,109119.32,186,107,0.19,27,73394.69,14.52,19.45,Star,357,255
+PROD10781,PeakForm Activewear 593,Sports & Fitness,Activewear,PeakForm,498225.4,96277.49,169,93,0.17,30,89527.2,17.75,17.28,Star,358,301
+PROD10287,StyleForge Dresse 915,Fashion - Women,Dresses,StyleForge,494539.48,186896.61,151,89,0.37,31,100828.99,20.53,36.57,Star,359,122
+PROD10794,PeakForm Outdoor 560,Sports & Fitness,Outdoor,PeakForm,485484.85,108853.45,155,95,0.21,21,62858.68,13.55,21.25,Star,360,256
+PROD10778,StyleForge Winter Wear 958,Fashion - Men,Winter Wear,StyleForge,485378.96,193061.66,165,99,0.39,15,45447.57,9.09,39.01,Star,361,114
+PROD10363,LittleJoy Baby Care 245,Toys & Baby Products,Baby Care,LittleJoy,484613.28,91898.24,148,85,0.17,29,92802.49,19.59,17.46,Star,362,317
+PROD10492,LittleJoy Baby Gear 621,Toys & Baby Products,Baby Gear,LittleJoy,481847.51,116066.78,161,98,0.22,16,44495.25,9.94,22.22,Star,363,240
+PROD10869,PeakForm Outdoor 601,Sports & Fitness,Outdoor,PeakForm,480649.87,89205.39,172,106,0.16,39,108384.71,22.67,16.19,Star,364,325
+PROD10099,Aarohi Dresse 307,Fashion - Women,Dresses,Aarohi,479779.1,182755.34,132,84,0.38,25,90386.06,18.94,37.53,Star,365,127
+PROD11160,Chargix Power Bank 898,Mobiles & Accessories,Power Banks,Chargix,479285.71,12811.21,150,87,-0.01,24,74690.53,16.0,-1.04,High Revenue / Low Margin,366,875
+PROD11008,AutoGear Car Care 298,Automotive Accessories,Car Care,AutoGear,477864.18,74349.38,146,92,0.14,24,80323.43,16.44,14.13,High Revenue / Low Margin,367,377
+PROD10280,Urban Thread Ethnic Wear 220,Fashion - Women,Ethnic Wear,Urban Thread,477790.32,170218.44,154,93,0.35,32,96892.44,20.78,34.64,Star,368,151
+PROD11158,StyleForge Winter Wear 491,Fashion - Men,Winter Wear,StyleForge,472519.84,165344.6,146,91,0.33,13,43246.04,8.9,32.87,Star,369,158
+PROD10094,AutoGear Car Care 370,Automotive Accessories,Car Care,AutoGear,471919.12,96929.47,163,100,0.19,18,54025.76,11.04,18.7,Star,370,299
+PROD11088,Nimbus Storage 920,Home & Kitchen,Storage,Nimbus,470713.25,80221.65,172,99,0.16,43,119907.69,25.0,16.01,Star,371,355
+PROD10467,Voltech Power Bank 384,Mobiles & Accessories,Power Banks,Voltech,468899.65,11436.0,205,114,-0.01,37,86189.3,18.05,-0.53,High Revenue / Low Margin,372,907
+PROD10864,Urban Thread Ethnic Wear 557,Fashion - Women,Ethnic Wear,Urban Thread,467441.93,147432.89,191,113,0.3,17,40039.4,8.9,29.69,Star,373,183
+PROD10469,GlowLab Supplement 224,Health & Wellness,Supplements,GlowLab,466269.73,49998.97,151,94,0.08,18,51241.59,11.92,7.84,High Revenue / Low Margin,374,480
+PROD10108,Voltech Bike Accessorie 166,Automotive Accessories,Bike Accessories,Voltech,466039.55,76843.25,170,103,0.15,19,50189.34,11.18,14.6,High Revenue / Low Margin,375,367
+PROD11130,Comfeet Formal Shoe 715,Footwear,Formal Shoes,Comfeet,464536.44,97084.04,133,82,0.19,21,71393.73,15.79,18.83,Star,376,298
+PROD10999,PeakForm Yoga 373,Sports & Fitness,Yoga,PeakForm,462693.76,76152.83,139,87,0.15,15,53831.24,10.79,14.81,High Revenue / Low Margin,377,369
+PROD10111,StyleForge Shirt 540,Fashion - Men,Shirts,StyleForge,461742.48,96337.08,180,99,0.18,34,90006.48,18.89,18.28,Star,378,300
+PROD10497,Everline Living Room 761,Furniture,Living Room,Everline,461044.29,27716.01,154,99,0.03,24,75638.32,15.58,3.18,High Revenue / Low Margin,379,654
+PROD10301,Urban Thread Shirt 201,Fashion - Men,Shirts,Urban Thread,459151.76,188212.28,164,101,0.39,29,84222.93,17.68,38.92,Star,380,119
+PROD11085,Rugged Co Trouser 112,Fashion - Men,Trousers,Rugged Co,458205.36,151521.24,148,89,0.32,35,105440.37,23.65,31.55,Star,381,180
+PROD10283,Kohlwear Winter Wear 755,Fashion - Men,Winter Wear,Kohlwear,458051.22,187706.0,181,109,0.4,28,68294.44,15.47,40.34,Star,382,121
+PROD10294,Urban Thread Dresse 343,Fashion - Women,Dresses,Urban Thread,455229.1,134711.1,170,101,0.28,20,54093.57,11.76,28.38,Star,383,200
+PROD10839,StrideOn Sandal 974,Footwear,Sandals,StrideOn,452048.43,139298.73,155,88,0.29,42,118439.39,27.1,29.25,Star,384,195
+PROD10714,TinyTots Toy 975,Toys & Baby Products,Toys,TinyTots,451024.5,48267.69,157,91,0.08,23,68830.16,14.65,8.34,High Revenue / Low Margin,385,490
+PROD10594,HomeCraft Office 128,Furniture,Office,HomeCraft,448808.83,55204.19,143,87,0.1,23,72903.03,16.08,9.77,High Revenue / Low Margin,386,461
+PROD10218,HomeCraft Storage Unit 744,Furniture,Storage Units,HomeCraft,446454.79,38190.01,154,94,0.05,10,30756.1,6.49,5.46,High Revenue / Low Margin,387,576
+PROD10076,Everline Living Room 273,Furniture,Living Room,Everline,446127.96,52103.64,144,92,0.09,44,134512.87,30.56,9.27,High Revenue / Low Margin,388,470
+PROD10678,Rugged Co Formal Shoe 830,Footwear,Formal Shoes,Rugged Co,443740.68,88369.28,127,76,0.17,34,117735.98,26.77,16.87,Star,389,328
+PROD11126,WoodCraft Studio Office 423,Furniture,Office,WoodCraft Studio,441107.82,45961.18,136,81,0.09,21,65266.71,15.44,8.67,High Revenue / Low Margin,390,506
+PROD10006,Sonik Audio 207,Electronics,Audio,Sonik,439731.31,82.09,158,97,-0.02,18,46520.46,11.39,-1.52,High Revenue / Low Margin,391,1164
+PROD11041,TinyTots Baby Care 985,Toys & Baby Products,Baby Care,TinyTots,438375.18,92704.42,139,89,0.18,24,69519.13,17.27,18.33,Star,392,315
+PROD10158,Meadow Lane Top 721,Fashion - Women,Tops,Meadow Lane,436174.86,92967.6,171,103,0.2,33,84598.5,19.3,20.05,Star,393,314
+PROD10566,Lumiere Makeup 513,Beauty & Personal Care,Makeup,Lumiere,435949.16,104480.44,187,105,0.21,17,37493.71,9.09,21.41,Star,394,274
+PROD10194,WoodCraft Studio Bedroom 836,Furniture,Bedroom,WoodCraft Studio,435196.44,38269.44,135,82,0.05,15,48531.09,11.11,4.5,High Revenue / Low Margin,395,575
+PROD10466,Aarohi Dresse 621,Fashion - Women,Dresses,Aarohi,435072.78,97651.85,173,99,0.21,33,84380.93,19.08,21.32,Star,396,294
+PROD10879,Aarohi Ethnic Wear 445,Fashion - Women,Ethnic Wear,Aarohi,434891.01,131042.01,159,99,0.27,30,85183.66,18.87,27.41,Star,397,211
+PROD10098,StrideOn Sports Shoe 808,Footwear,Sports Shoes,StrideOn,433672.09,128834.77,172,105,0.29,34,85359.6,19.77,28.85,Star,398,219
+PROD10549,Meadow Lane Dresse 208,Fashion - Women,Dresses,Meadow Lane,431513.63,108577.03,140,85,0.23,9,26943.52,6.43,22.64,Star,399,258
+PROD11141,Comfeet Sports Shoe 918,Footwear,Sports Shoes,Comfeet,430292.2,132542.68,162,93,0.29,37,95419.66,22.84,29.13,Star,400,208
+PROD11114,Nexafone Power Bank 703,Mobiles & Accessories,Power Banks,Nexafone,430203.02,41689.42,160,92,0.09,22,58948.15,13.75,8.95,High Revenue / Low Margin,401,547
+PROD10564,Rugged Co Casual Shoe 482,Footwear,Casual Shoes,Rugged Co,430066.98,94585.69,167,106,0.19,44,112978.39,26.35,19.41,Star,402,309
+PROD10250,Rugged Co Ethnic Wear 770,Fashion - Men,Ethnic Wear,Rugged Co,429902.63,117465.68,133,85,0.24,19,60540.14,14.29,24.21,Star,403,237
+PROD10527,Comfeet Sandal 730,Footwear,Sandals,Comfeet,427458.97,107386.33,177,96,0.25,39,92124.26,22.03,24.51,Star,404,263
+PROD10861,HomeCraft Storage 558,Home & Kitchen,Storage,HomeCraft,426159.08,87964.84,164,99,0.19,22,57681.86,13.41,18.99,Star,405,333
+PROD10933,PureLeaf Fitness Health 689,Health & Wellness,Fitness Health,PureLeaf,416077.07,47757.47,132,83,0.09,12,39214.22,9.09,9.2,High Revenue / Low Margin,406,494
+PROD10349,Rugged Co Sports Shoe 421,Footwear,Sports Shoes,Rugged Co,415801.31,57591.66,155,97,0.12,32,84463.46,20.65,12.34,High Revenue / Low Margin,407,451
+PROD10054,GlowLab Personal Care Device 817,Health & Wellness,Personal Care Devices,GlowLab,415438.18,77467.68,175,106,0.18,33,75898.77,18.86,17.69,Star,408,365
+PROD10316,Aarohi Winter Wear 155,Fashion - Women,Winter Wear,Aarohi,415199.71,174788.21,149,85,0.4,24,65654.54,16.11,40.27,Star,409,146
+PROD10929,GlowLab Supplement 686,Health & Wellness,Supplements,GlowLab,413361.62,98090.96,138,77,0.22,21,61399.89,15.22,22.33,Star,410,292
+PROD10626,GlowLab Supplement 238,Health & Wellness,Supplements,GlowLab,412820.55,108718.95,165,93,0.25,23,61025.73,13.94,25.3,Star,411,257
+PROD10631,Kohlwear Winter Wear 273,Fashion - Men,Winter Wear,Kohlwear,411547.15,174697.95,140,86,0.4,30,81269.0,21.43,40.3,Star,412,147
+PROD10525,WoodCraft Studio Storage Unit 620,Furniture,Storage Units,WoodCraft Studio,410349.12,17230.36,137,87,0.03,22,68188.29,16.06,2.58,High Revenue / Low Margin,413,793
+PROD10096,HomeCraft Living Room 644,Furniture,Living Room,HomeCraft,409413.58,21973.58,160,97,0.04,20,51987.7,12.5,4.32,High Revenue / Low Margin,414,727
+PROD10183,Aarohi Dresse 472,Fashion - Women,Dresses,Aarohi,409003.59,87393.59,145,86,0.19,17,48639.87,11.72,19.31,Star,415,335
+PROD10091,Meadow Lane Haircare 716,Beauty & Personal Care,Haircare,Meadow Lane,402422.01,100024.65,137,84,0.22,17,47354.87,12.41,22.4,Star,416,286
+PROD10548,Pixio Charger 849,Mobiles & Accessories,Chargers,Pixio,399340.02,11733.36,147,88,0.01,11,30600.73,7.48,1.06,High Revenue / Low Margin,417,901
+PROD10039,Urban Thread Shirt 936,Fashion - Men,Shirts,Urban Thread,398166.68,102100.73,159,94,0.24,19,47448.41,11.95,24.2,Star,418,279
+PROD10675,Everline Decor 218,Home & Kitchen,Decor,Everline,398120.28,57841.66,121,69,0.13,19,64996.56,15.7,13.15,High Revenue / Low Margin,419,449
+PROD10741,WoodCraft Studio Office 620,Furniture,Office,WoodCraft Studio,398060.16,87452.67,129,78,0.2,20,60381.17,15.5,20.25,Star,420,334
+PROD10987,Pixio Charger 905,Mobiles & Accessories,Chargers,Pixio,397811.48,-8932.0,156,88,-0.06,22,52672.56,14.1,-6.31,High Revenue / Low Margin,421,1189
+PROD11147,TinyTots Baby Gear 394,Toys & Baby Products,Baby Gear,TinyTots,396957.25,90988.29,176,100,0.22,23,49643.25,13.07,21.86,Star,422,321
+PROD10668,Zenbyte Tablet 279,Electronics,Tablets,Zenbyte,396671.09,58172.54,195,112,0.13,14,28318.21,7.18,12.7,High Revenue / Low Margin,423,446
+PROD11084,Rugged Co Car Electronic 994,Automotive Accessories,Car Electronics,Rugged Co,394684.29,71221.83,141,86,0.17,17,49912.11,12.06,17.06,Star,424,389
+PROD10302,Nimbus Storage 354,Home & Kitchen,Storage,Nimbus,391707.11,72274.71,140,87,0.16,25,70348.02,17.86,16.01,Star,425,385
+PROD10614,StyleForge Ethnic Wear 377,Fashion - Women,Ethnic Wear,StyleForge,391274.48,104651.48,150,89,0.24,8,23034.13,5.33,24.06,Star,426,273
+PROD11048,Everline Decor 850,Home & Kitchen,Decor,Everline,390868.46,97317.62,132,83,0.22,11,32798.72,8.33,22.43,Star,427,296
+PROD10366,Rugged Co Sports Shoe 348,Footwear,Sports Shoes,Rugged Co,390366.43,42061.74,137,84,0.09,34,98480.44,24.82,9.25,High Revenue / Low Margin,428,544
+PROD10970,Urban Thread Winter Wear 646,Fashion - Men,Winter Wear,Urban Thread,385211.45,104790.95,150,89,0.26,16,43066.91,10.67,25.92,Star,429,272
+PROD11192,WoodCraft Studio Living Room 215,Furniture,Living Room,WoodCraft Studio,381208.73,77255.87,153,87,0.18,33,84088.6,21.57,18.08,Star,430,366
+PROD10719,Meadow Lane Makeup 265,Beauty & Personal Care,Makeup,Meadow Lane,381136.47,134279.35,152,91,0.33,21,53460.89,13.82,33.27,Star,431,203
+PROD10713,Voltech Smartphone 723,Mobiles & Accessories,Smartphones,Voltech,380694.13,14013.61,162,101,0.02,23,53336.48,14.2,2.23,High Revenue / Low Margin,432,855
+PROD11078,Quantex Tablet 211,Electronics,Tablets,Quantex,379770.94,14073.98,157,96,0.02,22,51112.5,14.01,1.52,High Revenue / Low Margin,433,853
+PROD10900,Everline Bedroom 458,Furniture,Bedroom,Everline,377915.91,37127.91,150,89,0.07,22,54276.4,14.67,6.67,High Revenue / Low Margin,434,583
+PROD10699,PeakForm Yoga 967,Sports & Fitness,Yoga,PeakForm,377005.45,32529.76,141,86,0.07,34,89184.09,24.11,7.34,High Revenue / Low Margin,435,613
+PROD10708,PureLeaf Fitness Health 619,Health & Wellness,Fitness Health,PureLeaf,376822.01,60295.45,164,101,0.14,28,63232.74,17.07,14.14,High Revenue / Low Margin,436,435
+PROD10609,PeakForm Yoga 885,Sports & Fitness,Yoga,PeakForm,374514.32,85812.7,142,86,0.22,24,65535.4,16.9,22.16,Star,437,339
+PROD11167,Urban Thread Winter Wear 535,Fashion - Women,Winter Wear,Urban Thread,371904.34,134505.7,138,85,0.34,18,50337.17,13.04,34.07,Star,438,201
+PROD10645,PeakForm Supplement 577,Health & Wellness,Supplements,PeakForm,370147.98,71484.54,146,88,0.17,13,33657.52,8.9,17.41,Star,439,388
+PROD10585,Aarohi Ethnic Wear 638,Fashion - Women,Ethnic Wear,Aarohi,369685.12,103739.2,139,81,0.26,18,47738.01,12.95,25.65,Star,440,276
+PROD10071,Nexafone Charger 917,Mobiles & Accessories,Chargers,Nexafone,369551.7,33303.38,152,98,0.08,24,56579.89,15.79,7.93,High Revenue / Low Margin,441,603
+PROD10248,Rugged Co Bike Accessorie 673,Automotive Accessories,Bike Accessories,Rugged Co,368950.21,51206.61,170,114,0.12,22,48626.16,12.94,12.04,High Revenue / Low Margin,442,473
+PROD10788,Meadow Lane Haircare 852,Beauty & Personal Care,Haircare,Meadow Lane,368114.44,143477.72,154,90,0.38,14,31931.33,9.09,37.82,Star,443,191
+PROD10159,StrideOn Sports Shoe 490,Footwear,Sports Shoes,StrideOn,366564.85,101201.73,118,75,0.25,25,77316.12,21.19,25.26,Star,444,284
+PROD10107,AutoGear Bike Accessorie 953,Automotive Accessories,Bike Accessories,AutoGear,365759.99,41144.99,150,90,0.09,17,41351.22,11.33,9.35,High Revenue / Low Margin,445,551
+PROD10255,Pixio Power Bank 293,Mobiles & Accessories,Power Banks,Pixio,364955.51,-2276.91,157,96,-0.02,32,73324.95,20.38,-2.19,High Revenue / Low Margin,446,1182
+PROD10012,Aarohi Winter Wear 581,Fashion - Women,Winter Wear,Aarohi,364940.87,124497.12,125,76,0.33,24,74602.15,19.2,32.82,Star,447,230
+PROD10315,StyleForge Top 606,Fashion - Women,Tops,StyleForge,361734.3,118199.99,151,90,0.31,30,70691.65,19.87,30.86,Star,448,234
+PROD10458,Rugged Co Winter Wear 105,Fashion - Men,Winter Wear,Rugged Co,361618.37,129062.15,174,104,0.34,38,79737.84,21.84,33.88,Star,449,218
+PROD10746,LittleJoy Toy 544,Toys & Baby Products,Toys,LittleJoy,361359.55,74015.0,163,100,0.17,33,77046.44,20.25,17.44,Star,450,378
+PROD10727,PureLeaf Organic 976,Grocery & Gourmet,Organic,PureLeaf,359904.8,4835.27,171,105,-0.0,22,45182.73,12.87,-0.17,High Revenue / Low Margin,451,1048
+PROD10996,Rugged Co Activewear 410,Sports & Fitness,Activewear,Rugged Co,359334.7,72270.74,164,99,0.19,12,27618.16,7.32,18.78,Star,452,386
+PROD10608,Kohlwear Shirt 217,Fashion - Men,Shirts,Kohlwear,357848.44,125120.76,158,89,0.34,26,60980.58,16.46,34.37,Star,453,228
+PROD11154,Meadow Lane Fragrance 837,Beauty & Personal Care,Fragrances,Meadow Lane,357752.77,151415.21,143,81,0.4,13,30260.66,9.09,40.36,Star,454,181
+PROD11180,KitchenPro Cookware 810,Home & Kitchen,Cookware,KitchenPro,353084.88,74524.32,164,90,0.19,25,47743.55,15.24,19.11,Star,455,376
+PROD10339,Meadow Lane Dresse 586,Fashion - Women,Dresses,Meadow Lane,353054.06,113586.67,157,98,0.31,26,59313.72,16.56,30.83,Star,456,247
+PROD10946,Nimbus Toy 670,Toys & Baby Products,Toys,Nimbus,352981.19,48451.07,138,83,0.11,21,55985.87,15.22,11.14,High Revenue / Low Margin,457,488
+PROD10618,Lumiere Haircare 224,Beauty & Personal Care,Haircare,Lumiere,347303.89,132937.22,161,100,0.36,11,26479.64,6.83,36.15,Star,458,207
+PROD11193,PeakForm Activewear 513,Sports & Fitness,Activewear,PeakForm,346963.21,65504.21,185,108,0.18,21,41758.84,11.35,17.72,Star,459,417
+PROD10615,Rugged Co Car Care 302,Automotive Accessories,Car Care,Rugged Co,346679.24,55356.78,143,84,0.14,23,56330.14,16.08,14.22,High Revenue / Low Margin,460,460
+PROD10133,Voltech Phone Case 136,Mobiles & Accessories,Phone Cases,Voltech,345894.19,10113.03,143,81,0.01,28,64132.19,19.58,1.32,High Revenue / Low Margin,461,923
+PROD10544,HomeCraft Bedroom 887,Furniture,Bedroom,HomeCraft,345836.07,56236.27,145,83,0.13,15,35113.84,10.34,13.04,High Revenue / Low Margin,462,459
+PROD11036,Everline Storage 414,Home & Kitchen,Storage,Everline,345274.51,91851.31,138,84,0.23,14,33614.34,10.14,23.39,Star,463,318
+PROD10830,Meadow Lane Dresse 705,Fashion - Women,Dresses,Meadow Lane,344222.52,147156.42,133,84,0.41,18,45360.59,13.53,40.99,Star,464,184
+PROD10524,Rugged Co Casual Shoe 840,Footwear,Casual Shoes,Rugged Co,340064.19,54569.21,173,100,0.15,53,103866.49,30.64,14.96,High Revenue / Low Margin,465,464
+PROD10555,Voltech Car Care 782,Automotive Accessories,Car Care,Voltech,339278.65,29961.61,136,82,0.07,11,28622.89,8.09,6.88,High Revenue / Low Margin,466,633
+PROD10172,PeakForm Fitness Health 203,Health & Wellness,Fitness Health,PeakForm,339090.63,106358.21,158,92,0.3,17,36606.26,10.76,30.11,Star,467,270
+PROD10785,KitchenPro Small Appliance 315,Home & Kitchen,Small Appliances,KitchenPro,335987.96,81406.49,151,87,0.22,34,74836.53,22.52,22.14,Star,468,350
+PROD10517,Chargix Smartphone 701,Mobiles & Accessories,Smartphones,Chargix,334440.29,26447.54,155,92,0.04,19,38229.39,12.26,4.4,High Revenue / Low Margin,469,662
+PROD10898,GourmetHouse Staple 553,Grocery & Gourmet,Staples,GourmetHouse,332027.75,39.85,170,102,-0.01,31,63085.88,18.24,-1.16,High Revenue / Low Margin,470,1165
+PROD10153,StrideOn Casual Shoe 775,Footwear,Casual Shoes,StrideOn,330712.91,42349.67,162,90,0.11,37,74135.88,22.84,10.82,High Revenue / Low Margin,471,542
+PROD10532,PeakForm Gym Equipment 266,Sports & Fitness,Gym Equipment,PeakForm,329966.63,75787.67,168,102,0.22,25,47802.91,14.88,21.75,Star,472,371
+PROD10390,LittleJoy Baby Gear 635,Toys & Baby Products,Baby Gear,LittleJoy,329619.35,96123.35,144,94,0.27,24,50097.03,16.67,27.44,Star,473,302
+PROD10581,WoodCraft Studio Living Room 793,Furniture,Living Room,WoodCraft Studio,327629.12,44131.62,130,83,0.12,16,41513.23,12.31,11.91,High Revenue / Low Margin,474,526
+PROD10266,PeakForm Gym Equipment 815,Sports & Fitness,Gym Equipment,PeakForm,325994.18,44455.9,109,72,0.12,31,91859.05,28.44,11.74,High Revenue / Low Margin,475,523
+PROD10867,Voltech Car Electronic 776,Automotive Accessories,Car Electronics,Voltech,325968.39,50838.78,147,89,0.13,13,30019.38,8.84,12.56,High Revenue / Low Margin,476,476
+PROD10904,PureLeaf Personal Care Device 545,Health & Wellness,Personal Care Devices,PureLeaf,325177.56,66908.76,160,93,0.19,16,31296.61,10.0,19.09,Star,477,409
+PROD10824,PureLeaf Staple 916,Grocery & Gourmet,Staples,PureLeaf,325060.96,9857.59,177,106,0.01,28,52169.05,15.82,1.01,High Revenue / Low Margin,478,929
+PROD10235,TinyTots Baby Care 100,Toys & Baby Products,Baby Care,TinyTots,324676.68,76114.92,166,95,0.22,22,44404.37,13.25,22.14,Star,479,370
+PROD10451,Voltech Car Electronic 953,Automotive Accessories,Car Electronics,Voltech,323514.62,66067.84,158,93,0.19,27,55988.39,17.09,19.03,Star,480,413
+PROD10633,Comfeet Casual Shoe 809,Footwear,Casual Shoes,Comfeet,322394.96,89777.0,129,80,0.26,31,77229.9,24.03,25.55,Star,481,323
+PROD10596,Sonik Audio 648,Electronics,Audio,Sonik,319644.08,23085.21,157,98,0.05,25,52230.6,15.92,4.95,High Revenue / Low Margin,482,713
+PROD11198,Rugged Co Gym Equipment 173,Sports & Fitness,Gym Equipment,Rugged Co,319437.62,63758.12,138,82,0.2,24,56439.26,17.39,19.52,Star,483,422
+PROD10676,TinyTots Baby Care 155,Toys & Baby Products,Baby Care,TinyTots,317735.06,58623.4,142,84,0.16,18,37987.08,12.68,15.72,Star,484,443
+PROD11139,FarmFresh Organic 994,Grocery & Gourmet,Organic,FarmFresh,317099.55,327.51,156,90,-0.02,18,36215.1,11.54,-2.17,High Revenue / Low Margin,485,1157
+PROD10087,StyleForge Top 180,Fashion - Women,Tops,StyleForge,316100.8,67208.32,144,88,0.19,18,38226.53,12.5,19.39,Star,486,406
+PROD10663,Rugged Co Sports Shoe 344,Footwear,Sports Shoes,Rugged Co,315347.6,57027.68,172,101,0.14,34,61462.21,19.77,14.38,High Revenue / Low Margin,487,454
+PROD10702,Urban Thread Winter Wear 968,Fashion - Men,Winter Wear,Urban Thread,315050.51,40183.06,143,86,0.1,19,44005.98,13.29,10.2,High Revenue / Low Margin,488,556
+PROD10654,Rugged Co Sports Shoe 820,Footwear,Sports Shoes,Rugged Co,314491.33,42729.91,137,84,0.11,22,51588.18,16.06,11.38,High Revenue / Low Margin,489,539
+PROD10221,Rugged Co Car Electronic 246,Automotive Accessories,Car Electronics,Rugged Co,314325.77,27824.66,161,91,0.06,27,54543.17,16.77,6.04,High Revenue / Low Margin,490,651
+PROD10423,PureLeaf Personal Care Device 374,Health & Wellness,Personal Care Devices,PureLeaf,307072.81,53350.15,159,93,0.15,18,34574.99,11.32,15.12,High Revenue / Low Margin,491,466
+PROD10894,GlowLab Supplement 274,Health & Wellness,Supplements,GlowLab,306710.6,72684.22,161,97,0.22,30,60261.4,18.63,21.58,Star,492,382
+PROD10125,GlowLab Personal Care Device 148,Health & Wellness,Personal Care Devices,GlowLab,305120.78,37796.12,153,95,0.09,15,28627.61,9.8,9.24,High Revenue / Low Margin,493,579
+PROD10739,HomeCraft Living Room 667,Furniture,Living Room,HomeCraft,304761.29,41681.29,160,94,0.13,27,52589.08,16.88,12.73,High Revenue / Low Margin,494,548
+PROD10113,Meadow Lane Winter Wear 327,Fashion - Women,Winter Wear,Meadow Lane,303950.44,99436.28,184,102,0.31,31,50070.54,16.85,30.93,Star,495,289
+PROD11163,StyleForge Trouser 687,Fashion - Men,Trousers,StyleForge,303847.19,58634.51,139,83,0.17,29,61408.62,20.86,16.95,Star,496,441
+PROD10669,LittleJoy Baby Care 922,Toys & Baby Products,Baby Care,LittleJoy,303050.98,30652.43,155,91,0.07,14,28089.9,9.03,6.88,High Revenue / Low Margin,497,628
+PROD10922,Meadow Lane Winter Wear 812,Fashion - Women,Winter Wear,Meadow Lane,301305.24,71961.08,164,99,0.21,22,39121.87,13.41,20.85,Star,498,387
+PROD10726,Rugged Co Bike Accessorie 878,Automotive Accessories,Bike Accessories,Rugged Co,298779.17,57727.84,221,125,0.17,44,58543.3,19.91,17.08,Star,499,450
+PROD10396,Comfeet Casual Shoe 714,Footwear,Casual Shoes,Comfeet,297226.84,51115.48,172,101,0.15,35,63372.69,20.35,14.97,High Revenue / Low Margin,500,474
+PROD10252,Nimbus Cookware 169,Home & Kitchen,Cookware,Nimbus,296297.32,70888.36,144,84,0.23,13,27531.22,9.03,22.51,Star,501,390
+PROD10116,Aarohi Dresse 147,Fashion - Women,Dresses,Aarohi,296041.63,60414.76,159,91,0.18,38,66662.9,23.9,18.48,Star,502,434
+PROD10060,StyleForge Shirt 910,Fashion - Men,Shirts,StyleForge,295812.99,56472.8,149,91,0.17,19,38791.02,12.75,17.11,Star,503,458
+PROD11040,FarmFresh Staple 855,Grocery & Gourmet,Staples,FarmFresh,295657.58,25295.11,161,98,0.06,15,26781.93,9.32,6.06,High Revenue / Low Margin,504,675
+PROD11058,Rugged Co Car Care 140,Automotive Accessories,Car Care,Rugged Co,295088.22,57331.57,137,83,0.17,15,32700.07,10.95,17.09,Star,505,453
+PROD10401,PureLeaf Supplement 279,Health & Wellness,Supplements,PureLeaf,294386.14,78513.46,146,87,0.24,12,24161.92,8.22,24.43,Star,506,360
+PROD10200,Meadow Lane Haircare 690,Beauty & Personal Care,Haircare,Meadow Lane,294346.27,97530.41,158,95,0.32,22,39943.78,13.92,32.19,Star,507,295
+PROD10897,KitchenPro Cookware 755,Home & Kitchen,Cookware,KitchenPro,294023.47,32581.87,160,96,0.09,24,45638.18,15.0,9.29,High Revenue / Low Margin,508,612
+PROD10522,Voltech Audio 779,Electronics,Audio,Voltech,290720.35,802.6,183,104,-0.02,21,31844.13,11.48,-2.0,High Revenue / Low Margin,509,1140
+PROD10737,Kohlwear Trouser 593,Fashion - Men,Trousers,Kohlwear,289008.46,60657.74,128,77,0.19,24,54585.43,18.75,19.48,Star,510,433
+PROD10599,PureLeaf Fitness Health 227,Health & Wellness,Fitness Health,PureLeaf,287339.33,34685.66,141,83,0.11,16,32462.04,11.35,10.7,High Revenue / Low Margin,511,596
+PROD10591,KitchenPro Cookware 331,Home & Kitchen,Cookware,KitchenPro,286163.8,65380.12,144,87,0.21,17,33973.08,11.81,20.95,Star,512,419
+PROD10260,Voltech Accessorie 778,Electronics,Accessories,Voltech,283687.17,33551.73,174,106,0.09,20,32816.51,11.49,9.35,High Revenue / Low Margin,513,600
+PROD10592,FarmFresh Beverage 241,Grocery & Gourmet,Beverages,FarmFresh,283435.92,17410.36,148,88,0.05,7,13589.61,4.73,4.92,High Revenue / Low Margin,514,788
+PROD10240,Zenbyte Accessorie 185,Electronics,Accessories,Zenbyte,283355.27,33146.57,147,88,0.1,22,41926.21,14.97,10.42,High Revenue / Low Margin,515,608
+PROD10386,StrideOn Sandal 646,Footwear,Sandals,StrideOn,283264.14,42552.84,142,79,0.12,25,47283.22,17.61,11.73,High Revenue / Low Margin,516,540
+PROD10049,GlowLab Fragrance 722,Beauty & Personal Care,Fragrances,GlowLab,282811.05,131074.4,169,103,0.45,30,52171.05,17.75,44.64,Star,517,210
+PROD10509,StyleForge Shirt 584,Fashion - Men,Shirts,StyleForge,281740.46,52781.84,183,107,0.16,25,38294.92,13.66,16.32,Star,518,468
+PROD10883,Quantex Camera 923,Electronics,Cameras,Quantex,279997.39,43299.59,172,106,0.13,34,55396.69,19.77,12.88,High Revenue / Low Margin,519,531
+PROD10612,GlowLab Makeup 574,Beauty & Personal Care,Makeup,GlowLab,279758.73,93851.8,197,115,0.32,32,45228.77,16.24,31.61,Star,520,311
+PROD10782,Meadow Lane Makeup 505,Beauty & Personal Care,Makeup,Meadow Lane,278448.66,82331.73,153,96,0.28,16,28410.16,10.46,28.09,Star,521,347
+PROD10571,HomeCraft Cookware 509,Home & Kitchen,Cookware,HomeCraft,277404.58,72781.3,183,113,0.24,28,43258.99,15.3,23.81,Star,522,381
+PROD11104,Voltech Car Care 644,Automotive Accessories,Car Care,Voltech,277238.94,24779.45,137,81,0.06,25,49837.95,18.25,6.22,High Revenue / Low Margin,523,682
+PROD10985,PureLeaf Staple 779,Grocery & Gourmet,Staples,PureLeaf,276691.33,15561.85,142,87,0.02,19,37771.6,13.38,2.34,High Revenue / Low Margin,524,827
+PROD10629,PureLeaf Makeup 410,Beauty & Personal Care,Makeup,PureLeaf,274320.16,103853.83,183,100,0.37,25,37701.23,13.66,36.75,Star,525,275
+PROD11066,WoodCraft Studio Storage Unit 641,Furniture,Storage Units,WoodCraft Studio,272466.82,32643.94,159,96,0.09,23,38405.52,14.47,9.29,High Revenue / Low Margin,526,611
+PROD10008,KitchenPro Storage 932,Home & Kitchen,Storage,KitchenPro,270505.87,27824.38,139,91,0.08,32,64772.06,23.02,8.34,High Revenue / Low Margin,527,652
+PROD11138,Rugged Co Car Care 629,Automotive Accessories,Car Care,Rugged Co,270193.88,31687.43,173,100,0.1,24,37508.28,13.87,9.74,High Revenue / Low Margin,528,619
+PROD10982,Pixio Smartphone 781,Mobiles & Accessories,Smartphones,Pixio,266628.74,3500.24,162,102,-0.01,19,31917.43,11.73,-1.31,High Revenue / Low Margin,529,1075
+PROD10997,Comfeet Sandal 209,Footwear,Sandals,Comfeet,265145.83,54026.53,155,93,0.18,35,59280.66,22.58,17.76,Star,530,465
+PROD10479,GourmetHouse Beverage 924,Grocery & Gourmet,Beverages,GourmetHouse,264770.87,20000.37,130,79,0.05,20,41748.65,15.38,5.21,High Revenue / Low Margin,531,749
+PROD10779,Rugged Co Car Care 624,Automotive Accessories,Car Care,Rugged Co,264630.21,35022.32,137,87,0.12,18,33216.11,13.14,11.7,High Revenue / Low Margin,532,595
+PROD10487,Meadow Lane Makeup 903,Beauty & Personal Care,Makeup,Meadow Lane,262540.63,115981.13,157,94,0.43,26,43127.05,16.56,42.75,Star,533,241
+PROD11184,StrideOn Formal Shoe 273,Footwear,Formal Shoes,StrideOn,262346.37,54806.61,179,102,0.19,46,66125.23,25.7,19.01,Star,534,462
+PROD10834,Aarohi Dresse 251,Fashion - Women,Dresses,Aarohi,261850.11,62455.11,140,87,0.21,14,24765.83,10.0,20.74,Star,535,428
+PROD11134,PeakForm Outdoor 135,Sports & Fitness,Outdoor,PeakForm,259945.9,68317.26,184,102,0.24,17,25431.11,9.24,24.1,Star,536,401
+PROD10941,GourmetHouse Snack 187,Grocery & Gourmet,Snacks,GourmetHouse,259856.68,17604.72,146,83,0.04,17,30267.28,11.64,3.6,High Revenue / Low Margin,537,781
+PROD10305,AutoGear Car Electronic 125,Automotive Accessories,Car Electronics,AutoGear,259251.04,45350.98,129,76,0.14,17,35068.87,13.18,14.35,High Revenue / Low Margin,538,513
+PROD10588,Quantex Accessorie 739,Electronics,Accessories,Quantex,258517.47,16952.19,176,104,0.05,22,33233.58,12.5,4.7,High Revenue / Low Margin,539,800
+PROD10975,TinyTots Baby Gear 228,Toys & Baby Products,Baby Gear,TinyTots,258144.19,44899.99,180,105,0.15,17,24420.61,9.44,14.66,High Revenue / Low Margin,540,519
+PROD10148,Urban Thread Dresse 600,Fashion - Women,Dresses,Urban Thread,256307.36,62640.48,176,101,0.22,21,32472.37,11.93,22.44,Star,541,426
+PROD11175,FarmFresh Organic 905,Grocery & Gourmet,Organic,FarmFresh,256223.42,-3836.98,159,92,-0.03,22,37048.45,13.84,-3.24,High Revenue / Low Margin,542,1186
+PROD10856,KitchenPro Storage 404,Home & Kitchen,Storage,KitchenPro,255307.46,41306.12,111,72,0.15,16,34818.62,14.41,14.53,High Revenue / Low Margin,543,550
+PROD10718,Nimbus Small Appliance 314,Home & Kitchen,Small Appliances,Nimbus,254741.62,59753.32,173,104,0.22,14,20897.59,8.09,21.78,Star,544,439
+PROD10210,Meadow Lane Dresse 172,Fashion - Women,Dresses,Meadow Lane,253800.3,77700.5,137,78,0.29,26,46304.9,18.98,29.38,Star,545,363
+PROD10748,Nimbus Baby Gear 418,Toys & Baby Products,Baby Gear,Nimbus,253002.74,66033.44,147,89,0.24,14,22000.34,9.52,24.49,Star,546,414
+PROD10843,Urban Thread Trouser 360,Fashion - Men,Trousers,Urban Thread,253002.72,45795.48,122,77,0.17,20,39203.06,16.39,16.85,Star,547,508
+PROD10552,GlowLab Haircare 898,Beauty & Personal Care,Haircare,GlowLab,252157.06,77568.1,168,106,0.29,21,30925.27,12.5,29.49,Star,548,364
+PROD11006,PureLeaf Fitness Health 970,Health & Wellness,Fitness Health,PureLeaf,251305.14,42814.91,151,88,0.16,17,27204.93,11.26,15.6,Star,549,537
+PROD10178,StyleForge Winter Wear 713,Fashion - Men,Winter Wear,StyleForge,251057.93,75449.13,155,95,0.28,19,30171.59,12.26,27.98,Star,550,373
+PROD10889,Rugged Co Trouser 994,Fashion - Men,Trousers,Rugged Co,250844.34,76785.54,155,98,0.29,24,39773.6,15.48,28.8,Star,551,368
+PROD10547,HomeCraft Bedroom 360,Furniture,Bedroom,HomeCraft,250284.58,39683.14,168,103,0.14,40,59736.06,23.81,14.41,High Revenue / Low Margin,552,559
+PROD10036,Everline Storage 236,Home & Kitchen,Storage,Everline,249705.63,31377.52,143,91,0.1,21,35456.77,14.69,9.59,High Revenue / Low Margin,553,622
+PROD10249,GourmetHouse Beverage 365,Grocery & Gourmet,Beverages,GourmetHouse,249462.76,6839.52,164,109,-0.0,18,27250.37,10.98,-0.45,High Revenue / Low Margin,554,1002
+PROD10211,Aarohi Ethnic Wear 168,Fashion - Women,Ethnic Wear,Aarohi,249004.93,66664.59,133,77,0.24,15,27268.59,11.28,24.37,Star,555,410
+PROD11015,PeakForm Fitness Health 447,Health & Wellness,Fitness Health,PeakForm,247888.23,79357.47,129,83,0.31,13,25967.57,10.08,30.62,Star,556,357
+PROD10723,Comfeet Formal Shoe 789,Footwear,Formal Shoes,Comfeet,247861.35,80478.95,160,98,0.32,29,45752.09,18.12,31.65,Star,557,354
+PROD10574,StyleForge Winter Wear 651,Fashion - Men,Winter Wear,StyleForge,246881.59,102993.59,160,93,0.4,24,35949.42,15.0,39.66,Star,558,277
+PROD10653,Rugged Co Bike Accessorie 427,Automotive Accessories,Bike Accessories,Rugged Co,246624.5,39937.14,176,105,0.14,27,37110.39,15.34,13.95,High Revenue / Low Margin,559,557
+PROD10381,PureLeaf Snack 875,Grocery & Gourmet,Snacks,PureLeaf,246577.36,9607.36,150,88,0.02,27,42772.39,18.0,1.84,High Revenue / Low Margin,560,933
+PROD10021,PureLeaf Haircare 560,Beauty & Personal Care,Haircare,PureLeaf,246197.15,106377.23,124,79,0.42,27,50056.24,21.77,41.58,Star,561,269
+PROD11127,LittleJoy Toy 508,Toys & Baby Products,Toys,LittleJoy,245612.65,60285.34,139,90,0.23,15,27738.58,10.79,22.81,Star,562,436
+PROD11120,Comfeet Formal Shoe 770,Footwear,Formal Shoes,Comfeet,245174.69,28984.19,150,84,0.1,33,55036.33,22.0,9.95,High Revenue / Low Margin,563,639
+PROD10042,Urban Thread Winter Wear 815,Fashion - Women,Winter Wear,Urban Thread,244991.6,42734.0,145,79,0.16,30,51681.17,20.69,15.7,Star,564,538
+PROD10516,GlowLab Personal Care Device 407,Health & Wellness,Personal Care Devices,GlowLab,244862.34,45555.78,116,70,0.16,16,36281.69,13.79,16.11,Star,565,512
+PROD10442,Voltech Car Electronic 275,Automotive Accessories,Car Electronics,Voltech,244308.75,22951.35,132,79,0.07,16,29663.23,12.12,7.26,High Revenue / Low Margin,566,715
+PROD10513,StyleForge Dresse 519,Fashion - Women,Dresses,StyleForge,241613.53,49483.06,133,79,0.19,25,45035.08,18.8,18.66,Star,567,484
+PROD10706,Sonik Tablet 728,Electronics,Tablets,Sonik,239759.29,8709.46,149,88,0.03,24,37144.73,16.11,2.56,High Revenue / Low Margin,568,955
+PROD11063,Urban Thread Trouser 618,Fashion - Men,Trousers,Urban Thread,239312.62,72411.0,137,81,0.29,18,30061.55,13.14,28.77,Star,569,383
+PROD10324,Everline Bedroom 617,Furniture,Bedroom,Everline,238261.16,24032.36,162,102,0.07,30,43976.59,18.52,6.61,High Revenue / Low Margin,570,697
+PROD10385,Meadow Lane Skincare 608,Beauty & Personal Care,Skincare,Meadow Lane,237750.01,101454.01,135,83,0.41,14,24243.17,10.37,41.21,Star,571,282
+PROD10603,WoodCraft Studio Office 837,Furniture,Office,WoodCraft Studio,236979.86,28634.21,159,96,0.1,17,25586.88,10.69,9.56,High Revenue / Low Margin,572,641
+PROD11028,Meadow Lane Makeup 738,Beauty & Personal Care,Makeup,Meadow Lane,236006.77,69797.09,158,89,0.29,9,12328.25,5.7,29.04,Star,573,397
+PROD10681,Comfeet Formal Shoe 524,Footwear,Formal Shoes,Comfeet,235651.31,35280.35,171,97,0.14,43,61137.57,25.15,14.14,High Revenue / Low Margin,574,592
+PROD10518,Aarohi Top 216,Fashion - Women,Tops,Aarohi,235582.91,65197.1,141,89,0.26,18,29947.64,12.77,25.77,Star,575,420
+PROD10823,Voltech Smartphone 687,Mobiles & Accessories,Smartphones,Voltech,234498.27,-7905.57,192,111,-0.06,21,27230.25,10.94,-6.44,High Revenue / Low Margin,576,1188
+PROD10377,PeakForm Yoga 214,Sports & Fitness,Yoga,PeakForm,233399.63,62905.79,171,100,0.25,25,34876.88,14.62,25.49,Star,577,424
+PROD10134,StrideOn Formal Shoe 170,Footwear,Formal Shoes,StrideOn,233173.92,73418.28,132,82,0.3,28,50911.14,21.21,30.43,Star,578,379
+PROD10275,AutoGear Bike Accessorie 174,Automotive Accessories,Bike Accessories,AutoGear,232025.45,38640.11,159,98,0.13,38,54236.38,23.9,13.4,High Revenue / Low Margin,579,570
+PROD10476,Lumiere Skincare 446,Beauty & Personal Care,Skincare,Lumiere,231617.81,101960.95,179,105,0.43,19,24941.33,10.61,43.43,Star,580,280
+PROD10993,PureLeaf Staple 220,Grocery & Gourmet,Staples,PureLeaf,230537.1,1892.54,136,83,-0.02,17,26290.39,12.5,-1.97,High Revenue / Low Margin,581,1108
+PROD10966,Rugged Co Sandal 557,Footwear,Sandals,Rugged Co,230528.53,42003.97,161,100,0.17,25,36371.9,15.53,16.83,Star,582,545
+PROD10330,PureLeaf Personal Care Device 969,Health & Wellness,Personal Care Devices,PureLeaf,230308.61,65500.89,146,93,0.27,27,41437.27,18.49,26.82,Star,583,418
+PROD10762,GlowLab Personal Care Device 547,Health & Wellness,Personal Care Devices,GlowLab,230071.21,30940.18,119,80,0.12,12,22946.83,10.08,11.59,High Revenue / Low Margin,584,626
+PROD10565,Everline Cookware 703,Home & Kitchen,Cookware,Everline,229798.44,45315.59,157,95,0.18,26,36661.26,16.56,17.59,Star,585,515
+PROD11039,Rugged Co Shirt 192,Fashion - Men,Shirts,Rugged Co,226434.69,42134.85,166,92,0.17,27,38539.15,16.27,16.59,Star,586,543
+PROD10456,Aarohi Dresse 182,Fashion - Women,Dresses,Aarohi,224475.03,38549.91,172,101,0.14,20,27870.53,11.63,14.13,High Revenue / Low Margin,587,572
+PROD11027,LittleJoy Baby Care 884,Toys & Baby Products,Baby Care,LittleJoy,224094.07,61668.01,171,97,0.26,24,30621.18,14.04,26.02,Star,588,430
+PROD10818,Sonik Laptop 449,Electronics,Laptops,Sonik,222593.97,12675.25,136,79,0.03,14,22108.84,10.29,3.24,High Revenue / Low Margin,589,877
+PROD10754,Chargix Charger 350,Mobiles & Accessories,Chargers,Chargix,222396.96,-9313.16,124,83,-0.07,12,23159.87,9.68,-6.58,High Revenue / Low Margin,590,1190
+PROD10426,HomeCraft Decor 359,Home & Kitchen,Decor,HomeCraft,220688.39,42488.52,179,105,0.16,19,23107.84,10.61,16.31,Star,591,541
+PROD10701,Pixio Charger 688,Mobiles & Accessories,Chargers,Pixio,220373.03,23809.67,152,91,0.07,25,34643.56,16.45,7.37,High Revenue / Low Margin,592,700
+PROD11002,PagePress Non-Fiction 198,Books & Stationery,Non-Fiction,PagePress,220051.5,36714.3,180,108,0.15,27,33344.33,15.0,14.87,High Revenue / Low Margin,593,587
+PROD10141,PureLeaf Supplement 171,Health & Wellness,Supplements,PureLeaf,219656.64,70422.56,172,106,0.3,16,21170.51,9.3,30.49,Star,594,395
+PROD10563,PureLeaf Makeup 469,Beauty & Personal Care,Makeup,PureLeaf,219541.49,85734.49,170,98,0.37,34,44889.89,20.0,37.26,Star,595,341
+PROD10602,Pixio Phone Case 879,Mobiles & Accessories,Phone Cases,Pixio,219103.66,4601.26,160,94,0.0,22,29903.13,13.75,0.08,High Revenue / Low Margin,596,1055
+PROD10361,Nimbus Baby Gear 403,Toys & Baby Products,Baby Gear,Nimbus,215131.99,44256.87,172,98,0.19,20,23922.01,11.63,18.83,Star,597,525
+PROD10953,Rugged Co Bike Accessorie 932,Automotive Accessories,Bike Accessories,Rugged Co,214366.46,25492.55,153,89,0.1,30,39730.75,19.61,10.47,High Revenue / Low Margin,598,673
+PROD10170,Chargix Power Bank 147,Mobiles & Accessories,Power Banks,Chargix,213165.56,3236.96,180,111,-0.01,25,29112.91,13.89,-0.79,High Revenue / Low Margin,599,1082
+PROD10123,Voltech Phone Case 570,Mobiles & Accessories,Phone Cases,Voltech,212749.27,5416.88,131,79,0.01,19,31021.15,14.5,1.09,High Revenue / Low Margin,600,1038
+PROD11148,WoodCraft Studio Office 743,Furniture,Office,WoodCraft Studio,210954.78,17500.22,136,80,0.06,18,27217.81,13.24,5.79,Underperformer,601,785
+PROD10307,PureLeaf Makeup 230,Beauty & Personal Care,Makeup,PureLeaf,210787.92,88235.88,156,93,0.4,33,45379.3,21.15,39.88,High Margin / Low Volume,602,330
+PROD10321,Rugged Co Gym Equipment 855,Sports & Fitness,Gym Equipment,Rugged Co,210750.25,26881.5,155,95,0.11,18,21479.73,11.61,10.61,Underperformer,603,661
+PROD10040,Chargix Power Bank 826,Mobiles & Accessories,Power Banks,Chargix,210638.19,5608.05,133,88,0.0,20,29500.21,15.04,0.26,Underperformer,604,1033
+PROD10957,LittleJoy Baby Gear 142,Toys & Baby Products,Baby Gear,LittleJoy,210579.82,67677.1,144,82,0.3,31,45541.23,21.53,30.1,High Margin / Low Volume,605,403
+PROD10789,AutoGear Car Electronic 448,Automotive Accessories,Car Electronics,AutoGear,209996.86,18337.54,157,98,0.07,25,32207.4,15.92,6.55,Underperformer,606,768
+PROD10137,StyleForge Top 455,Fashion - Women,Tops,StyleForge,209627.41,70720.09,146,84,0.32,16,22577.67,10.96,32.22,High Margin / Low Volume,607,392
+PROD10875,Meadow Lane Skincare 205,Beauty & Personal Care,Skincare,Meadow Lane,208167.35,81930.38,167,98,0.38,29,35938.31,17.37,38.17,High Margin / Low Volume,608,349
+PROD10802,Rugged Co Casual Shoe 590,Footwear,Casual Shoes,Rugged Co,208137.81,38437.01,160,100,0.16,40,51930.14,25.0,16.24,High Margin / Low Volume,609,574
+PROD10160,Lumiere Haircare 129,Beauty & Personal Care,Haircare,Lumiere,205773.85,90502.21,108,68,0.43,15,27073.62,13.89,42.87,High Margin / Low Volume,610,322
+PROD10622,Sprintix Outdoor 855,Sports & Fitness,Outdoor,Sprintix,205587.1,48651.26,136,86,0.21,28,43034.13,20.59,21.16,High Margin / Low Volume,611,487
+PROD10881,Sprintix Outdoor 195,Sports & Fitness,Outdoor,Sprintix,205502.72,43953.02,138,82,0.19,15,21136.72,10.87,19.36,High Margin / Low Volume,612,528
+PROD10382,Nimbus Toy 444,Toys & Baby Products,Toys,Nimbus,204507.8,25422.35,155,95,0.11,20,25171.07,12.9,10.62,Underperformer,613,674
+PROD10144,Voltech Smartphone 882,Mobiles & Accessories,Smartphones,Voltech,203205.63,4676.88,175,102,-0.0,27,31772.36,15.43,-0.19,Underperformer,614,1052
+PROD10688,Everline Non-Fiction 420,Books & Stationery,Non-Fiction,Everline,203074.59,39174.98,161,103,0.17,19,24500.37,11.8,17.24,High Margin / Low Volume,615,564
+PROD10059,Nimbus Decor 496,Home & Kitchen,Decor,Nimbus,202763.44,20432.29,155,99,0.08,28,37654.06,18.06,7.57,Underperformer,616,743
+PROD10359,Meadow Lane Makeup 687,Beauty & Personal Care,Makeup,Meadow Lane,202360.53,80794.33,142,86,0.39,29,42326.55,20.42,38.73,High Margin / Low Volume,617,352
+PROD11030,AutoGear Bike Accessorie 549,Automotive Accessories,Bike Accessories,AutoGear,201555.48,24282.03,153,93,0.09,19,24003.66,12.42,9.23,Underperformer,618,691
+PROD10395,Voltech Charger 267,Mobiles & Accessories,Chargers,Voltech,200559.14,16616.15,127,76,0.07,11,17902.2,8.66,6.64,Underperformer,619,807
+PROD10057,Kohlwear Trouser 323,Fashion - Men,Trousers,Kohlwear,199953.96,48767.96,200,115,0.24,36,35889.69,18.0,23.78,High Margin / Low Volume,620,486
+PROD10267,Voltech Charger 108,Mobiles & Accessories,Chargers,Voltech,199299.54,-2239.8,162,95,-0.02,29,35589.16,17.9,-2.46,Underperformer,621,1181
+PROD10281,AutoGear Car Care 816,Automotive Accessories,Car Care,AutoGear,198434.79,36945.35,161,96,0.17,35,42790.6,21.74,16.56,High Margin / Low Volume,622,585
+PROD10400,Sprintix Formal Shoe 453,Footwear,Formal Shoes,Sprintix,196707.08,44897.76,169,92,0.21,35,40463.89,20.71,20.64,High Margin / Low Volume,623,520
+PROD10810,GourmetHouse Snack 587,Grocery & Gourmet,Snacks,GourmetHouse,196568.47,20959.33,159,101,0.08,30,36039.49,18.87,8.47,Underperformer,624,736
+PROD10715,Everline Office Supplie 177,Books & Stationery,Office Supplies,Everline,194906.9,31825.39,151,93,0.15,15,20362.91,9.93,14.94,Underperformer,625,615
+PROD10416,Aarohi Winter Wear 613,Fashion - Women,Winter Wear,Aarohi,194323.35,39473.47,172,113,0.19,20,23975.62,11.63,19.2,High Margin / Low Volume,626,562
+PROD10989,Urban Thread Dresse 996,Fashion - Women,Dresses,Urban Thread,194104.42,43176.27,155,91,0.2,21,23982.14,13.55,20.3,High Margin / Low Volume,627,533
+PROD10360,PagePress Office Supplie 125,Books & Stationery,Office Supplies,PagePress,193161.19,36966.19,156,95,0.16,22,28949.62,14.1,16.23,High Margin / Low Volume,628,584
+PROD10319,PureLeaf Fitness Health 317,Health & Wellness,Fitness Health,PureLeaf,192029.41,62504.7,133,83,0.31,13,18716.81,9.77,31.3,High Margin / Low Volume,629,427
+PROD10471,Chargix Charger 709,Mobiles & Accessories,Chargers,Chargix,191967.9,7731.1,110,66,0.03,24,39970.04,21.82,3.09,Underperformer,630,979
+PROD10062,Nimbus Baby Gear 196,Toys & Baby Products,Baby Gear,Nimbus,191934.66,56655.23,169,100,0.28,15,17051.93,8.88,27.65,High Margin / Low Volume,631,456
+PROD11017,Aarohi Ethnic Wear 102,Fashion - Women,Ethnic Wear,Aarohi,191365.13,58098.73,136,86,0.29,13,18666.22,9.56,28.51,High Margin / Low Volume,632,447
+PROD10803,Nimbus Small Appliance 686,Home & Kitchen,Small Appliances,Nimbus,191167.93,24938.17,146,91,0.11,27,35287.52,18.49,11.39,Underperformer,633,680
+PROD10554,StyleForge Top 934,Fashion - Women,Tops,StyleForge,190655.88,43110.33,135,83,0.21,10,14184.18,7.41,20.5,High Margin / Low Volume,634,534
+PROD10998,PeakForm Outdoor 671,Sports & Fitness,Outdoor,PeakForm,190617.37,49259.43,134,80,0.25,20,29094.21,14.93,25.22,High Margin / Low Volume,635,485
+PROD10486,Rugged Co Formal Shoe 867,Footwear,Formal Shoes,Rugged Co,190515.31,48130.83,152,93,0.24,39,47977.8,25.66,23.52,High Margin / Low Volume,636,492
+PROD10337,Kohlwear Ethnic Wear 755,Fashion - Men,Ethnic Wear,Kohlwear,190134.82,59779.63,167,97,0.3,15,17843.54,8.98,29.88,High Margin / Low Volume,637,438
+PROD10199,PureLeaf Staple 238,Grocery & Gourmet,Staples,PureLeaf,189874.45,22234.45,125,81,0.1,18,24853.58,14.4,10.42,Underperformer,638,725
+PROD10455,Sprintix Activewear 291,Sports & Fitness,Activewear,Sprintix,189622.98,47625.41,143,86,0.23,16,21060.3,11.19,23.12,High Margin / Low Volume,639,496
+PROD11100,PureLeaf Fragrance 547,Beauty & Personal Care,Fragrances,PureLeaf,189414.94,47445.28,147,89,0.24,13,16300.74,8.84,23.76,High Margin / Low Volume,640,497
+PROD10978,KitchenPro Cookware 943,Home & Kitchen,Cookware,KitchenPro,189080.99,17021.96,143,88,0.07,16,20637.02,11.19,7.24,Underperformer,641,797
+PROD10835,Comfeet Casual Shoe 584,Footwear,Casual Shoes,Comfeet,188931.86,33247.3,163,92,0.15,35,39462.78,21.47,15.44,High Margin / Low Volume,642,606
+PROD10019,PeakForm Personal Care Device 424,Health & Wellness,Personal Care Devices,PeakForm,188118.58,31762.46,163,94,0.15,29,33582.79,17.79,14.94,Underperformer,643,617
+PROD10844,PagePress Kids Book 529,Books & Stationery,Kids Books,PagePress,184176.45,46601.95,175,101,0.24,33,35572.75,18.86,23.93,High Margin / Low Volume,644,501
+PROD10233,Meadow Lane Skincare 489,Beauty & Personal Care,Skincare,Meadow Lane,184159.03,88243.0,147,93,0.47,23,28513.81,15.65,46.64,High Margin / Low Volume,645,329
+PROD10907,GourmetHouse Staple 414,Grocery & Gourmet,Staples,GourmetHouse,184124.81,14544.95,159,97,0.06,28,32785.65,17.61,6.39,Underperformer,646,848
+PROD10808,Voltech Car Electronic 229,Automotive Accessories,Car Electronics,Voltech,183954.86,26446.34,156,95,0.12,18,20522.12,11.54,12.34,Underperformer,647,663
+PROD10977,Rugged Co Trouser 876,Fashion - Men,Trousers,Rugged Co,183616.57,37545.34,157,94,0.18,23,28813.38,14.65,18.11,High Margin / Low Volume,648,581
+PROD10391,Urban Thread Ethnic Wear 243,Fashion - Women,Ethnic Wear,Urban Thread,183351.77,37547.9,141,86,0.17,6,7450.64,4.26,17.25,High Margin / Low Volume,649,580
+PROD10716,AutoGear Car Electronic 807,Automotive Accessories,Car Electronics,AutoGear,183076.03,37219.99,132,82,0.18,17,22824.1,12.88,17.76,High Margin / Low Volume,650,582
+PROD10924,StrideOn Sandal 915,Footwear,Sandals,StrideOn,182627.24,45069.34,167,100,0.23,34,36479.13,20.36,22.57,High Margin / Low Volume,651,518
+PROD11057,TinyTots Toy 776,Toys & Baby Products,Toys,TinyTots,182610.71,20589.61,158,103,0.08,22,24785.92,13.92,7.71,Underperformer,652,740
+PROD10838,GlowLab Personal Care Device 318,Health & Wellness,Personal Care Devices,GlowLab,182608.3,45737.74,144,89,0.23,14,16769.72,9.72,22.68,High Margin / Low Volume,653,510
+PROD10887,GourmetHouse Organic 756,Grocery & Gourmet,Organic,GourmetHouse,182203.45,705.85,138,77,-0.03,23,31156.34,16.67,-2.57,Underperformer,654,1146
+PROD10232,Everline Office Supplie 185,Books & Stationery,Office Supplies,Everline,182099.04,27636.9,162,98,0.13,22,25816.23,13.58,13.23,Underperformer,655,655
+PROD10493,Nimbus Baby Care 967,Toys & Baby Products,Baby Care,Nimbus,181043.31,19849.71,160,88,0.08,19,23805.09,11.88,7.72,Underperformer,656,753
+PROD10526,InkWell Non-Fiction 114,Books & Stationery,Non-Fiction,InkWell,179764.0,39023.28,172,98,0.19,20,20656.68,11.63,18.87,High Margin / Low Volume,657,566
+PROD10304,StyleForge Ethnic Wear 948,Fashion - Men,Ethnic Wear,StyleForge,179558.38,67162.62,164,102,0.36,27,29301.06,16.46,36.05,High Margin / Low Volume,658,407
+PROD11196,Rugged Co Shirt 851,Fashion - Men,Shirts,Rugged Co,178756.6,57433.97,143,85,0.31,28,34523.04,19.58,31.01,High Margin / Low Volume,659,452
+PROD10429,Meadow Lane Fragrance 127,Beauty & Personal Care,Fragrances,Meadow Lane,178369.32,56559.96,164,98,0.29,25,26436.79,15.24,29.49,High Margin / Low Volume,660,457
+PROD10185,PeakForm Yoga 633,Sports & Fitness,Yoga,PeakForm,177923.3,18608.33,111,71,0.08,12,20298.25,10.81,8.16,Underperformer,661,764
+PROD10322,Rugged Co Shirt 531,Fashion - Men,Shirts,Rugged Co,177271.22,43668.52,154,95,0.22,22,24714.86,14.29,22.26,High Margin / Low Volume,662,530
+PROD11161,AutoGear Car Care 928,Automotive Accessories,Car Care,AutoGear,177244.08,30205.93,133,84,0.15,13,17543.68,9.77,14.84,Underperformer,663,630
+PROD11177,Rugged Co Yoga 941,Sports & Fitness,Yoga,Rugged Co,176973.13,46545.73,170,99,0.24,32,30054.04,18.82,24.28,High Margin / Low Volume,664,502
+PROD11068,PagePress Kids Book 942,Books & Stationery,Kids Books,PagePress,176365.9,22492.12,146,86,0.11,18,21159.31,12.33,10.85,Underperformer,665,723
+PROD10735,Everline Non-Fiction 936,Books & Stationery,Non-Fiction,Everline,173889.23,44000.03,168,96,0.22,19,19343.2,11.31,22.4,High Margin / Low Volume,666,527
+PROD10380,Comfeet Formal Shoe 657,Footwear,Formal Shoes,Comfeet,173422.05,39496.25,146,87,0.21,41,48941.78,28.08,21.1,High Margin / Low Volume,667,561
+PROD10303,LittleJoy Baby Gear 118,Toys & Baby Products,Baby Gear,LittleJoy,173362.89,41799.45,162,98,0.22,30,30992.69,18.52,21.89,High Margin / Low Volume,668,546
+PROD10865,Urban Thread Ethnic Wear 267,Fashion - Men,Ethnic Wear,Urban Thread,173288.0,31468.34,162,87,0.15,15,16576.07,9.26,15.34,High Margin / Low Volume,669,621
+PROD10983,PureLeaf Organic 808,Grocery & Gourmet,Organic,PureLeaf,173267.2,7278.85,165,93,0.03,30,31176.83,18.18,2.56,Underperformer,670,990
+PROD10477,StyleForge Winter Wear 645,Fashion - Men,Winter Wear,StyleForge,172664.36,45994.6,112,74,0.24,8,12447.48,7.14,24.4,High Margin / Low Volume,671,505
+PROD10387,InkWell Non-Fiction 977,Books & Stationery,Non-Fiction,InkWell,172492.54,45321.21,143,88,0.25,12,15135.14,8.39,25.01,High Margin / Low Volume,672,514
+PROD10825,Nimbus Baby Gear 370,Toys & Baby Products,Baby Gear,Nimbus,170399.53,45577.84,129,83,0.24,15,18969.71,11.63,24.41,High Margin / Low Volume,673,511
+PROD11152,Chargix Charger 186,Mobiles & Accessories,Chargers,Chargix,170193.54,2083.62,132,91,-0.01,16,20601.86,12.12,-1.06,Underperformer,674,1105
+PROD10725,TinyTots Toy 691,Toys & Baby Products,Toys,TinyTots,170171.49,17448.79,130,80,0.08,12,16231.13,9.23,7.87,Underperformer,675,787
+PROD10299,Rugged Co Casual Shoe 897,Footwear,Casual Shoes,Rugged Co,169315.04,45772.22,162,95,0.25,27,27847.4,16.67,25.35,High Margin / Low Volume,676,509
+PROD11105,Lumiere Haircare 493,Beauty & Personal Care,Haircare,Lumiere,169030.85,66148.21,136,84,0.37,18,22395.04,13.24,37.26,High Margin / Low Volume,677,412
+PROD11069,GourmetHouse Staple 124,Grocery & Gourmet,Staples,GourmetHouse,167350.51,15402.46,123,82,0.07,13,18876.72,10.57,6.68,Underperformer,678,829
+PROD10800,PureLeaf Personal Care Device 635,Health & Wellness,Personal Care Devices,PureLeaf,167007.05,38176.7,165,101,0.21,27,27446.74,16.36,21.2,High Margin / Low Volume,679,577
+PROD11044,Rugged Co Car Electronic 861,Automotive Accessories,Car Electronics,Rugged Co,166811.71,38633.15,166,98,0.21,20,20443.72,12.05,21.34,High Margin / Low Volume,680,571
+PROD10858,Rugged Co Bike Accessorie 775,Automotive Accessories,Bike Accessories,Rugged Co,165959.21,16471.66,139,85,0.08,15,16247.8,10.79,8.25,Underperformer,681,811
+PROD11178,TinyTots Baby Gear 507,Toys & Baby Products,Baby Gear,TinyTots,165328.21,41458.41,155,91,0.23,18,19748.93,11.61,22.95,High Margin / Low Volume,682,549
+PROD10403,StyleForge Winter Wear 221,Fashion - Men,Winter Wear,StyleForge,164799.62,31749.17,155,88,0.18,18,18008.77,11.61,17.57,High Margin / Low Volume,683,618
+PROD10166,GourmetHouse Beverage 713,Grocery & Gourmet,Beverages,GourmetHouse,164662.26,15810.18,162,84,0.08,19,18582.59,11.73,8.11,Underperformer,684,823
+PROD10241,Everline Fiction 384,Books & Stationery,Fiction,Everline,164600.11,48196.01,170,99,0.28,22,22019.28,12.94,27.99,High Margin / Low Volume,685,491
+PROD10801,PureLeaf Snack 243,Grocery & Gourmet,Snacks,PureLeaf,164360.46,15639.24,138,79,0.08,19,23225.38,13.77,7.75,Underperformer,686,826
+PROD10780,HomeCraft Small Appliance 396,Home & Kitchen,Small Appliances,HomeCraft,164250.17,36455.77,124,72,0.21,14,19082.49,11.29,21.42,High Margin / Low Volume,687,589
+PROD10454,Voltech Power Bank 648,Mobiles & Accessories,Power Banks,Voltech,162563.93,18237.86,147,90,0.09,26,29735.73,17.69,9.38,Underperformer,688,771
+PROD10293,PeakForm Supplement 770,Health & Wellness,Supplements,PeakForm,160333.3,40680.7,188,107,0.24,23,19163.97,12.23,23.98,High Margin / Low Volume,689,552
+PROD11170,Rugged Co Bike Accessorie 221,Automotive Accessories,Bike Accessories,Rugged Co,159747.39,18969.79,160,94,0.09,18,18307.59,11.25,8.59,Underperformer,690,759
+PROD10264,InkWell Office Supplie 964,Books & Stationery,Office Supplies,InkWell,159372.45,45110.53,148,95,0.27,18,19023.97,12.16,27.4,High Margin / Low Volume,691,517
+PROD10500,AutoGear Bike Accessorie 613,Automotive Accessories,Bike Accessories,AutoGear,157666.73,15026.18,185,106,0.07,25,21627.28,13.51,6.77,Underperformer,692,836
+PROD10860,Urban Thread Winter Wear 441,Fashion - Men,Winter Wear,Urban Thread,156375.16,52055.14,137,82,0.32,19,22855.1,13.87,31.64,High Margin / Low Volume,693,471
+PROD10406,GourmetHouse Staple 352,Grocery & Gourmet,Staples,GourmetHouse,155852.91,9014.51,160,87,0.04,23,22252.86,14.37,4.07,Underperformer,694,947
+PROD10367,Voltech Phone Case 206,Mobiles & Accessories,Phone Cases,Voltech,155686.29,21995.83,118,72,0.11,19,24912.01,16.1,10.71,Underperformer,695,726
+PROD10231,Rugged Co Bike Accessorie 558,Automotive Accessories,Bike Accessories,Rugged Co,155585.53,33133.53,115,71,0.2,13,17030.18,11.3,19.54,High Margin / Low Volume,696,609
+PROD10755,Rugged Co Shirt 943,Fashion - Men,Shirts,Rugged Co,154893.21,38734.97,176,98,0.23,23,19314.56,13.07,23.34,High Margin / Low Volume,697,567
+PROD10674,PagePress Kids Book 146,Books & Stationery,Kids Books,PagePress,154273.13,50413.66,143,88,0.31,20,20206.05,13.99,30.8,High Margin / Low Volume,698,478
+PROD10760,PeakForm Gym Equipment 841,Sports & Fitness,Gym Equipment,PeakForm,153864.79,34323.55,164,99,0.21,18,16576.4,10.98,20.55,High Margin / Low Volume,699,597
+PROD10624,Rugged Co Sandal 719,Footwear,Sandals,Rugged Co,153010.22,50281.88,169,102,0.31,36,33108.63,21.3,31.05,High Margin / Low Volume,700,479
+PROD11113,LittleJoy Baby Gear 310,Toys & Baby Products,Baby Gear,LittleJoy,151894.51,24910.07,191,115,0.14,18,14774.65,9.42,13.92,Underperformer,701,681
+PROD10104,TinyTots Baby Gear 897,Toys & Baby Products,Baby Gear,TinyTots,151067.34,14869.53,159,99,0.08,22,21817.04,13.84,8.18,Underperformer,702,843
+PROD10356,PureLeaf Organic 922,Grocery & Gourmet,Organic,PureLeaf,151015.12,6338.28,154,87,0.01,17,16231.85,11.04,0.71,Underperformer,703,1017
+PROD10901,Kohlwear Ethnic Wear 739,Fashion - Men,Ethnic Wear,Kohlwear,150637.03,30059.53,150,93,0.18,14,14040.75,9.33,18.13,High Margin / Low Volume,704,632
+PROD10655,KitchenPro Small Appliance 164,Home & Kitchen,Small Appliances,KitchenPro,149979.32,21616.82,150,90,0.11,26,26367.59,17.33,11.33,Underperformer,705,732
+PROD10162,PureLeaf Fragrance 389,Beauty & Personal Care,Fragrances,PureLeaf,149768.03,46431.44,147,90,0.3,18,18519.03,12.24,30.33,High Margin / Low Volume,706,504
+PROD10081,Everline Kids Book 859,Books & Stationery,Kids Books,Everline,149350.6,40195.88,118,74,0.26,29,37799.88,24.58,25.51,High Margin / Low Volume,707,555
+PROD10930,StyleForge Trouser 715,Fashion - Men,Trousers,StyleForge,148816.28,60190.73,141,79,0.39,13,14249.68,9.22,38.9,High Margin / Low Volume,708,437
+PROD10576,Rugged Co Shirt 421,Fashion - Men,Shirts,Rugged Co,148811.11,29376.35,116,76,0.18,13,18691.17,11.21,17.98,High Margin / Low Volume,709,637
+PROD10939,Meadow Lane Ethnic Wear 984,Fashion - Women,Ethnic Wear,Meadow Lane,148538.13,40273.09,152,86,0.25,11,11337.56,7.24,24.82,High Margin / Low Volume,710,554
+PROD10761,PureLeaf Personal Care Device 386,Health & Wellness,Personal Care Devices,PureLeaf,148428.33,17197.93,160,98,0.1,24,22102.83,15.0,10.04,Underperformer,711,794
+PROD10343,GlowLab Supplement 875,Health & Wellness,Supplements,GlowLab,148345.26,22839.6,147,84,0.14,27,28293.63,18.37,13.65,Underperformer,712,717
+PROD10582,KitchenPro Decor 816,Home & Kitchen,Decor,KitchenPro,146986.82,33371.78,168,96,0.2,24,21196.95,14.29,20.08,High Margin / Low Volume,713,602
+PROD10550,Nimbus Baby Gear 748,Toys & Baby Products,Baby Gear,Nimbus,146908.86,35486.04,146,83,0.23,25,25600.04,17.12,22.98,High Margin / Low Volume,714,591
+PROD10772,GlowLab Fragrance 321,Beauty & Personal Care,Fragrances,GlowLab,146126.82,70826.01,159,99,0.47,17,16022.97,10.69,46.79,High Margin / Low Volume,715,391
+PROD10972,PeakForm Activewear 320,Sports & Fitness,Activewear,PeakForm,145917.2,17379.18,169,100,0.09,18,15630.81,10.65,8.78,Underperformer,716,789
+PROD10874,GlowLab Skincare 381,Beauty & Personal Care,Skincare,GlowLab,142969.81,70243.21,159,92,0.48,16,13265.16,10.06,48.08,High Margin / Low Volume,717,396
+PROD10949,GourmetHouse Organic 340,Grocery & Gourmet,Organic,GourmetHouse,141525.06,7496.06,140,86,0.02,13,12932.01,9.29,2.1,Underperformer,718,985
+PROD10284,Everline Office Supplie 814,Books & Stationery,Office Supplies,Everline,141054.71,25945.74,163,98,0.17,25,21929.53,15.34,17.14,High Margin / Low Volume,719,668
+PROD10444,Chargix Phone Case 855,Mobiles & Accessories,Phone Cases,Chargix,139793.67,1128.07,160,95,-0.01,16,13999.69,10.0,-1.42,Underperformer,720,1127
+PROD10169,Comfeet Formal Shoe 595,Footwear,Formal Shoes,Comfeet,139554.71,33191.99,144,89,0.23,34,33095.76,23.61,22.66,High Margin / Low Volume,721,607
+PROD10464,PureLeaf Fitness Health 299,Health & Wellness,Fitness Health,PureLeaf,138332.9,38730.12,163,96,0.27,20,16850.0,12.27,26.53,High Margin / Low Volume,722,568
+PROD11004,Meadow Lane Fragrance 519,Beauty & Personal Care,Fragrances,Meadow Lane,137903.8,49537.72,132,82,0.35,15,16201.26,11.36,34.93,High Margin / Low Volume,723,483
+PROD10353,Sprintix Yoga 213,Sports & Fitness,Yoga,Sprintix,137759.26,16318.86,152,94,0.08,21,20026.01,13.82,8.12,Underperformer,724,814
+PROD10065,Rugged Co Shirt 524,Fashion - Men,Shirts,Rugged Co,137690.28,33480.23,145,87,0.23,9,8474.13,6.21,23.23,High Margin / Low Volume,725,601
+PROD10828,StyleForge Ethnic Wear 266,Fashion - Men,Ethnic Wear,StyleForge,137505.31,45143.71,120,77,0.32,17,19931.01,14.17,31.67,High Margin / Low Volume,726,516
+PROD10086,PureLeaf Haircare 974,Beauty & Personal Care,Haircare,PureLeaf,137151.09,58325.98,133,75,0.42,11,10891.8,8.27,41.81,High Margin / Low Volume,727,445
+PROD10230,PagePress Kids Book 316,Books & Stationery,Kids Books,PagePress,135220.99,27880.87,171,111,0.19,26,19173.7,15.2,18.53,High Margin / Low Volume,728,650
+PROD10263,Sprintix Outdoor 157,Sports & Fitness,Outdoor,Sprintix,135036.03,18866.53,173,103,0.13,24,18676.92,13.87,12.9,Underperformer,729,761
+PROD11035,Rugged Co Winter Wear 976,Fashion - Men,Winter Wear,Rugged Co,134849.85,43271.22,143,88,0.3,18,18666.85,12.59,30.39,High Margin / Low Volume,730,532
+PROD10438,GourmetHouse Staple 794,Grocery & Gourmet,Staples,GourmetHouse,134247.36,-1788.54,154,98,-0.03,24,21575.89,15.58,-3.16,Underperformer,731,1179
+PROD10489,StrideOn Sandal 960,Footwear,Sandals,StrideOn,134147.2,17455.51,159,96,0.1,36,30948.47,22.64,10.47,Underperformer,732,786
+PROD10035,Rugged Co Sandal 151,Footwear,Sandals,Rugged Co,134080.3,19921.06,173,100,0.14,32,23567.75,18.5,13.55,Underperformer,733,752
+PROD11022,FarmFresh Staple 975,Grocery & Gourmet,Staples,FarmFresh,134027.44,-16.02,157,90,-0.03,30,26690.12,19.11,-2.55,Underperformer,734,1167
+PROD10093,Voltech Smartphone 953,Mobiles & Accessories,Smartphones,Voltech,133831.71,12482.65,134,80,0.08,22,22984.33,16.42,7.91,Underperformer,735,884
+PROD10143,Everline Cookware 436,Home & Kitchen,Cookware,Everline,133535.26,9424.68,158,90,0.04,26,22849.46,16.46,4.32,Underperformer,736,937
+PROD10826,Lumiere Makeup 673,Beauty & Personal Care,Makeup,Lumiere,133326.77,35084.83,146,88,0.25,17,15463.49,11.64,24.77,High Margin / Low Volume,737,593
+PROD10138,Urban Thread Dresse 486,Fashion - Women,Dresses,Urban Thread,133255.75,36834.2,173,96,0.25,10,6773.05,5.78,25.49,High Margin / Low Volume,738,586
+PROD10352,Rugged Co Sports Shoe 946,Footwear,Sports Shoes,Rugged Co,132914.93,23471.77,134,87,0.16,33,32557.58,24.63,15.73,High Margin / Low Volume,739,709
+PROD10402,Rugged Co Yoga 857,Sports & Fitness,Yoga,Rugged Co,132745.9,24300.02,146,86,0.15,17,15881.69,11.64,15.43,High Margin / Low Volume,740,690
+PROD10891,Aarohi Top 155,Fashion - Women,Tops,Aarohi,132565.38,23705.78,155,92,0.14,17,15472.3,10.97,14.47,Underperformer,741,704
+PROD10189,Everline Kids Book 413,Books & Stationery,Kids Books,Everline,132509.9,23729.68,146,87,0.17,28,25071.98,19.18,16.59,High Margin / Low Volume,742,703
+PROD10053,PagePress Office Supplie 837,Books & Stationery,Office Supplies,PagePress,132220.68,27804.68,160,94,0.19,38,30522.6,23.75,19.24,High Margin / Low Volume,743,653
+PROD10421,GlowLab Fitness Health 494,Health & Wellness,Fitness Health,GlowLab,131797.56,39429.9,154,94,0.29,16,14432.34,10.39,28.57,High Margin / Low Volume,744,563
+PROD10620,Comfeet Casual Shoe 949,Footwear,Casual Shoes,Comfeet,131583.03,28393.03,170,96,0.19,44,34717.41,25.88,19.18,High Margin / Low Volume,745,643
+PROD10711,Everline Fiction 539,Books & Stationery,Fiction,Everline,130965.93,39153.27,131,75,0.29,23,21630.38,17.56,28.74,High Margin / Low Volume,746,565
+PROD10728,Rugged Co Activewear 841,Sports & Fitness,Activewear,Rugged Co,130503.1,8807.5,116,68,0.05,14,15002.3,12.07,5.28,Underperformer,747,953
+PROD10496,StyleForge Winter Wear 968,Fashion - Men,Winter Wear,StyleForge,130484.46,24438.96,165,101,0.17,22,18125.03,13.33,16.57,High Margin / Low Volume,748,688
+PROD10595,Rugged Co Bike Accessorie 247,Automotive Accessories,Bike Accessories,Rugged Co,130324.57,20307.59,158,91,0.14,27,22113.33,17.09,14.29,Underperformer,749,744
+PROD10344,PeakForm Activewear 654,Sports & Fitness,Activewear,PeakForm,129651.2,25820.38,146,89,0.17,21,19259.99,14.38,17.32,High Margin / Low Volume,750,669
+PROD10632,Urban Thread Ethnic Wear 238,Fashion - Men,Ethnic Wear,Urban Thread,129622.74,33267.66,171,104,0.24,15,12494.86,8.77,24.01,High Margin / Low Volume,751,604
+PROD10816,FarmFresh Snack 270,Grocery & Gourmet,Snacks,FarmFresh,127064.51,-1668.5,119,78,-0.04,20,21833.36,16.81,-4.2,Underperformer,752,1178
+PROD11054,HomeCraft Storage 884,Home & Kitchen,Storage,HomeCraft,126879.29,28180.25,144,87,0.21,6,4755.58,4.17,21.08,High Margin / Low Volume,753,645
+PROD10508,Comfeet Formal Shoe 215,Footwear,Formal Shoes,Comfeet,126830.17,32774.35,158,96,0.23,21,17395.06,13.29,23.46,High Margin / Low Volume,754,610
+PROD10015,PeakForm Outdoor 348,Sports & Fitness,Outdoor,PeakForm,126318.2,28469.84,141,90,0.21,12,10175.22,8.51,21.42,High Margin / Low Volume,755,642
+PROD10763,Voltech Power Bank 500,Mobiles & Accessories,Power Banks,Voltech,125851.37,-4442.8,183,107,-0.06,34,23905.44,18.58,-6.26,Underperformer,756,1187
+PROD10254,GlowLab Makeup 638,Beauty & Personal Care,Makeup,GlowLab,125646.32,40529.36,152,87,0.31,15,13642.1,9.87,30.72,High Margin / Low Volume,757,553
+PROD10223,InkWell Fiction 801,Books & Stationery,Fiction,InkWell,124969.13,19077.93,160,102,0.12,24,18650.34,15.0,12.33,Underperformer,758,758
+PROD11021,Chargix Phone Case 552,Mobiles & Accessories,Phone Cases,Chargix,124187.96,13107.04,142,85,0.08,28,25272.98,19.72,8.25,Underperformer,759,869
+PROD10470,Meadow Lane Ethnic Wear 208,Fashion - Women,Ethnic Wear,Meadow Lane,123684.73,42964.09,156,101,0.33,23,17702.09,14.74,33.46,High Margin / Low Volume,760,535
+PROD10917,StyleForge Shirt 498,Fashion - Men,Shirts,StyleForge,122940.53,47103.97,113,72,0.37,14,15123.04,12.39,36.66,High Margin / Low Volume,761,499
+PROD10724,InkWell Non-Fiction 741,Books & Stationery,Non-Fiction,InkWell,122905.33,17012.15,158,104,0.11,21,16292.29,13.29,10.67,Underperformer,762,799
+PROD10212,GourmetHouse Beverage 181,Grocery & Gourmet,Beverages,GourmetHouse,122627.06,13830.05,151,93,0.09,15,11792.65,9.93,8.56,Underperformer,763,859
+PROD10336,Kohlwear Trouser 183,Fashion - Men,Trousers,Kohlwear,122184.35,47729.49,142,86,0.37,23,18976.2,16.2,37.36,High Margin / Low Volume,764,495
+PROD10573,PagePress Office Supplie 932,Books & Stationery,Office Supplies,PagePress,121611.03,19952.63,166,91,0.15,25,18858.87,15.06,14.79,Underperformer,765,751
+PROD11077,Urban Thread Dresse 910,Fashion - Women,Dresses,Urban Thread,121495.24,38173.96,168,96,0.29,20,15282.37,11.9,29.19,High Margin / Low Volume,766,578
+PROD10453,Everline Office Supplie 793,Books & Stationery,Office Supplies,Everline,120556.88,28366.43,165,102,0.21,28,20059.04,16.97,20.72,High Margin / Low Volume,767,644
+PROD11106,Comfeet Sports Shoe 533,Footwear,Sports Shoes,Comfeet,120468.21,25513.04,157,96,0.18,25,19480.31,15.92,18.35,High Margin / Low Volume,768,671
+PROD10672,AutoGear Car Electronic 199,Automotive Accessories,Car Electronics,AutoGear,120416.49,17584.41,156,98,0.12,21,15757.48,13.46,12.15,Underperformer,769,782
+PROD10664,AutoGear Car Care 591,Automotive Accessories,Car Care,AutoGear,119939.37,14864.17,160,101,0.11,11,7321.65,6.88,10.8,Underperformer,770,844
+PROD10188,GlowLab Personal Care Device 113,Health & Wellness,Personal Care Devices,GlowLab,119543.92,23205.67,141,85,0.18,17,14624.77,12.06,17.61,High Margin / Low Volume,771,712
+PROD10877,Urban Thread Winter Wear 859,Fashion - Women,Winter Wear,Urban Thread,117653.68,31591.18,153,89,0.25,18,14270.83,11.76,25.07,High Margin / Low Volume,772,620
+PROD11072,PagePress Fiction 423,Books & Stationery,Fiction,PagePress,117297.8,31004.39,147,90,0.25,17,13379.71,11.56,24.78,High Margin / Low Volume,773,624
+PROD10224,Voltech Bike Accessorie 580,Automotive Accessories,Bike Accessories,Voltech,117289.32,12129.32,125,74,0.09,18,17399.96,14.4,8.56,Underperformer,774,893
+PROD10677,FarmFresh Beverage 146,Grocery & Gourmet,Beverages,FarmFresh,117004.62,15939.12,150,95,0.11,15,11024.13,10.0,11.16,Underperformer,775,820
+PROD10389,LittleJoy Toy 532,Toys & Baby Products,Toys,LittleJoy,116936.52,14974.99,191,109,0.1,23,13873.11,12.04,9.77,Underperformer,776,840
+PROD10441,Aarohi Dresse 977,Fashion - Women,Dresses,Aarohi,116763.13,24648.73,112,72,0.2,12,13665.47,10.71,19.65,High Margin / Low Volume,777,684
+PROD10536,Chargix Smartphone 189,Mobiles & Accessories,Smartphones,Chargix,116518.62,-3198.46,146,88,-0.05,18,15273.09,12.33,-5.01,Underperformer,778,1185
+PROD11195,TinyTots Baby Care 127,Toys & Baby Products,Baby Care,TinyTots,116287.7,23609.94,137,82,0.17,21,16711.62,15.33,16.71,High Margin / Low Volume,779,707
+PROD11013,StyleForge Ethnic Wear 139,Fashion - Men,Ethnic Wear,StyleForge,115977.34,36707.84,122,73,0.3,26,25642.41,21.31,30.16,High Margin / Low Volume,780,588
+PROD10246,InkWell Fiction 489,Books & Stationery,Fiction,InkWell,115549.82,35495.33,181,99,0.28,27,17795.46,14.92,28.14,High Margin / Low Volume,781,590
+PROD10150,StyleForge Shirt 211,Fashion - Men,Shirts,StyleForge,115538.28,23994.3,187,108,0.18,24,14389.83,12.83,18.22,High Margin / Low Volume,782,698
+PROD11135,GourmetHouse Organic 830,Grocery & Gourmet,Organic,GourmetHouse,114890.13,9224.57,143,87,0.07,17,14007.85,11.89,6.65,Underperformer,783,941
+PROD10078,PagePress Office Supplie 511,Books & Stationery,Office Supplies,PagePress,114874.92,16361.34,174,104,0.12,39,26168.16,22.41,12.49,Underperformer,784,813
+PROD10577,Voltech Bike Accessorie 397,Automotive Accessories,Bike Accessories,Voltech,114758.23,25225.81,142,84,0.21,18,14553.11,12.68,21.07,High Margin / Low Volume,785,677
+PROD11098,PureLeaf Personal Care Device 984,Health & Wellness,Personal Care Devices,PureLeaf,114698.1,24114.18,168,95,0.18,26,18035.71,15.48,17.78,High Margin / Low Volume,786,694
+PROD10703,Rugged Co Ethnic Wear 935,Fashion - Men,Ethnic Wear,Rugged Co,114489.35,46643.03,138,90,0.4,18,14985.9,13.04,40.15,High Margin / Low Volume,787,500
+PROD10482,Nimbus Toy 117,Toys & Baby Products,Toys,Nimbus,114450.35,22569.35,150,87,0.18,35,28794.54,23.33,17.74,High Margin / Low Volume,788,721
+PROD10570,Lumiere Skincare 720,Beauty & Personal Care,Skincare,Lumiere,114429.07,50582.07,196,107,0.43,25,14910.47,12.76,43.29,High Margin / Low Volume,789,477
+PROD10370,FarmFresh Staple 995,Grocery & Gourmet,Staples,FarmFresh,114235.07,-744.65,148,87,-0.04,30,23174.32,20.27,-4.1,Underperformer,790,1173
+PROD10149,Aarohi Dresse 450,Fashion - Women,Dresses,Aarohi,114191.9,15001.11,149,90,0.11,15,10691.32,10.07,11.12,Underperformer,791,838
+PROD11009,HomeCraft Decor 358,Home & Kitchen,Decor,HomeCraft,114083.78,25072.88,135,81,0.21,22,17711.24,16.3,21.03,High Margin / Low Volume,792,679
+PROD10893,PureLeaf Staple 330,Grocery & Gourmet,Staples,PureLeaf,113895.1,1982.53,147,99,0.01,12,8875.34,8.16,1.01,Underperformer,793,1106
+PROD10345,Rugged Co Bike Accessorie 735,Automotive Accessories,Bike Accessories,Rugged Co,113373.2,18076.3,170,101,0.15,26,18251.52,15.29,14.55,Underperformer,794,776
+PROD10369,Rugged Co Shirt 474,Fashion - Men,Shirts,Rugged Co,113330.19,24070.17,146,85,0.2,17,13875.79,11.64,20.07,High Margin / Low Volume,795,695
+PROD10557,AutoGear Car Care 853,Automotive Accessories,Car Care,AutoGear,112911.64,11875.09,179,101,0.08,33,19732.33,18.44,8.28,Underperformer,796,898
+PROD11109,GlowLab Supplement 947,Health & Wellness,Supplements,GlowLab,112527.6,24262.08,166,96,0.19,21,13326.91,12.65,19.06,High Margin / Low Volume,797,692
+PROD10729,Rugged Co Sports Shoe 189,Footwear,Sports Shoes,Rugged Co,112425.93,23509.7,191,107,0.19,30,17343.3,15.71,18.5,High Margin / Low Volume,798,708
+PROD10656,AutoGear Bike Accessorie 996,Automotive Accessories,Bike Accessories,AutoGear,111709.3,20551.54,164,92,0.17,16,10954.22,9.76,16.69,High Margin / Low Volume,799,742
+PROD10569,Sprintix Yoga 955,Sports & Fitness,Yoga,Sprintix,111628.25,27519.29,156,98,0.22,21,14286.53,13.46,22.24,High Margin / Low Volume,800,658
+PROD10072,Urban Thread Dresse 627,Fashion - Women,Dresses,Urban Thread,110950.52,22349.48,132,87,0.2,21,17077.15,15.91,20.15,High Margin / Low Volume,801,724
+PROD10590,Everline Small Appliance 958,Home & Kitchen,Small Appliances,Everline,110758.87,28092.73,138,79,0.23,20,15428.19,14.49,22.95,High Margin / Low Volume,802,646
+PROD10371,HomeCraft Small Appliance 620,Home & Kitchen,Small Appliances,HomeCraft,109668.4,24698.8,159,91,0.2,26,18400.28,16.35,20.45,High Margin / Low Volume,803,683
+PROD10388,Urban Thread Shirt 783,Fashion - Men,Shirts,Urban Thread,109531.56,23789.31,165,91,0.2,12,7551.66,7.27,19.62,High Margin / Low Volume,804,701
+PROD11165,Sprintix Outdoor 930,Sports & Fitness,Outdoor,Sprintix,109440.55,12116.05,175,100,0.09,22,13367.64,12.57,9.41,Underperformer,805,894
+PROD10300,Kohlwear Ethnic Wear 949,Fashion - Men,Ethnic Wear,Kohlwear,109294.43,24607.23,170,107,0.21,19,12118.16,11.18,21.34,High Margin / Low Volume,806,685
+PROD11031,Nexafone Charger 655,Mobiles & Accessories,Chargers,Nexafone,108883.75,3107.41,174,102,-0.0,30,19068.3,17.24,-0.07,Underperformer,807,1085
+PROD10880,PureLeaf Personal Care Device 155,Health & Wellness,Personal Care Devices,PureLeaf,108820.26,30553.66,178,95,0.27,20,12441.39,11.24,27.01,High Margin / Low Volume,808,629
+PROD10638,Rugged Co Shirt 553,Fashion - Men,Shirts,Rugged Co,108152.03,19488.86,159,99,0.16,16,10574.84,10.06,16.02,High Margin / Low Volume,809,757
+PROD10766,PeakForm Fitness Health 560,Health & Wellness,Fitness Health,PeakForm,107803.85,29569.45,152,86,0.25,25,18020.41,16.45,24.59,High Margin / Low Volume,810,636
+PROD10519,Everline Fiction 516,Books & Stationery,Fiction,Everline,107704.83,18814.07,167,101,0.16,21,12861.22,12.57,16.3,High Margin / Low Volume,811,762
+PROD10378,PureLeaf Supplement 725,Health & Wellness,Supplements,PureLeaf,107562.76,29765.95,161,92,0.25,12,7787.64,7.45,25.25,High Margin / Low Volume,812,635
+PROD10112,PureLeaf Organic 210,Grocery & Gourmet,Organic,PureLeaf,107453.35,6465.59,166,103,0.03,22,13749.4,13.25,2.84,Underperformer,813,1012
+PROD10831,Meadow Lane Makeup 589,Beauty & Personal Care,Makeup,Meadow Lane,107203.8,44502.3,150,97,0.4,22,16701.07,14.67,40.37,High Margin / Low Volume,814,522
+PROD10003,Rugged Co Formal Shoe 527,Footwear,Formal Shoes,Rugged Co,106586.2,31795.6,155,98,0.28,41,27782.9,26.45,27.72,High Margin / Low Volume,815,616
+PROD10698,PeakForm Supplement 252,Health & Wellness,Supplements,PeakForm,106275.7,15763.11,161,91,0.13,19,12897.79,11.8,12.9,Underperformer,816,824
+PROD10051,StrideOn Casual Shoe 970,Footwear,Casual Shoes,StrideOn,106114.64,22819.15,127,74,0.2,15,11655.36,11.81,19.59,High Margin / Low Volume,817,718
+PROD10407,Kohlwear Trouser 490,Fashion - Men,Trousers,Kohlwear,104307.87,31240.82,191,114,0.29,20,11045.07,10.47,29.08,High Margin / Low Volume,818,623
+PROD11051,Chargix Charger 712,Mobiles & Accessories,Chargers,Chargix,103887.06,12130.26,144,95,0.09,15,10793.61,10.42,9.49,Underperformer,819,892
+PROD11029,PeakForm Fitness Health 504,Health & Wellness,Fitness Health,PeakForm,103384.51,23753.23,152,87,0.22,25,17035.22,16.45,21.85,High Margin / Low Volume,820,702
+PROD10314,Sprintix Sports Shoe 665,Footwear,Sports Shoes,Sprintix,102557.41,35084.29,143,85,0.33,35,24403.61,24.48,33.21,High Margin / Low Volume,821,594
+PROD11129,Rugged Co Formal Shoe 781,Footwear,Formal Shoes,Rugged Co,102511.81,18478.09,153,93,0.16,25,16867.22,16.34,15.51,High Margin / Low Volume,822,766
+PROD10903,Voltech Charger 932,Mobiles & Accessories,Chargers,Voltech,101692.89,2343.95,151,93,-0.0,24,15732.26,15.89,-0.36,Underperformer,823,1100
+PROD10673,GlowLab Supplement 116,Health & Wellness,Supplements,GlowLab,101095.19,11804.03,127,80,0.08,21,15939.42,16.54,8.15,Underperformer,824,899
+PROD10539,StyleForge Trouser 322,Fashion - Men,Trousers,StyleForge,100903.69,26916.29,170,90,0.25,17,10419.13,10.0,24.81,High Margin / Low Volume,825,659
+PROD10306,Nimbus Baby Gear 631,Toys & Baby Products,Baby Gear,Nimbus,100214.69,27896.5,137,85,0.26,19,14695.95,13.87,25.98,High Margin / Low Volume,826,649
+PROD10022,Voltech Car Electronic 932,Automotive Accessories,Car Electronics,Voltech,99876.98,20179.34,132,81,0.18,14,11411.41,10.61,17.56,High Margin / Low Volume,827,746
+PROD11194,HomeCraft Decor 149,Home & Kitchen,Decor,HomeCraft,99543.86,23375.3,156,99,0.22,16,10294.68,10.26,21.64,High Margin / Low Volume,828,710
+PROD10083,Rugged Co Shirt 718,Fashion - Men,Shirts,Rugged Co,99071.07,20553.82,175,102,0.18,24,14204.99,13.71,17.92,High Margin / Low Volume,829,741
+PROD10105,Meadow Lane Haircare 562,Beauty & Personal Care,Haircare,Meadow Lane,98895.48,32025.72,128,83,0.31,26,20462.74,20.31,30.57,High Margin / Low Volume,830,614
+PROD10827,HomeCraft Storage 758,Home & Kitchen,Storage,HomeCraft,98720.58,23931.39,147,81,0.22,21,15313.55,14.29,21.88,High Margin / Low Volume,831,699
+PROD10340,PureLeaf Beverage 714,Grocery & Gourmet,Beverages,PureLeaf,98416.16,8516.39,157,93,0.06,18,11048.92,11.46,6.3,Underperformer,832,963
+PROD10291,Rugged Co Outdoor 582,Sports & Fitness,Outdoor,Rugged Co,98278.82,9562.9,142,89,0.08,11,8108.15,7.75,8.02,Underperformer,833,934
+PROD10115,Meadow Lane Dresse 168,Fashion - Women,Dresses,Meadow Lane,98134.47,27562.97,155,85,0.26,29,19174.16,18.71,26.3,High Margin / Low Volume,834,656
+PROD10452,GlowLab Supplement 665,Health & Wellness,Supplements,GlowLab,97822.89,12938.13,142,86,0.12,23,14828.16,16.2,11.85,Underperformer,835,873
+PROD10945,TinyTots Baby Gear 194,Toys & Baby Products,Baby Gear,TinyTots,97410.63,29009.13,155,87,0.28,19,11520.04,12.26,27.63,High Margin / Low Volume,836,638
+PROD10806,Rugged Co Formal Shoe 641,Footwear,Formal Shoes,Rugged Co,97155.74,20193.14,165,92,0.18,41,23134.36,24.85,18.11,High Margin / Low Volume,837,745
+PROD10643,GlowLab Haircare 884,Beauty & Personal Care,Haircare,GlowLab,96927.34,23658.7,146,85,0.23,10,6531.79,6.85,22.64,High Margin / Low Volume,838,705
+PROD10073,TinyTots Baby Care 604,Toys & Baby Products,Baby Care,TinyTots,96781.97,16783.1,147,92,0.15,27,17804.31,18.37,15.24,High Margin / Low Volume,839,806
+PROD10597,GourmetHouse Staple 524,Grocery & Gourmet,Staples,GourmetHouse,96289.8,3277.4,155,93,0.02,28,18027.55,18.06,1.79,Underperformer,840,1080
+PROD11151,FarmFresh Staple 604,Grocery & Gourmet,Staples,FarmFresh,95546.31,10506.43,173,106,0.08,22,12043.76,12.72,7.99,Underperformer,841,918
+PROD10859,GlowLab Personal Care Device 766,Health & Wellness,Personal Care Devices,GlowLab,95524.7,17181.2,145,86,0.16,19,12295.64,13.1,16.5,High Margin / Low Volume,842,795
+PROD11016,Urban Thread Ethnic Wear 462,Fashion - Women,Ethnic Wear,Urban Thread,95165.58,29932.08,150,92,0.31,15,9847.16,10.0,30.79,High Margin / Low Volume,843,634
+PROD10950,TinyTots Toy 923,Toys & Baby Products,Toys,TinyTots,94908.94,24356.14,164,105,0.24,33,19760.01,20.12,23.99,High Margin / Low Volume,844,689
+PROD10047,Voltech Charger 266,Mobiles & Accessories,Chargers,Voltech,94824.02,-2096.84,151,91,-0.04,17,10765.28,11.26,-4.48,Underperformer,845,1180
+PROD10259,Kohlwear Shirt 569,Fashion - Men,Shirts,Kohlwear,94712.47,27994.27,204,122,0.27,23,10153.8,11.27,27.44,High Margin / Low Volume,846,648
+PROD11183,StyleForge Trouser 466,Fashion - Men,Trousers,StyleForge,93922.47,30168.23,176,101,0.3,23,12029.93,13.07,30.13,High Margin / Low Volume,847,631
+PROD10058,PagePress Fiction 969,Books & Stationery,Fiction,PagePress,93133.56,22905.71,145,85,0.23,32,19937.95,22.07,22.52,High Margin / Low Volume,848,716
+PROD10769,Kohlwear Trouser 640,Fashion - Men,Trousers,Kohlwear,93101.43,14322.42,129,80,0.13,14,9924.75,10.85,13.47,Underperformer,849,851
+PROD10152,Aarohi Winter Wear 826,Fashion - Women,Winter Wear,Aarohi,92167.07,15219.65,137,85,0.14,21,14773.43,15.33,13.66,Underperformer,850,834
+PROD10411,Rugged Co Shirt 355,Fashion - Men,Shirts,Rugged Co,91070.73,20725.0,161,102,0.21,22,12969.07,13.66,20.9,High Margin / Low Volume,851,739
+PROD10465,PagePress Office Supplie 366,Books & Stationery,Office Supplies,PagePress,90496.33,21742.33,150,89,0.21,27,15477.8,18.0,21.4,High Margin / Low Volume,852,730
+PROD10533,PeakForm Supplement 523,Health & Wellness,Supplements,PeakForm,89486.1,13185.16,134,87,0.14,17,11411.87,12.69,13.63,Underperformer,853,867
+PROD10351,InkWell Kids Book 469,Books & Stationery,Kids Books,InkWell,88999.73,8610.67,146,91,0.07,26,15273.76,17.81,7.07,Underperformer,854,959
+PROD10819,PagePress Fiction 568,Books & Stationery,Fiction,PagePress,88993.24,15363.11,133,80,0.14,17,11574.78,12.78,14.16,Underperformer,855,831
+PROD11007,GlowLab Supplement 594,Health & Wellness,Supplements,GlowLab,88769.92,21352.9,158,95,0.21,15,8561.47,9.49,21.29,High Margin / Low Volume,856,735
+PROD10753,PeakForm Gym Equipment 610,Sports & Fitness,Gym Equipment,PeakForm,88358.73,18139.35,154,93,0.2,18,10251.66,11.69,19.69,High Margin / Low Volume,857,774
+PROD10593,Urban Thread Trouser 725,Fashion - Men,Trousers,Urban Thread,87909.39,24463.89,150,89,0.26,20,12312.11,13.33,26.33,High Margin / Low Volume,858,687
+PROD10796,Voltech Car Care 621,Automotive Accessories,Car Care,Voltech,87788.72,15251.78,126,80,0.15,21,14326.55,16.67,15.16,Underperformer,859,832
+PROD11087,GlowLab Supplement 987,Health & Wellness,Supplements,GlowLab,87686.65,17786.51,194,118,0.18,30,13143.83,15.46,18.35,High Margin / Low Volume,860,780
+PROD10940,PureLeaf Haircare 329,Beauty & Personal Care,Haircare,PureLeaf,87653.23,34198.18,165,95,0.38,15,7976.54,9.09,38.29,High Margin / Low Volume,861,598
+PROD10278,Comfeet Sports Shoe 770,Footwear,Sports Shoes,Comfeet,87309.77,21792.74,131,84,0.23,29,19228.97,22.14,23.0,High Margin / Low Volume,862,728
+PROD10085,AutoGear Car Care 533,Automotive Accessories,Car Care,AutoGear,87224.97,11685.88,163,97,0.12,23,11869.03,14.11,12.17,Underperformer,863,903
+PROD11140,TinyTots Toy 316,Toys & Baby Products,Toys,TinyTots,87196.94,12268.24,185,110,0.11,37,17392.2,20.0,11.07,Underperformer,864,889
+PROD10670,TinyTots Baby Care 489,Toys & Baby Products,Baby Care,TinyTots,86930.41,16088.97,164,94,0.17,28,15075.65,17.07,16.83,High Margin / Low Volume,865,818
+PROD10647,Comfeet Sandal 809,Footwear,Sandals,Comfeet,86678.64,26102.82,159,93,0.28,22,12510.85,13.84,28.41,High Margin / Low Volume,866,666
+PROD10089,InkWell Non-Fiction 204,Books & Stationery,Non-Fiction,InkWell,86527.81,12652.63,174,102,0.13,17,8467.55,9.77,12.72,Underperformer,867,878
+PROD10077,InkWell Kids Book 821,Books & Stationery,Kids Books,InkWell,86526.24,9263.12,152,84,0.08,21,11895.82,13.82,8.32,Underperformer,868,940
+PROD10038,HomeCraft Decor 401,Home & Kitchen,Decor,HomeCraft,86155.18,13234.96,157,91,0.13,16,9131.33,10.19,12.9,Underperformer,869,866
+PROD10024,Voltech Bike Accessorie 427,Automotive Accessories,Bike Accessories,Voltech,84260.82,19808.31,141,89,0.22,20,11844.83,14.18,22.27,High Margin / Low Volume,870,754
+PROD11181,LittleJoy Baby Gear 272,Toys & Baby Products,Baby Gear,LittleJoy,83973.48,25509.94,166,103,0.29,14,6544.05,8.43,28.64,High Margin / Low Volume,871,672
+PROD10757,Sprintix Outdoor 509,Sports & Fitness,Outdoor,Sprintix,83955.45,22618.09,136,83,0.24,13,7449.79,9.56,23.92,High Margin / Low Volume,872,720
+PROD10968,Voltech Power Bank 647,Mobiles & Accessories,Power Banks,Voltech,83523.3,6522.42,132,84,0.05,18,10943.13,13.64,5.41,Underperformer,873,1008
+PROD10538,Meadow Lane Dresse 531,Fashion - Women,Dresses,Meadow Lane,82866.52,15705.06,146,89,0.17,17,9524.43,11.64,16.84,High Margin / Low Volume,874,825
+PROD10986,Rugged Co Sandal 766,Footwear,Sandals,Rugged Co,82332.94,16591.34,148,95,0.18,32,17633.33,21.62,18.05,High Margin / Low Volume,875,809
+PROD10028,Rugged Co Gym Equipment 802,Sports & Fitness,Gym Equipment,Rugged Co,82304.84,13604.54,146,91,0.15,23,13808.84,15.75,14.61,Underperformer,876,862
+PROD10743,PagePress Office Supplie 483,Books & Stationery,Office Supplies,PagePress,81999.76,17019.46,174,103,0.19,15,7619.1,8.62,18.72,High Margin / Low Volume,877,798
+PROD10462,Meadow Lane Skincare 750,Beauty & Personal Care,Skincare,Meadow Lane,81228.29,26021.89,152,89,0.3,21,12315.94,13.82,30.25,High Margin / Low Volume,878,667
+PROD10553,Rugged Co Trouser 850,Fashion - Men,Trousers,Rugged Co,81100.73,18040.25,161,90,0.2,21,10676.14,13.04,19.81,High Margin / Low Volume,879,777
+PROD10422,PureLeaf Snack 332,Grocery & Gourmet,Snacks,PureLeaf,80978.64,3103.89,139,87,0.02,21,11547.73,15.11,1.54,Underperformer,880,1086
+PROD11010,Meadow Lane Haircare 619,Beauty & Personal Care,Haircare,Meadow Lane,80647.33,38645.77,153,85,0.47,30,15421.29,19.61,46.91,High Margin / Low Volume,881,569
+PROD10311,LittleJoy Toy 901,Toys & Baby Products,Toys,LittleJoy,80638.6,18776.94,146,93,0.22,20,11451.18,13.7,21.64,High Margin / Low Volume,882,763
+PROD11155,GlowLab Makeup 282,Beauty & Personal Care,Makeup,GlowLab,80401.72,26221.54,138,88,0.29,20,11628.02,14.49,29.5,High Margin / Low Volume,883,665
+PROD10915,Everline Fiction 954,Books & Stationery,Fiction,Everline,80338.35,18327.31,182,98,0.21,36,16067.25,19.78,21.03,High Margin / Low Volume,884,769
+PROD10245,Chargix Smartphone 448,Mobiles & Accessories,Smartphones,Chargix,80091.53,9153.32,161,97,0.08,19,9496.88,11.8,8.03,Underperformer,885,942
+PROD10379,Voltech Car Electronic 470,Automotive Accessories,Car Electronics,Voltech,80018.0,11897.36,144,88,0.12,31,17740.02,21.53,12.46,Underperformer,886,896
+PROD10684,Voltech Power Bank 862,Mobiles & Accessories,Power Banks,Voltech,79962.41,-2581.48,143,86,-0.07,15,8722.34,10.49,-6.68,Underperformer,887,1183
+PROD10768,Everline Fiction 474,Books & Stationery,Fiction,Everline,79921.74,17104.24,125,78,0.2,20,12233.01,16.0,20.48,High Margin / Low Volume,888,796
+PROD10908,PureLeaf Fragrance 941,Beauty & Personal Care,Fragrances,PureLeaf,79396.7,17347.49,163,98,0.21,10,4839.35,6.13,21.11,High Margin / Low Volume,889,791
+PROD10918,Lumiere Makeup 164,Beauty & Personal Care,Makeup,Lumiere,79096.39,39857.19,154,93,0.49,18,9256.09,11.69,49.43,High Margin / Low Volume,890,558
+PROD11049,Rugged Co Shirt 935,Fashion - Men,Shirts,Rugged Co,78482.06,28953.02,146,91,0.35,17,9336.47,11.64,35.22,High Margin / Low Volume,891,640
+PROD10490,GourmetHouse Beverage 251,Grocery & Gourmet,Beverages,GourmetHouse,77777.07,-2769.62,161,92,-0.06,14,7021.93,8.7,-6.43,Underperformer,892,1184
+PROD10885,Voltech Power Bank 726,Mobiles & Accessories,Power Banks,Voltech,77612.88,1274.22,149,88,-0.0,16,8219.59,10.74,-0.03,Underperformer,893,1123
+PROD10495,Everline Non-Fiction 670,Books & Stationery,Non-Fiction,Everline,77482.55,21756.11,154,91,0.27,26,13593.21,16.88,27.2,High Margin / Low Volume,894,729
+PROD11103,PeakForm Personal Care Device 292,Health & Wellness,Personal Care Devices,PeakForm,77210.89,16009.61,133,81,0.2,12,6724.79,9.02,19.52,High Margin / Low Volume,895,819
+PROD10793,Rugged Co Winter Wear 491,Fashion - Men,Winter Wear,Rugged Co,75871.12,30973.32,145,88,0.39,15,7523.2,10.34,39.12,High Margin / Low Volume,896,625
+PROD10244,PeakForm Gym Equipment 106,Sports & Fitness,Gym Equipment,PeakForm,75783.47,16807.54,169,102,0.2,23,10157.98,13.61,20.38,High Margin / Low Volume,897,804
+PROD10237,PureLeaf Haircare 368,Beauty & Personal Care,Haircare,PureLeaf,75771.36,23635.76,170,94,0.3,8,3268.38,4.71,30.18,High Margin / Low Volume,898,706
+PROD10155,PureLeaf Organic 962,Grocery & Gourmet,Organic,PureLeaf,75694.17,948.84,177,105,-0.01,31,13472.16,17.51,-0.67,Underperformer,899,1132
+PROD10813,GourmetHouse Beverage 112,Grocery & Gourmet,Beverages,GourmetHouse,74198.15,2937.61,169,106,0.02,18,7631.9,10.65,1.57,Underperformer,900,1088
+PROD10906,PagePress Non-Fiction 854,Books & Stationery,Non-Fiction,PagePress,74063.11,21562.31,160,103,0.27,24,10800.92,15.0,27.29,High Margin / Low Volume,901,733
+PROD11070,Nexafone Phone Case 366,Mobiles & Accessories,Phone Cases,Nexafone,73523.98,6361.74,136,86,0.05,26,14681.42,19.12,5.49,Underperformer,902,1015
+PROD10984,Nimbus Small Appliance 361,Home & Kitchen,Small Appliances,Nimbus,73441.21,16370.68,153,90,0.21,23,10741.81,15.03,21.08,High Margin / Low Volume,903,812
+PROD10418,Urban Thread Shirt 123,Fashion - Men,Shirts,Urban Thread,73422.88,19979.68,152,90,0.26,15,6830.11,9.87,25.88,High Margin / Low Volume,904,750
+PROD10687,Everline Kids Book 903,Books & Stationery,Kids Books,Everline,72704.05,24044.01,143,84,0.31,10,4741.48,6.99,30.87,High Margin / Low Volume,905,696
+PROD10088,Sprintix Gym Equipment 630,Sports & Fitness,Gym Equipment,Sprintix,72695.6,15452.18,153,90,0.2,28,12582.8,18.3,19.9,High Margin / Low Volume,906,828
+PROD10397,PeakForm Personal Care Device 949,Health & Wellness,Personal Care Devices,PeakForm,72340.7,16816.31,141,82,0.21,20,10278.74,14.18,20.96,High Margin / Low Volume,907,802
+PROD10848,Rugged Co Sports Shoe 731,Footwear,Sports Shoes,Rugged Co,72235.53,14284.83,145,86,0.17,35,16862.01,24.14,16.54,High Margin / Low Volume,908,852
+PROD10215,StyleForge Winter Wear 182,Fashion - Men,Winter Wear,StyleForge,72054.31,14972.46,155,92,0.18,17,7444.1,10.97,18.44,High Margin / Low Volume,909,841
+PROD10142,PureLeaf Supplement 792,Health & Wellness,Supplements,PureLeaf,72015.23,22773.63,128,85,0.3,7,4247.25,5.47,29.65,High Margin / Low Volume,910,719
+PROD10511,Urban Thread Ethnic Wear 997,Fashion - Men,Ethnic Wear,Urban Thread,71949.21,20024.41,160,96,0.27,13,5993.63,8.12,27.13,High Margin / Low Volume,911,748
+PROD10636,Chargix Phone Case 271,Mobiles & Accessories,Phone Cases,Chargix,71851.7,1366.7,148,91,-0.01,12,6035.05,8.11,-0.8,Underperformer,912,1119
+PROD10682,Everline Cookware 155,Home & Kitchen,Cookware,Everline,71032.66,10833.15,161,96,0.14,22,9397.18,13.66,14.06,Underperformer,913,914
+PROD10251,Voltech Smartphone 169,Mobiles & Accessories,Smartphones,Voltech,70661.86,6192.1,163,90,0.05,9,3787.89,5.52,4.52,Underperformer,914,1022
+PROD11101,Voltech Car Electronic 140,Automotive Accessories,Car Electronics,Voltech,70531.09,14480.85,142,89,0.2,24,11237.36,16.9,19.67,High Margin / Low Volume,915,849
+PROD10771,StyleForge Winter Wear 414,Fashion - Women,Winter Wear,StyleForge,70015.37,30829.52,165,94,0.43,28,12113.47,16.97,43.37,High Margin / Low Volume,916,627
+PROD10691,StrideOn Sports Shoe 792,Footwear,Sports Shoes,StrideOn,69522.22,11696.22,145,85,0.15,33,15740.03,22.76,14.86,Underperformer,917,902
+PROD10895,PureLeaf Makeup 503,Beauty & Personal Care,Makeup,PureLeaf,69485.6,33250.4,160,93,0.46,9,3827.99,5.62,46.32,High Margin / Low Volume,918,605
+PROD10262,PeakForm Fitness Health 407,Health & Wellness,Fitness Health,PeakForm,68659.8,18457.48,157,92,0.25,22,9287.74,14.01,24.5,High Margin / Low Volume,919,767
+PROD10583,AutoGear Car Care 740,Automotive Accessories,Car Care,AutoGear,68484.35,16304.27,152,90,0.22,22,9262.94,14.47,22.37,High Margin / Low Volume,920,815
+PROD10562,Everline Non-Fiction 323,Books & Stationery,Non-Fiction,Everline,68464.15,17366.95,154,86,0.23,25,10610.57,16.23,23.18,High Margin / Low Volume,921,790
+PROD10193,PureLeaf Staple 486,Grocery & Gourmet,Staples,PureLeaf,68301.46,8411.94,152,91,0.1,20,8900.39,13.16,9.71,Underperformer,922,966
+PROD10449,LittleJoy Toy 211,Toys & Baby Products,Toys,LittleJoy,68124.56,15864.28,148,91,0.22,33,15126.62,22.3,22.14,High Margin / Low Volume,923,821
+PROD10032,Rugged Co Ethnic Wear 778,Fashion - Men,Ethnic Wear,Rugged Co,67840.89,16236.72,163,103,0.21,34,14700.0,20.86,20.57,High Margin / Low Volume,924,816
+PROD11182,Urban Thread Top 489,Fashion - Women,Tops,Urban Thread,67509.24,20898.74,146,89,0.3,13,5869.13,8.9,29.58,High Margin / Low Volume,925,737
+PROD11012,AutoGear Car Care 907,Automotive Accessories,Car Care,AutoGear,67165.47,8620.83,154,97,0.11,21,9043.85,13.64,10.54,Underperformer,926,958
+PROD10001,Urban Thread Ethnic Wear 165,Fashion - Women,Ethnic Wear,Urban Thread,67091.39,12274.11,152,99,0.16,22,10009.62,14.47,16.12,High Margin / Low Volume,927,888
+PROD10685,Aarohi Ethnic Wear 426,Fashion - Women,Ethnic Wear,Aarohi,66963.46,12309.75,197,109,0.17,26,8247.91,13.2,17.05,High Margin / Low Volume,928,887
+PROD10695,Nimbus Baby Gear 593,Toys & Baby Products,Baby Gear,Nimbus,66810.23,8859.96,157,93,0.11,27,11338.78,17.2,11.24,Underperformer,929,951
+PROD10637,PureLeaf Personal Care Device 434,Health & Wellness,Personal Care Devices,PureLeaf,66379.96,8094.32,172,107,0.1,20,7702.99,11.63,10.09,Underperformer,930,972
+PROD10269,StyleForge Top 954,Fashion - Women,Tops,StyleForge,65591.94,12545.52,147,90,0.17,19,8572.9,12.93,17.06,High Margin / Low Volume,931,881
+PROD10659,KitchenPro Cookware 311,Home & Kitchen,Cookware,KitchenPro,65465.27,10412.81,162,99,0.14,19,8400.82,11.73,14.33,Underperformer,932,920
+PROD10635,GourmetHouse Organic 767,Grocery & Gourmet,Organic,GourmetHouse,64544.4,-1519.74,171,93,-0.04,31,10728.27,18.13,-4.29,Underperformer,933,1175
+PROD10376,HomeCraft Small Appliance 159,Home & Kitchen,Small Appliances,HomeCraft,63925.36,12765.5,146,88,0.19,16,7037.88,10.96,18.59,High Margin / Low Volume,934,876
+PROD10413,Voltech Bike Accessorie 131,Automotive Accessories,Bike Accessories,Voltech,63770.52,6379.81,169,107,0.08,10,3670.39,5.92,8.41,Underperformer,935,1014
+PROD10459,Aarohi Dresse 344,Fashion - Women,Dresses,Aarohi,63732.17,18148.01,138,85,0.28,28,11736.48,20.29,27.94,High Margin / Low Volume,936,773
+PROD11026,GlowLab Haircare 832,Beauty & Personal Care,Haircare,GlowLab,63679.11,21728.71,160,102,0.32,29,11726.52,18.12,31.99,High Margin / Low Volume,937,731
+PROD10485,PagePress Non-Fiction 898,Books & Stationery,Non-Fiction,PagePress,63677.99,9101.73,146,88,0.13,18,8440.48,12.33,12.77,Underperformer,938,944
+PROD10503,LittleJoy Toy 245,Toys & Baby Products,Toys,LittleJoy,63258.41,13961.44,151,85,0.19,25,9836.75,16.56,19.22,High Margin / Low Volume,939,857
+PROD10135,Lumiere Fragrance 127,Beauty & Personal Care,Fragrances,Lumiere,63002.75,28009.57,167,105,0.44,16,5931.98,9.58,44.34,High Margin / Low Volume,940,647
+PROD10712,Urban Thread Winter Wear 492,Fashion - Men,Winter Wear,Urban Thread,62831.57,22549.91,177,98,0.34,25,9028.39,14.12,33.84,High Margin / Low Volume,941,722
+PROD10765,Urban Thread Winter Wear 739,Fashion - Women,Winter Wear,Urban Thread,62581.41,13104.5,161,103,0.19,14,5178.85,8.7,19.45,High Margin / Low Volume,942,870
+PROD10331,PureLeaf Beverage 535,Grocery & Gourmet,Beverages,PureLeaf,62485.98,-703.02,153,89,-0.04,31,12717.25,20.26,-4.25,Underperformer,943,1172
+PROD10365,Comfeet Formal Shoe 406,Footwear,Formal Shoes,Comfeet,62350.19,17327.3,157,98,0.25,28,10997.72,17.83,25.09,High Margin / Low Volume,944,792
+PROD11060,PureLeaf Beverage 603,Grocery & Gourmet,Beverages,PureLeaf,62175.27,6657.87,149,93,0.09,20,7992.8,13.42,9.39,Underperformer,945,1005
+PROD10956,PeakForm Yoga 272,Sports & Fitness,Yoga,PeakForm,61837.13,8590.79,147,99,0.12,18,7501.4,12.24,11.62,Underperformer,946,960
+PROD10097,Aarohi Top 674,Fashion - Women,Tops,Aarohi,61457.43,14648.43,150,93,0.22,33,13433.15,22.0,22.25,High Margin / Low Volume,947,847
+PROD10832,Nimbus Cookware 976,Home & Kitchen,Cookware,Nimbus,61365.59,11575.21,146,85,0.18,20,8517.52,13.7,18.03,High Margin / Low Volume,948,904
+PROD10814,Urban Thread Ethnic Wear 872,Fashion - Women,Ethnic Wear,Urban Thread,61097.27,18480.47,135,84,0.28,28,12376.64,20.74,27.93,High Margin / Low Volume,949,765
+PROD10521,Nimbus Small Appliance 718,Home & Kitchen,Small Appliances,Nimbus,60855.88,8658.08,155,89,0.12,23,8865.59,14.84,12.05,Underperformer,950,956
+PROD10774,Rugged Co Shirt 619,Fashion - Men,Shirts,Rugged Co,60570.81,9012.03,182,113,0.12,29,9233.7,15.93,12.48,Underperformer,951,948
+PROD10468,Pixio Power Bank 946,Mobiles & Accessories,Power Banks,Pixio,60009.25,1110.37,136,89,-0.02,29,12259.58,21.32,-1.85,Underperformer,952,1129
+PROD10927,HomeCraft Cookware 702,Home & Kitchen,Cookware,HomeCraft,59990.28,9523.22,161,98,0.13,20,7511.41,12.42,12.62,Underperformer,953,936
+PROD11075,PeakForm Yoga 359,Sports & Fitness,Yoga,PeakForm,59975.88,16096.33,143,89,0.24,20,8457.89,13.99,23.79,High Margin / Low Volume,954,817
+PROD10625,Sprintix Sandal 922,Footwear,Sandals,Sprintix,59228.49,18928.29,153,96,0.3,36,13790.0,23.53,30.23,High Margin / Low Volume,955,760
+PROD11191,StyleForge Top 863,Fashion - Women,Tops,StyleForge,59127.44,18293.72,162,102,0.29,23,8406.63,14.2,28.92,High Margin / Low Volume,956,770
+PROD10909,GlowLab Skincare 827,Beauty & Personal Care,Skincare,GlowLab,59119.28,24516.58,166,98,0.4,31,10622.94,18.67,40.0,High Margin / Low Volume,957,686
+PROD10069,Meadow Lane Dresse 615,Fashion - Women,Dresses,Meadow Lane,59105.62,19757.38,152,91,0.32,20,7655.65,13.16,32.02,High Margin / Low Volume,958,755
+PROD10580,Meadow Lane Fragrance 810,Beauty & Personal Care,Fragrances,Meadow Lane,58583.35,21445.15,132,76,0.36,24,10246.97,18.18,35.69,High Margin / Low Volume,959,734
+PROD10598,PureLeaf Organic 761,Grocery & Gourmet,Organic,PureLeaf,58423.53,5613.93,192,109,0.07,29,8622.12,15.1,6.8,Underperformer,960,1032
+PROD10225,Everline Fiction 845,Books & Stationery,Fiction,Everline,58400.35,17569.15,159,96,0.28,25,8937.71,15.72,28.45,High Margin / Low Volume,961,783
+PROD10147,PureLeaf Fitness Health 808,Health & Wellness,Fitness Health,PureLeaf,58362.7,14052.28,161,89,0.22,27,9752.48,16.77,21.76,High Margin / Low Volume,962,854
+PROD10920,StrideOn Sports Shoe 364,Footwear,Sports Shoes,StrideOn,58233.7,11511.64,126,73,0.17,27,12649.72,21.43,16.81,High Margin / Low Volume,963,905
+PROD11055,Voltech Car Care 810,Automotive Accessories,Car Care,Voltech,58042.57,5392.9,159,89,0.07,21,7836.78,13.21,7.2,Underperformer,964,1040
+PROD10130,LittleJoy Baby Gear 848,Toys & Baby Products,Baby Gear,LittleJoy,57907.88,14942.72,147,95,0.24,14,4845.36,9.52,24.23,High Margin / Low Volume,965,842
+PROD11064,GlowLab Fitness Health 487,Health & Wellness,Fitness Health,GlowLab,57869.57,12458.45,177,109,0.19,32,10160.73,18.08,19.17,High Margin / Low Volume,966,885
+PROD10947,Everline Decor 625,Home & Kitchen,Decor,Everline,57775.11,15201.42,131,79,0.25,21,8393.07,16.03,24.89,High Margin / Low Volume,967,835
+PROD10174,FarmFresh Snack 729,Grocery & Gourmet,Snacks,FarmFresh,57688.6,1354.68,149,95,-0.01,18,7329.0,12.08,-0.7,Underperformer,968,1120
+PROD10965,FarmFresh Staple 632,Grocery & Gourmet,Staples,FarmFresh,57606.67,1383.19,142,77,-0.01,24,9943.59,16.9,-0.94,Underperformer,969,1118
+PROD10110,StyleForge Winter Wear 825,Fashion - Men,Winter Wear,StyleForge,57448.56,13664.96,133,78,0.21,14,5994.34,10.53,21.39,High Margin / Low Volume,970,861
+PROD10393,Nexafone Phone Case 655,Mobiles & Accessories,Phone Cases,Nexafone,57198.27,5559.31,152,98,0.07,23,9343.7,15.13,6.51,Underperformer,971,1034
+PROD10045,Everline Decor 981,Home & Kitchen,Decor,Everline,57124.14,13509.11,173,106,0.22,20,6241.17,11.56,22.16,High Margin / Low Volume,972,863
+PROD10790,GlowLab Fitness Health 508,Health & Wellness,Fitness Health,GlowLab,57012.93,7432.21,142,90,0.12,17,6428.37,11.97,12.11,Underperformer,973,989
+PROD10868,Kohlwear Winter Wear 315,Fashion - Men,Winter Wear,Kohlwear,56867.51,11296.97,129,76,0.19,20,8452.43,15.5,19.01,High Margin / Low Volume,974,909
+PROD10323,PeakForm Gym Equipment 569,Sports & Fitness,Gym Equipment,PeakForm,56505.17,13822.39,203,110,0.23,39,10878.99,19.21,23.33,High Margin / Low Volume,975,860
+PROD10534,Kohlwear Trouser 642,Fashion - Men,Trousers,Kohlwear,56484.87,12263.23,142,88,0.2,15,6105.04,10.56,19.84,High Margin / Low Volume,976,890
+PROD10000,Sprintix Sports Shoe 672,Footwear,Sports Shoes,Sprintix,56266.67,6685.95,142,91,0.08,33,13351.6,23.24,7.84,Underperformer,977,1004
+PROD11099,InkWell Kids Book 535,Books & Stationery,Kids Books,InkWell,55896.5,7513.22,149,88,0.11,22,8426.34,14.77,11.06,Underperformer,978,983
+PROD11159,GlowLab Fitness Health 179,Health & Wellness,Fitness Health,GlowLab,55856.99,9892.19,140,79,0.15,25,9620.45,17.86,15.13,Underperformer,979,928
+PROD10890,StrideOn Sports Shoe 260,Footwear,Sports Shoes,StrideOn,55793.47,6297.46,129,79,0.1,19,8141.11,14.73,9.5,Underperformer,980,1018
+PROD10667,Voltech Phone Case 976,Mobiles & Accessories,Phone Cases,Voltech,55757.27,7005.97,130,76,0.1,13,5720.35,10.0,10.1,Underperformer,981,995
+PROD10243,Chargix Power Bank 870,Mobiles & Accessories,Power Banks,Chargix,55668.09,3515.87,166,96,0.04,29,9493.92,17.47,3.99,Underperformer,982,1074
+PROD10601,PeakForm Personal Care Device 413,Health & Wellness,Personal Care Devices,PeakForm,55444.16,9717.43,133,73,0.14,20,8271.49,15.04,14.21,Underperformer,983,931
+PROD10540,FarmFresh Organic 786,Grocery & Gourmet,Organic,FarmFresh,55265.47,100.42,159,92,-0.02,26,8387.65,16.35,-2.06,Underperformer,984,1163
+PROD10955,PureLeaf Supplement 568,Health & Wellness,Supplements,PureLeaf,54587.18,14798.68,170,98,0.24,28,9102.08,16.47,24.5,High Margin / Low Volume,985,845
+PROD10937,Rugged Co Yoga 294,Sports & Fitness,Yoga,Rugged Co,54264.18,8292.93,125,77,0.13,15,6259.07,12.0,13.1,Underperformer,986,970
+PROD11173,InkWell Fiction 263,Books & Stationery,Fiction,InkWell,54008.73,16788.27,186,113,0.29,24,6730.33,12.9,29.02,High Margin / Low Volume,987,805
+PROD10767,PureLeaf Snack 803,Grocery & Gourmet,Snacks,PureLeaf,53971.89,6597.15,166,93,0.11,28,9398.82,16.87,10.92,Underperformer,988,1007
+PROD10820,Nexafone Smartphone 491,Mobiles & Accessories,Smartphones,Nexafone,53935.78,4003.48,165,95,0.05,29,9385.07,17.58,5.16,Underperformer,989,1065
+PROD10229,Lumiere Skincare 232,Beauty & Personal Care,Skincare,Lumiere,53734.31,25138.9,167,97,0.45,35,11022.98,20.96,45.24,High Margin / Low Volume,990,678
+PROD10709,HomeCraft Decor 786,Home & Kitchen,Decor,HomeCraft,53659.83,8410.11,141,83,0.14,31,11705.24,21.99,13.52,Underperformer,991,967
+PROD11086,LittleJoy Toy 899,Toys & Baby Products,Toys,LittleJoy,53478.25,7798.11,178,102,0.1,14,3790.05,7.87,10.48,Underperformer,992,976
+PROD10192,Sprintix Casual Shoe 952,Footwear,Casual Shoes,Sprintix,53424.71,14003.51,120,80,0.25,19,8407.69,15.83,25.25,High Margin / Low Volume,993,856
+PROD10205,Chargix Power Bank 260,Mobiles & Accessories,Power Banks,Chargix,53404.71,4297.61,146,85,0.07,17,6451.11,11.64,6.77,Underperformer,994,1059
+PROD10424,Sprintix Casual Shoe 783,Footwear,Casual Shoes,Sprintix,52713.02,7465.02,128,76,0.11,25,10355.95,19.53,10.97,Underperformer,995,987
+PROD10435,LittleJoy Baby Care 703,Toys & Baby Products,Baby Care,LittleJoy,52489.41,12892.93,176,103,0.22,28,8280.7,15.91,21.52,High Margin / Low Volume,996,874
+PROD10567,Lumiere Haircare 125,Beauty & Personal Care,Haircare,Lumiere,52318.5,11877.0,150,87,0.21,24,8734.35,16.0,21.5,High Margin / Low Volume,997,897
+PROD11076,Rugged Co Car Electronic 236,Automotive Accessories,Car Electronics,Rugged Co,52221.19,8565.7,153,102,0.15,20,6702.48,13.07,14.69,Underperformer,998,962
+PROD11149,Lumiere Makeup 107,Beauty & Personal Care,Makeup,Lumiere,51860.08,12589.48,180,107,0.23,24,7224.3,13.33,23.16,High Margin / Low Volume,999,879
+PROD10809,Meadow Lane Skincare 517,Beauty & Personal Care,Skincare,Meadow Lane,51441.72,23056.44,168,103,0.43,24,7367.64,14.29,43.01,High Margin / Low Volume,1000,714
+PROD10628,Everline Office Supplie 252,Books & Stationery,Office Supplies,Everline,51390.71,6293.15,186,109,0.11,25,6986.01,13.44,10.87,Underperformer,1001,1019
+PROD10837,PeakForm Gym Equipment 161,Sports & Fitness,Gym Equipment,PeakForm,51140.18,13454.96,167,95,0.25,28,8544.07,16.77,24.58,High Margin / Low Volume,1002,864
+PROD10697,KitchenPro Storage 238,Home & Kitchen,Storage,KitchenPro,51097.96,11330.6,151,91,0.21,20,7041.77,13.25,20.84,High Margin / Low Volume,1003,908
+PROD10990,Everline Fiction 198,Books & Stationery,Fiction,Everline,50836.79,6487.91,164,92,0.11,18,5611.67,10.98,10.54,Underperformer,1004,1011
+PROD10277,GlowLab Skincare 473,Beauty & Personal Care,Skincare,GlowLab,50826.11,24192.03,148,90,0.47,27,8811.64,18.24,46.63,High Margin / Low Volume,1005,693
+PROD10478,Chargix Phone Case 529,Mobiles & Accessories,Phone Cases,Chargix,50281.71,1870.44,177,104,0.01,20,5359.6,11.3,1.21,Underperformer,1006,1110
+PROD10783,FarmFresh Organic 494,Grocery & Gourmet,Organic,FarmFresh,50199.14,808.58,148,90,-0.01,24,8379.68,16.22,-0.83,Underperformer,1007,1138
+PROD10617,PagePress Kids Book 455,Books & Stationery,Kids Books,PagePress,50151.23,15007.31,171,100,0.29,22,6433.55,12.87,29.1,High Margin / Low Volume,1008,837
+PROD10318,Aarohi Ethnic Wear 486,Fashion - Women,Ethnic Wear,Aarohi,50033.71,16838.86,145,90,0.32,19,6815.67,13.1,32.01,High Margin / Low Volume,1009,801
+PROD10273,PureLeaf Haircare 664,Beauty & Personal Care,Haircare,PureLeaf,49519.16,13120.04,148,87,0.25,12,4050.65,8.11,24.86,High Margin / Low Volume,1010,868
+PROD10041,Everline Decor 619,Home & Kitchen,Decor,Everline,49441.05,10640.55,150,89,0.2,18,6040.06,12.0,19.7,High Margin / Low Volume,1011,917
+PROD11143,FarmFresh Snack 689,Grocery & Gourmet,Snacks,FarmFresh,49373.66,3658.68,163,91,0.04,28,8578.68,17.18,4.3,Underperformer,1012,1073
+PROD10434,Urban Thread Shirt 637,Fashion - Men,Shirts,Urban Thread,49270.3,10656.85,137,85,0.2,20,7328.48,14.6,19.55,High Margin / Low Volume,1013,916
+PROD11082,HomeCraft Small Appliance 276,Home & Kitchen,Small Appliances,HomeCraft,48872.0,11070.29,153,98,0.21,17,5548.36,11.11,21.02,High Margin / Low Volume,1014,911
+PROD10288,Kohlwear Shirt 516,Fashion - Men,Shirts,Kohlwear,48562.8,20121.03,167,96,0.41,28,7924.93,16.77,40.55,High Margin / Low Volume,1015,747
+PROD11122,PagePress Kids Book 418,Books & Stationery,Kids Books,PagePress,48554.53,6416.77,168,100,0.11,25,7301.63,14.88,11.31,Underperformer,1016,1013
+PROD10604,PureLeaf Snack 637,Grocery & Gourmet,Snacks,PureLeaf,48519.99,1891.59,130,83,-0.01,21,8178.1,16.15,-1.24,Underperformer,1017,1109
+PROD10611,InkWell Fiction 636,Books & Stationery,Fiction,InkWell,47996.52,6845.52,129,79,0.11,18,6344.86,13.95,11.33,Underperformer,1018,1001
+PROD10171,Everline Decor 503,Home & Kitchen,Decor,Everline,47824.84,7061.64,146,88,0.13,25,8351.44,17.12,12.99,Underperformer,1019,993
+PROD10206,GlowLab Makeup 561,Beauty & Personal Care,Makeup,GlowLab,47558.2,20840.08,173,104,0.42,20,5805.0,11.56,42.43,High Margin / Low Volume,1020,738
+PROD11176,Urban Thread Winter Wear 281,Fashion - Men,Winter Wear,Urban Thread,47205.24,12082.6,152,98,0.24,30,9034.7,19.74,23.8,High Margin / Low Volume,1021,895
+PROD10207,Rugged Co Gym Equipment 590,Sports & Fitness,Gym Equipment,Rugged Co,47043.7,8988.09,163,92,0.18,21,5750.01,12.88,18.5,High Margin / Low Volume,1022,949
+PROD10433,Nimbus Small Appliance 883,Home & Kitchen,Small Appliances,Nimbus,46835.7,3924.4,145,89,0.04,15,4493.16,10.34,4.49,Underperformer,1023,1068
+PROD10103,Nexafone Phone Case 212,Mobiles & Accessories,Phone Cases,Nexafone,46622.52,-1591.02,139,77,-0.04,18,5978.42,12.95,-4.04,Underperformer,1024,1177
+PROD11110,Rugged Co Car Care 139,Automotive Accessories,Car Care,Rugged Co,46605.58,8817.69,149,87,0.16,12,3445.69,8.05,15.92,High Margin / Low Volume,1025,952
+PROD10335,InkWell Kids Book 663,Books & Stationery,Kids Books,InkWell,46348.78,5392.63,137,79,0.09,24,8207.87,17.52,9.38,Underperformer,1026,1041
+PROD10586,Kohlwear Ethnic Wear 160,Fashion - Men,Ethnic Wear,Kohlwear,46342.15,18085.99,148,96,0.37,17,5452.09,11.49,37.36,High Margin / Low Volume,1027,775
+PROD10056,PeakForm Supplement 590,Health & Wellness,Supplements,PeakForm,46303.39,8509.83,146,83,0.17,17,5748.31,11.64,16.67,High Margin / Low Volume,1028,965
+PROD11125,Voltech Bike Accessorie 393,Automotive Accessories,Bike Accessories,Voltech,46291.24,10302.94,135,77,0.2,16,5682.53,11.85,20.12,High Margin / Low Volume,1029,922
+PROD10242,Rugged Co Car Electronic 193,Automotive Accessories,Car Electronics,Rugged Co,46276.06,5650.06,183,112,0.1,23,6001.25,12.57,10.32,Underperformer,1030,1031
+PROD10460,Everline Cookware 475,Home & Kitchen,Cookware,Everline,46189.75,8334.79,143,84,0.16,16,5440.45,11.19,16.36,High Margin / Low Volume,1031,969
+PROD11089,InkWell Fiction 521,Books & Stationery,Fiction,InkWell,46179.85,3944.56,171,107,0.06,24,6197.11,14.04,6.28,Underperformer,1032,1066
+PROD10217,GlowLab Haircare 238,Beauty & Personal Care,Haircare,GlowLab,46054.67,17554.65,173,102,0.36,22,5417.57,12.72,35.81,High Margin / Low Volume,1033,784
+PROD10384,Aarohi Ethnic Wear 687,Fashion - Women,Ethnic Wear,Aarohi,45816.84,14688.6,143,89,0.31,16,4639.27,11.19,30.51,High Margin / Low Volume,1034,846
+PROD10023,Aarohi Ethnic Wear 627,Fashion - Women,Ethnic Wear,Aarohi,45814.27,15401.63,134,86,0.31,6,2215.63,4.48,31.39,High Margin / Low Volume,1035,830
+PROD10404,GlowLab Fragrance 222,Beauty & Personal Care,Fragrances,GlowLab,45782.38,12588.62,152,80,0.27,18,5578.69,11.84,26.75,High Margin / Low Volume,1036,880
+PROD10184,Meadow Lane Dresse 579,Fashion - Women,Dresses,Meadow Lane,45675.01,15822.33,143,89,0.34,17,5086.12,11.89,33.86,High Margin / Low Volume,1037,822
+PROD10535,PagePress Kids Book 980,Books & Stationery,Kids Books,PagePress,45355.74,9620.16,162,99,0.2,18,4897.14,11.11,19.71,High Margin / Low Volume,1038,932
+PROD11091,Urban Thread Trouser 564,Fashion - Men,Trousers,Urban Thread,44652.24,10000.98,126,79,0.21,9,3296.94,7.14,20.85,High Margin / Low Volume,1039,926
+PROD10063,PagePress Office Supplie 452,Books & Stationery,Office Supplies,PagePress,44625.65,12441.74,171,106,0.27,26,6553.75,15.2,26.61,High Margin / Low Volume,1040,886
+PROD10448,Everline Kids Book 265,Books & Stationery,Kids Books,Everline,44092.95,7823.11,136,84,0.15,12,3776.53,8.82,15.3,High Margin / Low Volume,1041,975
+PROD10122,Lumiere Makeup 233,Beauty & Personal Care,Makeup,Lumiere,43362.22,18160.42,135,77,0.41,8,2633.2,5.93,40.77,High Margin / Low Volume,1042,772
+PROD10504,GlowLab Makeup 885,Beauty & Personal Care,Makeup,GlowLab,42800.47,17904.47,160,99,0.4,15,4276.44,9.38,40.33,High Margin / Low Volume,1043,779
+PROD10846,Nimbus Baby Care 589,Toys & Baby Products,Baby Care,Nimbus,42664.73,12517.48,161,90,0.28,29,7820.29,18.01,28.22,High Margin / Low Volume,1044,882
+PROD10209,Nimbus Baby Gear 435,Toys & Baby Products,Baby Gear,Nimbus,42319.09,3939.19,169,96,0.07,20,4801.31,11.83,6.8,Underperformer,1045,1067
+PROD11107,StyleForge Ethnic Wear 525,Fashion - Men,Ethnic Wear,StyleForge,42286.77,13953.13,151,92,0.32,15,4410.98,9.93,31.54,High Margin / Low Volume,1046,858
+PROD10320,InkWell Fiction 229,Books & Stationery,Fiction,InkWell,42239.69,8215.94,125,77,0.17,18,6118.11,14.4,16.89,High Margin / Low Volume,1047,971
+PROD10948,TinyTots Toy 579,Toys & Baby Products,Toys,TinyTots,42013.91,10313.21,177,105,0.21,17,3675.63,9.6,21.46,High Margin / Low Volume,1048,921
+PROD10530,StyleForge Dresse 717,Fashion - Women,Dresses,StyleForge,41951.08,16546.48,130,84,0.38,14,4733.53,10.77,38.27,High Margin / Low Volume,1049,810
+PROD10338,Nexafone Smartphone 113,Mobiles & Accessories,Smartphones,Nexafone,41283.04,-426.18,151,85,-0.03,29,8166.0,19.21,-2.56,Underperformer,1050,1171
+PROD10720,AutoGear Car Electronic 375,Automotive Accessories,Car Electronics,AutoGear,41267.22,8921.22,150,98,0.2,20,5785.4,13.33,20.06,High Margin / Low Volume,1051,950
+PROD10721,AutoGear Car Electronic 449,Automotive Accessories,Car Electronics,AutoGear,41246.55,8652.0,145,91,0.2,21,6101.49,14.48,19.83,High Margin / Low Volume,1052,957
+PROD10661,Everline Kids Book 378,Books & Stationery,Kids Books,Everline,40779.9,8348.52,142,85,0.19,16,4874.45,11.27,19.15,High Margin / Low Volume,1053,968
+PROD10560,Rugged Co Trouser 640,Fashion - Men,Trousers,Rugged Co,40690.89,16807.8,147,90,0.4,22,6174.94,14.97,40.12,High Margin / Low Volume,1054,803
+PROD10804,GlowLab Skincare 405,Beauty & Personal Care,Skincare,GlowLab,40146.8,11188.64,168,106,0.26,20,4998.61,11.9,26.17,High Margin / Low Volume,1055,910
+PROD10558,StyleForge Winter Wear 509,Fashion - Women,Winter Wear,StyleForge,40102.74,12498.6,138,90,0.29,29,8825.04,21.01,29.2,High Margin / Low Volume,1056,883
+PROD10445,Pixio Charger 468,Mobiles & Accessories,Chargers,Pixio,40027.77,3377.73,147,87,0.06,20,5260.59,13.61,5.98,Underperformer,1057,1079
+PROD10436,HomeCraft Storage 220,Home & Kitchen,Storage,HomeCraft,39709.99,9902.18,163,93,0.23,21,5339.51,12.88,22.51,High Margin / Low Volume,1058,927
+PROD10247,PureLeaf Beverage 781,Grocery & Gourmet,Beverages,PureLeaf,39456.0,1820.48,166,99,0.01,26,5865.06,15.66,1.46,Underperformer,1059,1112
+PROD10187,GlowLab Haircare 680,Beauty & Personal Care,Haircare,GlowLab,39448.02,9113.62,160,89,0.21,19,4355.05,11.88,20.74,High Margin / Low Volume,1060,943
+PROD10276,Nexafone Power Bank 814,Mobiles & Accessories,Power Banks,Nexafone,38893.46,-1553.5,127,79,-0.07,23,6776.95,18.11,-7.36,Underperformer,1061,1176
+PROD11062,AutoGear Car Care 632,Automotive Accessories,Car Care,AutoGear,38750.38,5437.78,155,88,0.11,11,2617.89,7.1,11.09,Underperformer,1062,1037
+PROD10334,PureLeaf Staple 202,Grocery & Gourmet,Staples,PureLeaf,38404.91,-333.33,136,83,-0.03,21,5391.13,15.44,-3.16,Underperformer,1063,1170
+PROD10931,GourmetHouse Snack 702,Grocery & Gourmet,Snacks,GourmetHouse,38332.11,670.31,187,99,0.0,27,5204.3,14.44,0.36,Underperformer,1064,1147
+PROD10431,Rugged Co Bike Accessorie 660,Automotive Accessories,Bike Accessories,Rugged Co,38174.26,2836.6,138,86,0.06,19,5319.67,13.77,5.5,Underperformer,1065,1090
+PROD10286,PureLeaf Skincare 585,Beauty & Personal Care,Skincare,PureLeaf,37947.94,16597.73,161,101,0.43,28,6440.04,17.39,43.08,High Margin / Low Volume,1066,808
+PROD10572,PeakForm Supplement 272,Health & Wellness,Supplements,PeakForm,37939.76,10757.17,167,98,0.27,26,6360.06,15.57,26.65,High Margin / Low Volume,1067,915
+PROD10764,Kohlwear Winter Wear 146,Fashion - Men,Winter Wear,Kohlwear,37498.4,7607.24,117,72,0.18,11,3367.3,9.4,17.59,High Margin / Low Volume,1068,980
+PROD10973,GlowLab Personal Care Device 327,Health & Wellness,Personal Care Devices,GlowLab,37497.6,9424.16,158,97,0.23,26,6042.3,16.46,23.23,High Margin / Low Volume,1069,938
+PROD10658,GlowLab Fitness Health 385,Health & Wellness,Fitness Health,GlowLab,37272.45,6886.57,148,89,0.17,26,6743.02,17.57,17.21,High Margin / Low Volume,1070,999
+PROD10652,PagePress Office Supplie 408,Books & Stationery,Office Supplies,PagePress,37244.19,6232.81,142,82,0.16,15,3834.0,10.56,15.65,High Margin / Low Volume,1071,1020
+PROD10052,Lumiere Haircare 316,Beauty & Personal Care,Haircare,Lumiere,37174.18,13015.16,131,80,0.33,17,4971.16,12.98,33.25,High Margin / Low Volume,1072,872
+PROD10017,Nimbus Small Appliance 795,Home & Kitchen,Small Appliances,Nimbus,37155.58,4142.53,161,103,0.09,23,5185.73,14.29,8.57,Underperformer,1073,1061
+PROD10916,TinyTots Toy 326,Toys & Baby Products,Toys,TinyTots,36815.7,5360.64,147,90,0.12,25,6093.3,17.01,11.55,Underperformer,1074,1043
+PROD10980,LittleJoy Baby Care 176,Toys & Baby Products,Baby Care,LittleJoy,36575.83,9275.99,124,81,0.23,18,5084.02,14.52,23.36,High Margin / Low Volume,1075,939
+PROD10167,TinyTots Toy 846,Toys & Baby Products,Toys,TinyTots,36264.22,6211.34,142,88,0.16,15,3993.55,10.56,15.72,High Margin / Low Volume,1076,1021
+PROD10905,KitchenPro Storage 810,Home & Kitchen,Storage,KitchenPro,36045.44,3410.54,158,92,0.07,22,5120.98,13.92,6.71,Underperformer,1077,1077
+PROD10005,PeakForm Personal Care Device 929,Health & Wellness,Personal Care Devices,PeakForm,36002.54,8581.74,164,91,0.22,21,4195.86,12.8,21.74,High Margin / Low Volume,1078,961
+PROD11156,Lumiere Makeup 615,Beauty & Personal Care,Makeup,Lumiere,35977.67,11792.96,153,87,0.3,18,4536.73,11.76,30.4,High Margin / Low Volume,1079,900
+PROD10660,FarmFresh Organic 526,Grocery & Gourmet,Organic,FarmFresh,35192.69,2280.77,162,99,0.04,17,3836.29,10.49,4.32,Underperformer,1080,1103
+PROD10829,GourmetHouse Staple 228,Grocery & Gourmet,Staples,GourmetHouse,34239.02,1388.93,147,91,0.03,17,3865.31,11.56,3.22,Underperformer,1081,1117
+PROD11043,InkWell Fiction 920,Books & Stationery,Fiction,InkWell,33861.73,9064.13,139,91,0.26,19,4702.79,13.67,25.72,High Margin / Low Volume,1082,945
+PROD10589,FarmFresh Snack 968,Grocery & Gourmet,Snacks,FarmFresh,33726.75,4095.15,120,72,0.11,18,5042.04,15.0,11.28,Underperformer,1083,1063
+PROD10506,Lumiere Skincare 162,Beauty & Personal Care,Skincare,Lumiere,33716.11,10839.64,157,103,0.31,18,3930.27,11.46,30.88,High Margin / Low Volume,1084,913
+PROD10341,AutoGear Car Electronic 477,Automotive Accessories,Car Electronics,AutoGear,33001.18,7547.08,155,90,0.21,25,5472.27,16.13,20.78,High Margin / Low Volume,1085,982
+PROD10219,GlowLab Personal Care Device 839,Health & Wellness,Personal Care Devices,GlowLab,32550.28,5710.06,121,78,0.15,22,5975.17,18.18,15.42,High Margin / Low Volume,1086,1029
+PROD10064,InkWell Fiction 652,Books & Stationery,Fiction,InkWell,32458.95,9536.9,113,69,0.29,7,1862.78,6.19,28.7,High Margin / Low Volume,1087,935
+PROD10419,PureLeaf Snack 112,Grocery & Gourmet,Snacks,PureLeaf,32223.23,3816.11,168,99,0.1,19,3558.14,11.31,10.09,Underperformer,1088,1071
+PROD10722,PagePress Fiction 706,Books & Stationery,Fiction,PagePress,31462.98,7496.58,160,99,0.22,23,4397.88,14.37,22.38,High Margin / Low Volume,1089,984
+PROD10700,PureLeaf Skincare 791,Beauty & Personal Care,Skincare,PureLeaf,31359.01,8056.25,164,95,0.24,30,5623.02,18.29,23.83,High Margin / Low Volume,1090,973
+PROD10969,LittleJoy Baby Care 155,Toys & Baby Products,Baby Care,LittleJoy,31118.69,5470.73,164,92,0.16,19,3534.35,11.59,16.29,High Margin / Low Volume,1091,1036
+PROD10117,InkWell Office Supplie 164,Books & Stationery,Office Supplies,InkWell,30788.37,4597.09,179,105,0.13,34,6103.85,18.99,12.8,Underperformer,1092,1056
+PROD10944,InkWell Office Supplie 705,Books & Stationery,Office Supplies,InkWell,29922.91,7461.61,141,85,0.23,21,4587.29,14.89,22.69,High Margin / Low Volume,1093,988
+PROD10798,Lumiere Makeup 670,Beauty & Personal Care,Makeup,Lumiere,29768.91,7027.02,141,81,0.21,13,2701.11,9.22,21.21,High Margin / Low Volume,1094,994
+PROD10271,PureLeaf Organic 802,Grocery & Gourmet,Organic,PureLeaf,29361.4,3855.08,148,90,0.12,22,4346.91,14.86,12.19,Underperformer,1095,1070
+PROD10420,Nimbus Toy 185,Toys & Baby Products,Toys,Nimbus,29168.53,6902.93,160,88,0.23,26,4579.21,16.25,23.38,High Margin / Low Volume,1096,997
+PROD11171,HomeCraft Decor 411,Home & Kitchen,Decor,HomeCraft,28743.8,4117.21,151,93,0.12,16,3158.3,10.6,12.49,Underperformer,1097,1062
+PROD10415,Nimbus Toy 881,Toys & Baby Products,Toys,Nimbus,28489.88,8728.25,139,90,0.29,33,7076.82,23.74,29.06,High Margin / Low Volume,1098,954
+PROD11047,Lumiere Haircare 978,Beauty & Personal Care,Haircare,Lumiere,28229.61,6817.88,137,81,0.22,23,4933.56,16.79,21.97,High Margin / Low Volume,1099,1003
+PROD10191,PureLeaf Staple 872,Grocery & Gourmet,Staples,PureLeaf,28203.77,859.53,154,94,0.01,18,3301.37,11.69,1.01,Underperformer,1100,1137
+PROD10627,PureLeaf Fitness Health 115,Health & Wellness,Fitness Health,PureLeaf,28037.91,8051.16,141,85,0.27,27,5374.32,19.15,27.37,High Margin / Low Volume,1101,974
+PROD10043,Lumiere Makeup 614,Beauty & Personal Care,Makeup,Lumiere,27998.87,12212.0,121,74,0.43,17,4151.25,14.05,43.22,High Margin / Low Volume,1102,891
+PROD10805,InkWell Office Supplie 342,Books & Stationery,Office Supplies,InkWell,27304.61,5904.91,133,86,0.2,15,2906.79,11.28,19.96,High Margin / Low Volume,1103,1025
+PROD11090,PureLeaf Fragrance 665,Beauty & Personal Care,Fragrances,PureLeaf,26806.21,13051.46,185,110,0.47,29,4206.11,15.68,47.49,High Margin / Low Volume,1104,871
+PROD10971,PureLeaf Fragrance 425,Beauty & Personal Care,Fragrances,PureLeaf,26731.57,7239.76,123,80,0.25,18,4247.57,14.63,25.32,High Margin / Low Volume,1105,991
+PROD10845,TinyTots Toy 886,Toys & Baby Products,Toys,TinyTots,26512.1,7754.9,140,84,0.27,20,3828.61,14.29,27.37,High Margin / Low Volume,1106,978
+PROD10888,PeakForm Fitness Health 669,Health & Wellness,Fitness Health,PeakForm,26462.97,2639.17,143,86,0.08,14,2764.31,9.79,8.13,Underperformer,1107,1092
+PROD10878,Meadow Lane Fragrance 704,Beauty & Personal Care,Fragrances,Meadow Lane,26340.93,11480.77,124,75,0.43,17,3509.9,13.71,42.78,High Margin / Low Volume,1108,906
+PROD10991,FarmFresh Organic 740,Grocery & Gourmet,Organic,FarmFresh,26297.21,2531.44,167,94,0.07,24,3794.11,14.37,7.17,Underperformer,1109,1094
+PROD10556,FarmFresh Staple 996,Grocery & Gourmet,Staples,FarmFresh,26219.47,1187.77,135,80,0.03,20,3757.19,14.81,2.93,Underperformer,1110,1125
+PROD11011,PagePress Fiction 385,Books & Stationery,Fiction,PagePress,26164.83,4607.49,162,91,0.15,19,3194.8,11.73,15.21,High Margin / Low Volume,1111,1054
+PROD11093,TinyTots Toy 369,Toys & Baby Products,Toys,TinyTots,25999.8,3100.94,139,85,0.1,7,1140.88,5.04,9.86,Underperformer,1112,1087
+PROD10811,PureLeaf Personal Care Device 718,Health & Wellness,Personal Care Devices,PureLeaf,25664.63,7134.01,137,88,0.25,15,2691.93,10.95,24.52,High Margin / Low Volume,1113,992
+PROD10328,GourmetHouse Beverage 949,Grocery & Gourmet,Beverages,GourmetHouse,25076.46,490.7,148,87,0.01,11,1857.78,7.43,0.54,Underperformer,1114,1151
+PROD10649,HomeCraft Cookware 686,Home & Kitchen,Cookware,HomeCraft,24986.73,5674.89,144,90,0.21,20,3749.42,13.89,20.9,High Margin / Low Volume,1115,1030
+PROD10309,PureLeaf Skincare 556,Beauty & Personal Care,Skincare,PureLeaf,24814.89,6496.89,129,83,0.26,14,2777.86,10.85,25.52,High Margin / Low Volume,1116,1010
+PROD10546,Nimbus Baby Care 429,Toys & Baby Products,Baby Care,Nimbus,24615.43,5512.67,122,79,0.21,16,3241.12,13.11,21.08,High Margin / Low Volume,1117,1035
+PROD10070,FarmFresh Snack 912,Grocery & Gourmet,Snacks,FarmFresh,24385.73,1178.56,133,81,0.04,19,3360.86,14.29,4.38,Underperformer,1118,1126
+PROD11174,PureLeaf Snack 957,Grocery & Gourmet,Snacks,PureLeaf,24353.07,1262.76,173,98,0.03,17,2372.29,9.83,2.89,Underperformer,1119,1124
+PROD10644,PureLeaf Snack 468,Grocery & Gourmet,Snacks,PureLeaf,23938.43,735.45,167,106,0.02,22,3136.64,13.17,1.67,Underperformer,1120,1144
+PROD10368,PureLeaf Supplement 971,Health & Wellness,Supplements,PureLeaf,23284.5,3388.38,153,100,0.13,18,2780.36,11.76,12.85,Underperformer,1121,1078
+PROD10523,Rugged Co Car Care 222,Automotive Accessories,Car Care,Rugged Co,23020.24,2766.44,115,77,0.1,17,3409.59,14.78,10.21,Underperformer,1122,1091
+PROD10499,PeakForm Personal Care Device 993,Health & Wellness,Personal Care Devices,PeakForm,23016.46,7787.66,160,97,0.32,15,2191.94,9.38,32.25,High Margin / Low Volume,1123,977
+PROD10355,GlowLab Fitness Health 207,Health & Wellness,Fitness Health,GlowLab,22777.01,5240.89,161,93,0.21,18,2542.84,11.18,21.04,High Margin / Low Volume,1124,1046
+PROD10871,Everline Non-Fiction 368,Books & Stationery,Non-Fiction,Everline,22620.9,6154.74,138,80,0.25,33,5328.54,23.91,25.05,High Margin / Low Volume,1125,1023
+PROD10090,PagePress Kids Book 547,Books & Stationery,Kids Books,PagePress,22515.46,6511.6,138,82,0.26,18,2879.91,13.04,26.37,High Margin / Low Volume,1126,1009
+PROD10873,PureLeaf Beverage 682,Grocery & Gourmet,Beverages,PureLeaf,22329.36,466.02,138,84,0.02,27,4435.61,19.57,1.72,Underperformer,1127,1152
+PROD10648,PagePress Fiction 916,Books & Stationery,Fiction,PagePress,22309.93,5343.26,163,94,0.22,29,3872.75,17.79,21.51,High Margin / Low Volume,1128,1044
+PROD11020,PureLeaf Staple 888,Grocery & Gourmet,Staples,PureLeaf,21807.95,2328.17,186,99,0.08,20,2472.26,10.75,7.51,Underperformer,1129,1101
+PROD10967,InkWell Fiction 347,Books & Stationery,Fiction,InkWell,21781.75,3483.03,148,80,0.14,30,4313.01,20.27,13.73,Underperformer,1130,1076
+PROD10408,PureLeaf Skincare 721,Beauty & Personal Care,Skincare,PureLeaf,21582.42,9802.61,133,83,0.44,14,2334.25,10.53,44.08,High Margin / Low Volume,1131,930
+PROD10417,PureLeaf Skincare 778,Beauty & Personal Care,Skincare,PureLeaf,21538.65,6934.5,167,103,0.3,29,3837.85,17.37,29.64,High Margin / Low Volume,1132,996
+PROD10196,GlowLab Fragrance 843,Beauty & Personal Care,Fragrances,GlowLab,21510.71,5725.11,160,101,0.26,25,3162.98,15.62,25.62,High Margin / Low Volume,1133,1028
+PROD10066,PureLeaf Beverage 909,Grocery & Gourmet,Beverages,PureLeaf,21498.8,1857.75,143,94,0.05,20,2782.56,13.99,5.2,Underperformer,1134,1111
+PROD10935,InkWell Office Supplie 361,Books & Stationery,Office Supplies,InkWell,21321.99,4704.44,151,90,0.2,21,3181.85,13.91,19.85,High Margin / Low Volume,1135,1051
+PROD10383,FarmFresh Beverage 701,Grocery & Gourmet,Beverages,FarmFresh,21191.62,2518.12,211,115,0.09,27,2704.81,12.8,9.35,Underperformer,1136,1095
+PROD10119,PeakForm Personal Care Device 787,Health & Wellness,Personal Care Devices,PeakForm,20936.54,4199.82,133,80,0.18,18,2804.42,13.53,17.51,High Margin / Low Volume,1137,1060
+PROD10362,PureLeaf Fitness Health 417,Health & Wellness,Fitness Health,PureLeaf,20904.7,6855.9,136,75,0.32,31,4579.58,22.79,31.9,High Margin / Low Volume,1138,1000
+PROD10733,Everline Non-Fiction 744,Books & Stationery,Non-Fiction,Everline,20655.94,4616.72,151,94,0.21,14,2021.74,9.27,21.23,High Margin / Low Volume,1139,1053
+PROD10198,PagePress Office Supplie 593,Books & Stationery,Office Supplies,PagePress,20632.01,4833.09,142,79,0.22,21,3213.15,14.79,22.13,High Margin / Low Volume,1140,1049
+PROD10326,PureLeaf Makeup 265,Beauty & Personal Care,Makeup,PureLeaf,20294.27,5801.52,145,93,0.27,35,4883.14,24.14,27.4,High Margin / Low Volume,1141,1027
+PROD10776,PureLeaf Personal Care Device 661,Health & Wellness,Personal Care Devices,PureLeaf,20262.32,6078.0,148,93,0.28,25,3213.64,16.89,28.46,High Margin / Low Volume,1142,1024
+PROD10545,PureLeaf Snack 163,Grocery & Gourmet,Snacks,PureLeaf,20206.5,1926.0,150,95,0.07,21,2944.84,14.0,6.72,Underperformer,1143,1107
+PROD10080,GourmetHouse Beverage 171,Grocery & Gourmet,Beverages,GourmetHouse,20107.66,1630.6,174,106,0.05,32,3640.08,18.39,5.14,Underperformer,1144,1115
+PROD10541,InkWell Kids Book 400,Books & Stationery,Kids Books,InkWell,19935.66,5825.26,160,96,0.27,26,3297.4,16.25,27.08,High Margin / Low Volume,1145,1026
+PROD10963,PureLeaf Organic 920,Grocery & Gourmet,Organic,PureLeaf,19675.92,2384.4,144,95,0.1,20,2732.21,13.89,9.72,Underperformer,1146,1099
+PROD10475,PureLeaf Staple 791,Grocery & Gourmet,Staples,PureLeaf,19439.62,2395.57,185,111,0.1,27,2767.82,14.59,9.75,Underperformer,1147,1098
+PROD10025,Meadow Lane Makeup 937,Beauty & Personal Care,Makeup,Meadow Lane,19033.88,9038.93,171,92,0.45,24,2602.92,14.04,45.34,High Margin / Low Volume,1148,946
+PROD10914,PagePress Kids Book 645,Books & Stationery,Kids Books,PagePress,18459.05,2858.21,174,102,0.13,28,2921.11,16.09,13.18,Underperformer,1149,1089
+PROD11045,Lumiere Haircare 946,Beauty & Personal Care,Haircare,Lumiere,18426.04,7471.36,172,102,0.39,31,3370.85,18.02,38.68,High Margin / Low Volume,1150,986
+PROD11065,GourmetHouse Beverage 634,Grocery & Gourmet,Beverages,GourmetHouse,18370.13,888.58,127,79,0.03,12,1890.02,9.45,3.48,Underperformer,1151,1133
+PROD10507,InkWell Office Supplie 967,Books & Stationery,Office Supplies,InkWell,18356.56,3915.61,171,104,0.2,23,2431.36,13.45,19.51,High Margin / Low Volume,1152,1069
+PROD10461,FarmFresh Beverage 751,Grocery & Gourmet,Beverages,FarmFresh,18244.14,623.74,140,85,0.02,28,3401.54,20.0,1.66,Underperformer,1153,1149
+PROD10600,Everline Non-Fiction 794,Books & Stationery,Non-Fiction,Everline,18008.27,4727.87,126,75,0.24,25,3622.56,19.84,24.49,High Margin / Low Volume,1154,1050
+PROD11000,Everline Fiction 446,Books & Stationery,Fiction,Everline,17744.65,2256.93,134,87,0.12,14,1941.66,10.45,11.59,Underperformer,1155,1104
+PROD10775,GourmetHouse Snack 558,Grocery & Gourmet,Snacks,GourmetHouse,17495.35,2418.23,128,85,0.11,13,1577.98,10.16,11.2,Underperformer,1156,1097
+PROD10692,PagePress Fiction 955,Books & Stationery,Fiction,PagePress,17450.53,2491.84,141,86,0.11,17,2173.78,12.06,11.26,Underperformer,1157,1096
+PROD10734,InkWell Office Supplie 657,Books & Stationery,Office Supplies,InkWell,17439.66,3277.18,179,110,0.17,34,3210.52,18.99,16.61,High Margin / Low Volume,1158,1081
+PROD10425,Lumiere Makeup 449,Beauty & Personal Care,Makeup,Lumiere,17416.48,7586.24,134,79,0.42,19,2489.03,14.18,41.96,High Margin / Low Volume,1159,981
+PROD10446,Everline Office Supplie 574,Books & Stationery,Office Supplies,Everline,17115.45,4439.04,183,99,0.24,16,1577.69,8.74,24.05,High Margin / Low Volume,1160,1057
+PROD10203,PureLeaf Fragrance 614,Beauty & Personal Care,Fragrances,PureLeaf,16255.69,5412.67,177,104,0.32,25,2257.61,14.12,31.82,High Margin / Low Volume,1161,1039
+PROD10551,InkWell Fiction 787,Books & Stationery,Fiction,InkWell,16245.6,2631.2,160,89,0.15,21,1948.28,13.12,15.09,Underperformer,1162,1093
+PROD10181,GlowLab Skincare 924,Beauty & Personal Care,Skincare,GlowLab,15850.69,6897.48,161,96,0.43,35,3591.46,21.74,42.54,High Margin / Low Volume,1163,998
+PROD10942,Lumiere Skincare 698,Beauty & Personal Care,Skincare,Lumiere,15597.47,6652.42,145,85,0.41,25,2580.28,17.24,40.78,High Margin / Low Volume,1164,1006
+PROD11081,GourmetHouse Beverage 127,Grocery & Gourmet,Beverages,GourmetHouse,15558.24,870.64,146,92,0.05,19,2187.73,13.01,4.97,Underperformer,1165,1135
+PROD10943,PagePress Fiction 743,Books & Stationery,Fiction,PagePress,15501.39,1734.28,161,89,0.1,24,2319.79,14.91,9.71,Underperformer,1166,1113
+PROD10027,Everline Kids Book 718,Books & Stationery,Kids Books,Everline,15476.86,3199.71,145,91,0.19,22,2386.94,15.17,18.7,High Margin / Low Volume,1167,1084
+PROD10976,FarmFresh Beverage 658,Grocery & Gourmet,Beverages,FarmFresh,15257.99,876.83,164,99,0.03,23,2055.32,14.02,3.11,Underperformer,1168,1134
+PROD10932,PureLeaf Fragrance 313,Beauty & Personal Care,Fragrances,PureLeaf,14665.42,5368.14,146,83,0.36,13,1331.62,8.9,35.57,High Margin / Low Volume,1169,1042
+PROD11080,GlowLab Haircare 419,Beauty & Personal Care,Haircare,GlowLab,14601.65,3702.0,145,88,0.24,21,2209.27,14.48,23.78,High Margin / Low Volume,1170,1072
+PROD10410,Everline Non-Fiction 875,Books & Stationery,Non-Fiction,Everline,14127.89,4045.39,125,81,0.27,16,1652.32,12.8,26.79,High Margin / Low Volume,1171,1064
+PROD10795,FarmFresh Snack 528,Grocery & Gourmet,Snacks,FarmFresh,14082.58,207.52,183,107,-0.01,11,860.44,6.01,-0.87,Underperformer,1172,1160
+PROD10799,Lumiere Fragrance 338,Beauty & Personal Care,Fragrances,Lumiere,13954.79,5275.09,146,87,0.37,28,2631.11,19.18,36.61,High Margin / Low Volume,1173,1045
+PROD10481,FarmFresh Organic 266,Grocery & Gourmet,Organic,FarmFresh,13732.62,1088.87,175,96,0.04,37,2967.04,21.14,4.14,Underperformer,1174,1130
+PROD10258,PagePress Office Supplie 529,Books & Stationery,Office Supplies,PagePress,13472.74,1341.18,148,88,0.07,14,1353.09,9.46,7.11,Underperformer,1175,1121
+PROD10786,GourmetHouse Staple 345,Grocery & Gourmet,Staples,GourmetHouse,13388.02,-41.74,122,77,-0.04,15,1646.36,12.3,-4.06,Underperformer,1176,1169
+PROD10910,GourmetHouse Organic 573,Grocery & Gourmet,Organic,GourmetHouse,13153.38,329.24,139,83,-0.0,22,1894.73,15.83,-0.36,Underperformer,1177,1156
+PROD11187,PureLeaf Organic 405,Grocery & Gourmet,Organic,PureLeaf,12962.86,31.72,127,84,-0.0,18,1810.4,14.17,-0.49,Underperformer,1178,1166
+PROD10561,PureLeaf Staple 273,Grocery & Gourmet,Staples,PureLeaf,12926.35,1111.15,120,75,0.06,14,1537.88,11.67,6.26,Underperformer,1179,1128
+PROD10354,GourmetHouse Organic 607,Grocery & Gourmet,Organic,GourmetHouse,12632.46,632.34,132,83,0.03,12,1061.78,9.09,2.56,Underperformer,1180,1148
+PROD10613,Lumiere Fragrance 175,Beauty & Personal Care,Fragrances,Lumiere,12583.88,4321.71,131,84,0.32,18,1688.21,13.74,31.84,High Margin / Low Volume,1181,1058
+PROD10822,Everline Kids Book 606,Books & Stationery,Kids Books,Everline,12483.63,2319.34,131,71,0.17,28,2722.48,21.37,16.66,High Margin / Low Volume,1182,1102
+PROD10239,InkWell Office Supplie 246,Books & Stationery,Office Supplies,InkWell,12269.57,1399.64,127,72,0.1,19,1719.98,14.96,10.28,Underperformer,1183,1116
+PROD10398,PagePress Kids Book 455,Books & Stationery,Kids Books,PagePress,12180.34,3213.69,137,79,0.24,15,1467.19,10.95,24.5,High Margin / Low Volume,1184,1083
+PROD10463,FarmFresh Beverage 401,Grocery & Gourmet,Beverages,FarmFresh,11883.91,972.07,179,111,0.06,28,1854.73,15.64,5.95,Underperformer,1185,1131
+PROD10204,PureLeaf Beverage 936,Grocery & Gourmet,Beverages,PureLeaf,10731.22,-29.53,175,104,-0.04,21,1295.88,12.0,-4.37,Underperformer,1186,1168
+PROD10472,GourmetHouse Snack 676,Grocery & Gourmet,Snacks,GourmetHouse,10730.35,807.85,150,91,0.05,30,2159.44,20.0,5.08,Underperformer,1187,1139
+PROD11119,FarmFresh Beverage 402,Grocery & Gourmet,Beverages,FarmFresh,10586.52,355.64,176,102,0.0,13,760.98,7.39,0.06,Underperformer,1188,1155
+PROD10954,FarmFresh Organic 328,Grocery & Gourmet,Organic,FarmFresh,10488.72,1282.24,157,92,0.11,23,1535.74,14.65,11.03,Underperformer,1189,1122
+PROD10797,FarmFresh Snack 369,Grocery & Gourmet,Snacks,FarmFresh,9735.72,413.82,161,91,0.01,23,1448.09,14.29,1.3,Underperformer,1190,1154
+PROD11023,FarmFresh Snack 834,Grocery & Gourmet,Snacks,FarmFresh,9576.93,278.37,167,98,0.01,30,1753.54,17.96,0.69,Underperformer,1191,1159
+PROD10136,FarmFresh Snack 322,Grocery & Gourmet,Snacks,FarmFresh,9388.73,146.0,153,94,-0.01,32,1985.09,20.92,-0.76,Underperformer,1192,1162
+PROD11052,FarmFresh Beverage 414,Grocery & Gourmet,Beverages,FarmFresh,8410.42,717.94,144,90,0.07,27,1618.5,18.75,7.19,Underperformer,1193,1145
+PROD10646,PureLeaf Staple 139,Grocery & Gourmet,Staples,PureLeaf,8050.26,749.1,153,90,0.07,18,941.16,11.76,6.81,Underperformer,1194,1142
+PROD10457,FarmFresh Snack 151,Grocery & Gourmet,Snacks,FarmFresh,7734.46,740.2,147,88,0.08,21,1147.01,14.29,8.19,Underperformer,1195,1143
+PROD10234,PureLeaf Beverage 587,Grocery & Gourmet,Beverages,PureLeaf,7227.81,773.31,150,88,0.07,21,1039.01,14.0,6.52,Underperformer,1196,1141
+PROD10817,FarmFresh Staple 478,Grocery & Gourmet,Staples,FarmFresh,7035.74,863.36,159,97,0.1,17,748.1,10.69,10.39,Underperformer,1197,1136
+PROD10013,FarmFresh Snack 197,Grocery & Gourmet,Snacks,FarmFresh,6997.21,432.7,123,74,0.05,13,702.52,10.57,4.81,Underperformer,1198,1153
+PROD10494,GourmetHouse Organic 187,Grocery & Gourmet,Organic,GourmetHouse,6902.01,158.57,158,87,-0.01,24,977.2,15.19,-0.84,Underperformer,1199,1161
+PROD10623,FarmFresh Snack 526,Grocery & Gourmet,Snacks,FarmFresh,6677.72,303.52,145,83,0.01,27,1205.75,18.62,1.36,Underperformer,1200,1158

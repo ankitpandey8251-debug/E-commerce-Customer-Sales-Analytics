@@ -1,0 +1,29 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+
+# Environment / secrets
+.env
+
+# Power BI temp/lock files (the .pbix itself, once built locally, is fine to
+# commit -- but Power BI's own lock/cache files should not be)
+*.pbix.lock
+~$*.pbix
